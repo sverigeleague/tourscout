@@ -1,4 +1,4 @@
-import { cityKey, venueSimilarity } from './normalize.js';
+import { cityKey, countryCode, venueSimilarity } from './normalize.js';
 
 const VENUE_MATCH_THRESHOLD = 0.5;
 
@@ -55,7 +55,7 @@ function fromRaw(ev) {
     venue: ev.venue ?? null,
     city: ev.city ?? null,
     region: ev.region ?? null,
-    country: ev.country ?? null,
+    country: countryCode(ev.country),
     lat: ev.lat ?? null,
     lng: ev.lng ?? null,
     lineup: ev.lineup ?? [],
@@ -68,9 +68,10 @@ function absorb(m, ev) {
   if (!m.time && ev.time) m.time = ev.time;
   if ((ev.venue?.length ?? 0) > (m.venue?.length ?? 0)) m.venue = ev.venue;
   m.region ??= ev.region ?? null;
-  // Sources disagree on format ("GB" vs "United Kingdom"); prefer the ISO code.
-  if (isCountryCode(ev.country) && !isCountryCode(m.country)) m.country = ev.country;
-  else m.country ??= ev.country ?? null;
+  // Prefer an ISO code over a name we couldn't map.
+  const country = countryCode(ev.country);
+  if (isCountryCode(country) && !isCountryCode(m.country)) m.country = country;
+  else m.country ??= country;
   m.lat ??= ev.lat ?? null;
   m.lng ??= ev.lng ?? null;
   m.title ??= ev.title ?? null;

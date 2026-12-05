@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { mergeEvents } from '../src/dedupe.js';
-import { venueSimilarity, cityKey } from '../src/normalize.js';
+import { venueSimilarity, cityKey, countryCode } from '../src/normalize.js';
 
 const base = { artist: 'X', time: null, region: null, country: null, lat: null, lng: null, lineup: [], status: 'onsale' };
 
@@ -38,6 +38,45 @@ test('prefers an ISO country code over a country name when merging', () => {
   ]);
   assert.equal(out.length, 1);
   assert.equal(out[0].country, 'SE');
+});
+
+test('local and English city names match', () => {
+  assert.equal(cityKey('München'), cityKey('Munich'));
+  assert.equal(cityKey('Wien'), cityKey('Vienna'));
+  assert.equal(cityKey('Den Haag'), cityKey('The Hague'));
+  assert.equal(cityKey("'s-Gravenhage"), cityKey('The Hague'));
+  assert.equal(cityKey('Göteborg, Sweden'), cityKey('Gothenburg'));
+  assert.equal(cityKey('Frankfurt am Main'), cityKey('Frankfurt'));
+});
+
+test('merges the same show listed under local and English city names', () => {
+  const out = mergeEvents([
+    { ...base, source: 'ticketmaster', date: '2027-05-10', venue: 'Olympiahalle München', city: 'München', country: 'DE', url: '1' },
+    { ...base, source: 'bandsintown', date: '2027-05-10', venue: 'Olympiahalle', city: 'Munich', country: 'Germany', url: '2' },
+  ]);
+  assert.equal(out.length, 1);
+  assert.equal(out[0].country, 'DE');
+});
+
+test('should NOT merge different cities with similar names', () => {
+  assert.notEqual(cityKey('Münster'), cityKey('Munich'));
+  assert.notEqual(cityKey('Wien'), cityKey('Venice'));
+  assert.notEqual(cityKey('Frankfurt (Oder)'), cityKey('Frankfurt'));
+  const out = mergeEvents([
+    { ...base, source: 'a', date: '2027-05-10', venue: 'Halle', city: 'Münster', url: '1' },
+    { ...base, source: 'b', date: '2027-05-10', venue: 'Halle', city: 'München', url: '2' },
+  ]);
+  assert.equal(out.length, 2);
+});
+
+test('country names become ISO codes', () => {
+  assert.equal(countryCode('United Kingdom'), 'GB');
+  assert.equal(countryCode('UK'), 'GB');
+  assert.equal(countryCode('Sweden'), 'SE');
+  assert.equal(countryCode('Deutschland'), 'DE');
+  assert.equal(countryCode('se'), 'SE');
+  assert.equal(countryCode('Narnia'), 'Narnia');
+  assert.equal(countryCode(null), null);
 });
 
 test('keeps different venues in the same city on the same day separate', () => {

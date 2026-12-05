@@ -5,6 +5,8 @@
 import { normText, splitLocalDateTime } from '../normalize.js';
 
 const BASE = 'https://app.ticketmaster.com/discovery/v2';
+const PAGE_SIZE = 200; // API maximum
+const MAX_PAGES = 5; // the API refuses to page past item 1000 (size * page < 1000)
 
 export const name = 'ticketmaster';
 export const label = 'Ticketmaster';
@@ -16,7 +18,7 @@ export function isEnabled(env) {
 export async function fetchEvents(artist, env, { fetchImpl = fetch } = {}) {
   const key = env.TICKETMASTER_API_KEY;
   const attrUrl = `${BASE}/attractions.json?${new URLSearchParams({
-    apikey: key, keyword: artist, classificationName: 'music', size: '5',
+    apikey: key, keyword: artist, classificationName: 'music', size: '5', locale: '*',
   })}`;
   const attrs = await getJson(fetchImpl, attrUrl);
   const attraction = (attrs?._embedded?.attractions ?? []).find(
@@ -24,11 +26,17 @@ export async function fetchEvents(artist, env, { fetchImpl = fetch } = {}) {
   ) ?? attrs?._embedded?.attractions?.[0];
   if (!attraction) return [];
 
-  const evUrl = `${BASE}/events.json?${new URLSearchParams({
-    apikey: key, attractionId: attraction.id, size: '200', sort: 'date,asc',
-  })}`;
-  const data = await getJson(fetchImpl, evUrl);
-  return (data?._embedded?.events ?? []).map((e) => toRaw(e, attraction.name));
+  // locale=* is needed: the default ('en') drops many listings in non-English markets (DE, NL, Nordics...).
+  const out = [];
+  for (let page = 0; page < MAX_PAGES; page++) {
+    const data = await getJson(fetchImpl, `${BASE}/events.json?${new URLSearchParams({
+      apikey: key, attractionId: attraction.id, size: String(PAGE_SIZE), page: String(page),
+      sort: 'date,asc', locale: '*',
+    })}`);
+    out.push(...(data?._embedded?.events ?? []).map((e) => toRaw(e, attraction.name)));
+    if (page + 1 >= (data?.page?.totalPages ?? 0)) break;
+  }
+  return out;
 }
 
 export function toRaw(e, artistName) {

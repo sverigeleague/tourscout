@@ -3,6 +3,8 @@
 import { normText, splitLocalDateTime } from '../normalize.js';
 
 const BASE = 'https://api.seatgeek.com/2';
+const PAGE_SIZE = 100;
+const MAX_PAGES = 5;
 
 export const name = 'seatgeek';
 export const label = 'SeatGeek';
@@ -18,10 +20,17 @@ export async function fetchEvents(artist, env, { fetchImpl = fetch } = {}) {
     ?? perf?.performers?.[0];
   if (!performer) return [];
 
-  const data = await getJson(fetchImpl, `${BASE}/events?${new URLSearchParams({
-    ...auth, 'performers.id': String(performer.id), per_page: '100', sort: 'datetime_local.asc',
-  })}`);
-  return (data?.events ?? []).map((e) => toRaw(e, performer.name));
+  const out = [];
+  for (let page = 1; page <= MAX_PAGES; page++) {
+    const data = await getJson(fetchImpl, `${BASE}/events?${new URLSearchParams({
+      ...auth, 'performers.id': String(performer.id), per_page: String(PAGE_SIZE), page: String(page),
+      sort: 'datetime_local.asc',
+    })}`);
+    const events = data?.events ?? [];
+    out.push(...events.map((e) => toRaw(e, performer.name)));
+    if (events.length < PAGE_SIZE || page * PAGE_SIZE >= (data?.meta?.total ?? 0)) break;
+  }
+  return out;
 }
 
 export function toRaw(e, artistName) {

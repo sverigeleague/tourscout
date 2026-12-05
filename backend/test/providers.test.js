@@ -4,6 +4,9 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import * as songkick from '../src/providers/songkick.js';
 import * as skiddle from '../src/providers/skiddle.js';
+import * as ticketmaster from '../src/providers/ticketmaster.js';
+import * as seatgeek from '../src/providers/seatgeek.js';
+import * as bandsintown from '../src/providers/bandsintown.js';
 
 function fakeFetch(handler) {
   const calls = [];
@@ -133,4 +136,56 @@ test('skiddle: pages with offset until totalcount is reached', async () => {
   const out = await skiddle.fetchEvents('Ella Langley', { SKIDDLE_API_KEY: 'k' }, { fetchImpl: f });
   assert.equal(out.length, 130);
   assert.equal(f.calls.length, 2);
+});
+
+// ---------- Ticketmaster, SeatGeek, Bandsintown ----------
+
+const tmEvent = (i) => ({
+  name: 'Ella Langley', url: `https://tm.example/${i}`,
+  dates: { start: { localDate: '2027-05-10' }, status: { code: 'onsale' } },
+  _embedded: { venues: [{ name: `Venue ${i}`, city: { name: 'München' }, country: { countryCode: 'DE' } }] },
+});
+
+test('ticketmaster: asks for all locales and follows pages', async () => {
+  const f = fakeFetch((u) => {
+    if (u.pathname.endsWith('/attractions.json')) return { _embedded: { attractions: [{ id: 'K1', name: 'Ella Langley' }] } };
+    const page = Number(u.searchParams.get('page'));
+    return { _embedded: { events: Array.from({ length: page === 0 ? 200 : 50 }, (_, i) => tmEvent(page * 200 + i)) },
+      page: { size: 200, number: page, totalPages: 2, totalElements: 250 } };
+  });
+  const out = await ticketmaster.fetchEvents('Ella Langley', { TICKETMASTER_API_KEY: 'k' }, { fetchImpl: f });
+  assert.equal(out.length, 250);
+  assert.equal(f.calls.length, 3);
+  assert.ok(f.calls.every((c) => new URL(c).searchParams.get('locale') === '*'));
+});
+
+test('ticketmaster: never pages past the API limit of 1000 results', async () => {
+  const f = fakeFetch((u) => {
+    if (u.pathname.endsWith('/attractions.json')) return { _embedded: { attractions: [{ id: 'K1', name: 'X' }] } };
+    return { _embedded: { events: Array.from({ length: 200 }, (_, i) => tmEvent(i)) }, page: { totalPages: 50 } };
+  });
+  const out = await ticketmaster.fetchEvents('X', { TICKETMASTER_API_KEY: 'k' }, { fetchImpl: f });
+  assert.equal(out.length, 1000);
+  assert.ok(f.calls.slice(1).every((c) => Number(new URL(c).searchParams.get('page')) <= 4));
+});
+
+test('seatgeek: follows pages until meta.total is reached', async () => {
+  const sgEvent = (i) => ({ id: i, datetime_local: '2027-05-10T20:00:00', url: `https://sg.example/${i}`,
+    venue: { name: 'V', city: 'C' }, stats: {} });
+  const f = fakeFetch((u) => {
+    if (u.pathname.endsWith('/performers')) return { performers: [{ id: 1, name: 'X' }] };
+    const page = Number(u.searchParams.get('page'));
+    return { events: Array.from({ length: page === 1 ? 100 : 20 }, (_, i) => sgEvent(i)), meta: { total: 120, page, per_page: 100 } };
+  });
+  const out = await seatgeek.fetchEvents('X', { SEATGEEK_CLIENT_ID: 'k' }, { fetchImpl: f });
+  assert.equal(out.length, 120);
+  assert.equal(f.calls.length, 3);
+});
+
+test('bandsintown: double-encodes the characters its spec requires', async () => {
+  assert.equal(bandsintown.encodeArtist('AC/DC'), 'AC%252FDC');
+  assert.equal(bandsintown.encodeArtist('Sigur Rós'), 'Sigur%20R%C3%B3s');
+  const f = fakeFetch(() => []);
+  await bandsintown.fetchEvents('AC/DC', { BANDSINTOWN_APP_ID: 'a' }, { fetchImpl: f });
+  assert.ok(f.calls[0].includes('/artists/AC%252FDC/events'));
 });

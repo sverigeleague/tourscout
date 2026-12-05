@@ -19,7 +19,10 @@ export function normText(s) {
 }
 
 export function venueTokens(name, city) {
-  const cityTokens = new Set(normText(city).split(' ').filter(Boolean));
+  // Drop the city's words in every spelling we know ("Olympiahalle München", city "Munich").
+  const cityTokens = new Set(
+    [city, ...cityNames(cityKey(city))].flatMap((c) => normText(c).split(' ')).filter(Boolean),
+  );
   return new Set(
     normText(name).split(' ').filter((t) => t && !VENUE_STOPWORDS.has(t) && !cityTokens.has(t)),
   );
@@ -46,9 +49,53 @@ export function venueSimilarity(a, b, city = '') {
   return subset ? Math.max(jaccard, 0.8) : jaccard;
 }
 
-// Cities come back as "London", "London, UK", "Greater London"...
+// European cities that sources spell differently (local name vs English name).
+// Key: the name every spelling maps to. Values: the other spellings, already normText'd.
+const CITY_ALIASES = {
+  munich: ['munchen'], cologne: ['koln'], nuremberg: ['nurnberg'], hanover: ['hannover'],
+  frankfurt: ['frankfurt am main'], vienna: ['wien'], zurich: ['zuerich'], geneva: ['geneve', 'genf'],
+  prague: ['praha'], copenhagen: ['kobenhavn'], gothenburg: ['goteborg'], warsaw: ['warszawa'],
+  krakow: ['cracow'], wroclaw: ['breslau'], lisbon: ['lisboa'], seville: ['sevilla'],
+  rome: ['roma'], milan: ['milano'], naples: ['napoli'], turin: ['torino'], florence: ['firenze'],
+  venice: ['venezia'], genoa: ['genova'], brussels: ['bruxelles', 'brussel'], antwerp: ['antwerpen', 'anvers'],
+  ghent: ['gent'], 'the hague': ['den haag', 's gravenhage'], athens: ['athina'], bucharest: ['bucuresti'],
+  belgrade: ['beograd'], kyiv: ['kiev', 'kyyiv'], luxembourg: ['luxemburg'],
+};
+const CITY_KEY = new Map();
+for (const [key, names] of Object.entries(CITY_ALIASES)) for (const n of names) CITY_KEY.set(n, key);
+
+// Cities come back as "London", "London, UK", "Greater London", "München"...
 export function cityKey(city) {
-  return normText(String(city ?? '').split(',')[0]).replace(/^greater /, '');
+  const k = normText(String(city ?? '').split(',')[0]).replace(/^greater /, '');
+  return CITY_KEY.get(k) ?? k;
+}
+
+function cityNames(key) {
+  return [key, ...(CITY_ALIASES[key] ?? [])];
+}
+
+// Country names in the forms sources use -> ISO 3166-1 alpha-2. Unknown names pass through.
+const COUNTRY_CODES = {
+  GB: ['united kingdom', 'uk', 'great britain', 'england', 'scotland', 'wales', 'northern ireland'],
+  IE: ['ireland', 'republic of ireland'], DE: ['germany', 'deutschland'], FR: ['france'],
+  ES: ['spain', 'espana'], IT: ['italy', 'italia'], NL: ['netherlands', 'the netherlands', 'holland', 'nederland'],
+  BE: ['belgium', 'belgique', 'belgie'], LU: ['luxembourg'], SE: ['sweden', 'sverige'], NO: ['norway', 'norge'],
+  DK: ['denmark', 'danmark'], FI: ['finland', 'suomi'], IS: ['iceland'], PL: ['poland', 'polska'],
+  CZ: ['czech republic', 'czechia'], SK: ['slovakia'], AT: ['austria', 'osterreich'],
+  CH: ['switzerland', 'schweiz', 'suisse'], PT: ['portugal'], GR: ['greece'], HU: ['hungary'],
+  RO: ['romania'], BG: ['bulgaria'], HR: ['croatia'], RS: ['serbia'], SI: ['slovenia'],
+  EE: ['estonia'], LV: ['latvia'], LT: ['lithuania'], TR: ['turkey', 'turkiye'], UA: ['ukraine'],
+  US: ['united states', 'united states of america', 'usa', 'us'], CA: ['canada'], MX: ['mexico'],
+  BR: ['brazil'], AR: ['argentina'], AU: ['australia'], NZ: ['new zealand'], JP: ['japan'],
+};
+const COUNTRY_BY_NAME = new Map();
+for (const [code, names] of Object.entries(COUNTRY_CODES)) for (const n of names) COUNTRY_BY_NAME.set(n, code);
+
+export function countryCode(country) {
+  if (country == null || country === '') return null;
+  const s = String(country).trim();
+  if (/^[A-Za-z]{2}$/.test(s)) return s.toUpperCase() === 'UK' ? 'GB' : s.toUpperCase();
+  return COUNTRY_BY_NAME.get(normText(s)) ?? s;
 }
 
 // "2027-03-14T19:30:00" -> { date: "2027-03-14", time: "19:30" }

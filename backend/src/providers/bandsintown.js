@@ -13,7 +13,7 @@ export function isEnabled(env) {
 }
 
 export async function fetchEvents(artist, env, { fetchImpl = fetch } = {}) {
-  const url = `${BASE}/artists/${encodeURIComponent(artist)}/events?${new URLSearchParams({
+  const url = `${BASE}/artists/${encodeArtist(artist)}/events?${new URLSearchParams({
     app_id: env.BANDSINTOWN_APP_ID, date: 'upcoming',
   })}`;
   const res = await fetchImpl(url);
@@ -22,6 +22,12 @@ export async function fetchEvents(artist, env, { fetchImpl = fetch } = {}) {
   const data = await res.json();
   if (!Array.isArray(data)) return []; // API returns an object on "artist not found"
   return data.map((e) => toRaw(e, artist));
+}
+
+// The API spec requires these characters double-encoded in the path, so "AC/DC" -> "AC%252FDC".
+const DOUBLE_ENCODE = { '/': '%252F', '?': '%253F', '*': '%252A', '"': '%27C' };
+export function encodeArtist(artist) {
+  return [...artist].map((c) => DOUBLE_ENCODE[c] ?? encodeURIComponent(c)).join('');
 }
 
 export function toRaw(e, artist) {
