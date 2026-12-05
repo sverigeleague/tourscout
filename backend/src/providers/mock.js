@@ -26,3 +26,21 @@ export async function fetchEvents(artist) {
     ev('seatgeek', '2027-05-22', '18:00', 'Hangout Festival', 'Gulf Shores', 'US', { priceMin: 189, currency: 'USD', title: 'Hangout Music Festival 2027' }),
   ];
 }
+
+// Demo stand-ins for the Spotify artist search and the announcement extractor.
+export function mockArtists(query) {
+  const name = query.trim().replace(/\b\w/g, (c) => c.toUpperCase());
+  return [
+    { spotifyId: 'demo-1', name, image: null, genres: ['demo'], followers: 120000, spotifyUrl: null },
+    { spotifyId: 'demo-2', name: `${name} Tribute Band`, image: null, genres: ['demo'], followers: 900, spotifyUrl: null },
+  ];
+}
+
+// Reads lines like "2027-06-12 Pustervik, Gothenburg" (no LLM involved).
+export function mockExtract({ text, artist }) {
+  const events = [];
+  for (const m of String(text ?? '').matchAll(/(\d{4}-\d{2}-\d{2})\s+([^,\n]+),\s*([^\n]+)/g)) {
+    events.push({ date: m[1], time: null, venue: m[2].trim(), city: m[3].trim(), country: null, ticketUrl: null, title: null });
+  }
+  return { isAnnouncement: events.length > 0, artist: artist ?? null, events };
+}

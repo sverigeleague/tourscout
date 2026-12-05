@@ -5,3 +5,4 @@ dist/
 web-build/
 *.log
 .DS_Store
+backend/data/

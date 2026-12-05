@@ -1,28 +1,28 @@
 import { useMemo, useRef, useState } from 'react';
 import {
-  ActivityIndicator, Platform, Pressable, SafeAreaView, SectionList,
-  StyleSheet, Text, TextInput, View,
+  ActivityIndicator, Image, SafeAreaView, SectionList, StyleSheet, Text, View,
 } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import EventCard from './src/EventCard';
+import ArtistSearch from './src/ArtistSearch';
+import AnnouncementPanel from './src/AnnouncementPanel';
 import { fetchTourDates, sourceLabel } from './src/api';
 import { useTheme } from './src/theme';
 
 export default function App() {
   const t = useTheme();
-  const [query, setQuery] = useState('');
+  const [artist, setArtist] = useState(null); // { name, spotifyId?, image? }
   const [state, setState] = useState({ status: 'idle', data: null, error: null });
   const abortRef = useRef(null);
 
-  async function search() {
-    const artist = query.trim();
-    if (!artist) return;
+  async function search(next) {
+    setArtist(next);
     abortRef.current?.abort();
     const ctrl = new AbortController();
     abortRef.current = ctrl;
     setState({ status: 'loading', data: null, error: null });
     try {
-      const data = await fetchTourDates(artist, { signal: ctrl.signal });
+      const data = await fetchTourDates(next, { signal: ctrl.signal });
       setState({ status: 'done', data, error: null });
     } catch (e) {
       if (e.name !== 'AbortError') setState({ status: 'error', data: null, error: e.message });
@@ -39,21 +39,16 @@ export default function App() {
         <Text style={[s.brand, { color: t.text }]}>Tourscout</Text>
         <Text style={[s.tagline, { color: t.muted }]}>Every tour date, every ticket seller, one list.</Text>
 
-        <View style={[s.searchRow, { backgroundColor: t.card, borderColor: t.border }]}>
-          <TextInput
-            value={query}
-            onChangeText={setQuery}
-            onSubmitEditing={search}
-            placeholder="Search an artist"
-            placeholderTextColor={t.muted}
-            returnKeyType="search"
-            autoCorrect={false}
-            style={[s.input, { color: t.text }, Platform.OS === 'web' && { outlineStyle: 'none' }]}
-          />
-          <Pressable onPress={search} style={[s.go, { backgroundColor: t.accent }]} accessibilityRole="button">
-            <Text style={{ color: t.accentText, fontWeight: '700' }}>Search</Text>
-          </Pressable>
-        </View>
+        <ArtistSearch theme={t} onSearch={search} />
+        <AnnouncementPanel
+          theme={t}
+          artist={artist}
+          onResults={(data, a) => {
+            abortRef.current?.abort();
+            setArtist(a);
+            setState({ status: 'done', data, error: null });
+          }}
+        />
 
         {state.status === 'loading' && <ActivityIndicator style={{ marginTop: 32 }} color={t.accent} />}
 
@@ -63,11 +58,14 @@ export default function App() {
 
         {state.status === 'done' && (
           <>
-            <Text style={[s.summary, { color: t.muted }]}>
+            <View style={s.summaryRow}>
+              {artist?.image ? <Image source={{ uri: artist.image }} style={s.avatar} /> : null}
+              <Text style={[s.summary, { color: t.muted, flex: 1 }]}>
               {state.data.events.length} date{state.data.events.length === 1 ? '' : 's'} for{' '}
               <Text style={{ color: t.text, fontWeight: '700' }}>{state.data.artist}</Text>
               {' · '}checked {state.data.providers.map(providerLabel).join(', ')}
-            </Text>
+              </Text>
+            </View>
             {failed.length > 0 && (
               <Text style={[s.warn, { color: t.warn }]}>
                 Couldn't reach {failed.map(providerLabel).join(', ')}. Results may be incomplete.
@@ -115,10 +113,9 @@ const s = StyleSheet.create({
   inner: { flex: 1, width: '100%', maxWidth: 720, alignSelf: 'center', paddingHorizontal: 16, paddingTop: 24 },
   brand: { fontSize: 30, fontWeight: '900', letterSpacing: -0.5 },
   tagline: { fontSize: 15, marginTop: 2, marginBottom: 16 },
-  searchRow: { flexDirection: 'row', alignItems: 'center', borderWidth: 1, borderRadius: 14, padding: 6, gap: 6 },
-  input: { flex: 1, fontSize: 16, paddingHorizontal: 10, paddingVertical: 8 },
-  go: { borderRadius: 10, paddingHorizontal: 16, paddingVertical: 10 },
-  summary: { fontSize: 13, marginTop: 16, marginBottom: 4 },
+  summaryRow: { flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 8, marginBottom: 4 },
+  avatar: { width: 32, height: 32, borderRadius: 16 },
+  summary: { fontSize: 13 },
   warn: { fontSize: 13, marginBottom: 4 },
   section: { fontSize: 13, fontWeight: '800', textTransform: 'uppercase', letterSpacing: 1, paddingVertical: 10 },
   message: { fontSize: 15, marginTop: 32, textAlign: 'center' },

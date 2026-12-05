@@ -15,15 +15,13 @@ export function isEnabled(env) {
   return Boolean(env.TICKETMASTER_API_KEY);
 }
 
-export async function fetchEvents(artist, env, { fetchImpl = fetch } = {}) {
+export async function fetchEvents(artist, env, { fetchImpl = fetch, spotifyId } = {}) {
   const key = env.TICKETMASTER_API_KEY;
   const attrUrl = `${BASE}/attractions.json?${new URLSearchParams({
-    apikey: key, keyword: artist, classificationName: 'music', size: '5', locale: '*',
+    apikey: key, keyword: artist, classificationName: 'music', size: '10', locale: '*',
   })}`;
   const attrs = await getJson(fetchImpl, attrUrl);
-  const attraction = (attrs?._embedded?.attractions ?? []).find(
-    (a) => normText(a.name) === normText(artist),
-  ) ?? attrs?._embedded?.attractions?.[0];
+  const attraction = pickAttraction(attrs?._embedded?.attractions ?? [], artist, spotifyId);
   if (!attraction) return [];
 
   // locale=* is needed: the default ('en') drops many listings in non-English markets (DE, NL, Nordics...).
@@ -37,6 +35,19 @@ export async function fetchEvents(artist, env, { fetchImpl = fetch } = {}) {
     if (page + 1 >= (data?.page?.totalPages ?? 0)) break;
   }
   return out;
+}
+
+// With a Spotify ID, only an attraction linked to that exact Spotify artist counts, so
+// two artists with the same name never get mixed up. Without one, match by name.
+export function pickAttraction(attractions, artist, spotifyId) {
+  if (spotifyId) {
+    const linked = attractions.find((a) => (a.externalLinks?.spotify ?? [])
+      .some((l) => String(l.url ?? '').includes(`/artist/${spotifyId}`)));
+    if (linked) return linked;
+    // TM doesn't link every attraction to Spotify; fall back to an exact name match only.
+    return attractions.find((a) => normText(a.name) === normText(artist)) ?? null;
+  }
+  return attractions.find((a) => normText(a.name) === normText(artist)) ?? attractions[0] ?? null;
 }
 
 export function toRaw(e, artistName) {

@@ -2,7 +2,7 @@
 
 Every tour date for an artist, from every ticket seller, in one list, with a buy link for each seller.
 
-- **backend/**: Node API (no dependencies). Queries Ticketmaster, Bandsintown, SeatGeek, Songkick and Skiddle in parallel, merges duplicate listings of the same show, and flags dates only one source knows about.
+- **backend/**: Node API (one dependency: the Anthropic SDK, for reading shared posts). Queries Ticketmaster, Bandsintown, SeatGeek, Songkick and Skiddle in parallel, merges duplicate listings of the same show, and flags dates only one source knows about.
 - **app/**: Expo (React Native) app. One codebase for iPhone, Android and the web.
 
 "Tourscout" is a placeholder name.
@@ -38,6 +38,16 @@ Add keys to `backend/.env`. Any provider without a key is skipped.
 | SeatGeek | Primary + resale, mostly US | seatgeek.com/account/develop |
 | Songkick | Tour dates gathered from many sellers, strong in Europe | songkick.com/developer (partner agreement for new keys) |
 | Skiddle | UK gigs, club nights and festivals | skiddle.com/api/join.php (free) |
+| Artist websites | Official tour pages that publish schema.org event data | Set `WEBSITE_TOUR_PAGES=1` and `MUSICBRAINZ_CONTACT` (no key) |
+
+Two more keys switch on features rather than sources:
+
+| Feature | Key | What it does |
+|---|---|---|
+| Artist search | `SPOTIFY_CLIENT_ID`, `SPOTIFY_CLIENT_SECRET` (developer.spotify.com, free) | Autocomplete with photos. Picking an artist sends its Spotify ID, so Ticketmaster and the website lookup match that exact artist, not just the name. Spotify has no concert data. |
+| Paste an announcement | `ANTHROPIC_API_KEY` (platform.claude.com, pay per use) | Users paste a post or add a screenshot from Instagram, Facebook, X or anywhere else. Claude reads the dates, and they're added for everyone as "Shared post", marked unverified until a ticket seller lists the same show. Tourscout never fetches those sites itself. |
+
+With `USE_MOCK=1` and no keys, both features run in demo mode: artist search returns made-up artists, and post reading picks up lines like `2027-06-12 Pustervik, Gothenburg` without calling Claude.
 
 Read each provider's terms before launch. Some require attribution, limit caching, or restrict commercial use without a partner agreement.
 
@@ -64,7 +74,9 @@ Status: **live** = adapter written and switched on with a key · **adapter** = w
 | Resident Advisor | Europe-wide club and electronic | No public API | gap |
 | Eventbrite | Europe-wide, smaller events | Public event search was removed | gap |
 | Regional sellers (Tickster, TicketCo, Billetto, Gigantic and others) | Single countries | Contact each for a partner feed | indirect |
-| Venue and festival box offices | Everywhere | Usually none; artist tour pages (roadmap item 6) | indirect |
+| Artist websites | Everywhere | Official tour pages with schema.org event data | adapter |
+| Instagram, Facebook, X posts | Everywhere | Users share posts; Claude reads the dates (no scraping) | adapter |
+| Venue and festival box offices | Everywhere | Usually none | indirect |
 
 Next to apply for, by European reach: Eventim, See Tickets, DICE.
 

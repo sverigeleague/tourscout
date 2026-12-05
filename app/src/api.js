@@ -1,16 +1,37 @@
 const API_URL = process.env.EXPO_PUBLIC_API_URL ?? 'http://localhost:8787';
 
-export async function fetchTourDates(artist, { signal } = {}) {
+async function request(path, { signal, method = 'GET', body } = {}) {
   let res;
   try {
-    res = await fetch(`${API_URL}/api/events?artist=${encodeURIComponent(artist)}`, { signal });
+    res = await fetch(`${API_URL}${path}`, {
+      signal,
+      method,
+      headers: body ? { 'Content-Type': 'application/json' } : undefined,
+      body: body ? JSON.stringify(body) : undefined,
+    });
   } catch (e) {
     if (e.name === 'AbortError') throw e;
     throw new Error(`Couldn't reach the Tourscout server at ${API_URL}. Is the backend running?`);
   }
-  const body = await res.json().catch(() => ({}));
-  if (!res.ok) throw new Error(body.error ?? `Request failed (${res.status})`);
-  return body;
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data.error ?? `Request failed (${res.status})`);
+  return data;
+}
+
+// artist: { name, spotifyId? }
+export function fetchTourDates(artist, { signal } = {}) {
+  const q = new URLSearchParams({ artist: artist.name });
+  if (artist.spotifyId) q.set('spotifyId', artist.spotifyId);
+  return request(`/api/events?${q}`, { signal });
+}
+
+export function searchArtists(query, { signal } = {}) {
+  return request(`/api/artists?${new URLSearchParams({ q: query })}`, { signal });
+}
+
+// { text?, image?: { mediaType, data }, artist?, spotifyId?, sourceUrl? }
+export function shareAnnouncement(payload) {
+  return request('/api/announcements', { method: 'POST', body: payload });
 }
 
 export const SOURCE_LABELS = {
@@ -18,11 +39,13 @@ export const SOURCE_LABELS = {
   bandsintown: 'Bandsintown',
   seatgeek: 'SeatGeek',
   songkick: 'Songkick',
+  skiddle: 'Skiddle',
   eventim: 'Eventim',
   seetickets: 'See Tickets',
   dice: 'DICE',
   axs: 'AXS',
-  skiddle: 'Skiddle',
+  website: 'Artist website',
+  announcement: 'Shared post',
 };
 
 export function sourceLabel(s) {

@@ -27,9 +27,7 @@ export default function EventCard({ event, theme: t }) {
             <Text style={[s.title, { color: t.muted }]} numberOfLines={1}>{event.title}</Text>
           ) : null}
           <Text style={[s.badge, { color: event.confidence === 'confirmed' ? t.good : t.warn }]}>
-            {event.confidence === 'confirmed'
-              ? `✓ Listed on ${event.sources.length} sources`
-              : 'Only one source so far'}
+            {badgeText(event)}
           </Text>
         </View>
       </View>
@@ -37,14 +35,15 @@ export default function EventCard({ event, theme: t }) {
       <View style={s.offers}>
         {event.offers.map((o, i) => {
           const disabled = !o.url || o.status === 'cancelled';
-          const primary = i === 0 && o.status !== 'soldout' && !disabled;
+          // A shared social post isn't a place to buy tickets, so it never gets the buy styling.
+          const primary = i === 0 && o.status !== 'soldout' && !disabled && o.source !== 'announcement';
           return (
             <Pressable
               key={`${o.source}-${i}`}
               disabled={disabled}
               onPress={() => Linking.openURL(o.url)}
               accessibilityRole="link"
-              accessibilityLabel={`Buy on ${sourceLabel(o.source)}`}
+              accessibilityLabel={o.source === 'announcement' ? 'View the shared post' : `Buy on ${sourceLabel(o.source)}`}
               style={({ pressed }) => [
                 s.offer,
                 primary
@@ -55,7 +54,7 @@ export default function EventCard({ event, theme: t }) {
             >
               <Text style={[s.offerSrc, { color: primary ? t.accentText : t.text }]}>{sourceLabel(o.source)}</Text>
               <Text style={[s.offerMeta, { color: primary ? t.accentText : t.muted }]}>
-                {[priceText(o), STATUS_TEXT[o.status]].filter(Boolean).join(' · ') || 'View'}
+                {[priceText(o), STATUS_TEXT[o.status]].filter(Boolean).join(' · ') || (o.source === 'announcement' ? 'View post' : 'View')}
               </Text>
             </Pressable>
           );
@@ -63,6 +62,13 @@ export default function EventCard({ event, theme: t }) {
       </View>
     </View>
   );
+}
+
+function badgeText(event) {
+  if (event.confidence === 'confirmed') return `✓ Listed on ${event.sources.length} sources`;
+  if (event.sources[0] === 'announcement') return 'From a shared post · not on a ticket site yet';
+  if (event.sources[0] === 'website') return "From the artist's website";
+  return 'Only one source so far';
 }
 
 function priceText(o) {
