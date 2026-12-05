@@ -22,6 +22,7 @@ export const SOURCE_LABELS = {
   seetickets: 'See Tickets',
   dice: 'DICE',
   axs: 'AXS',
+  skiddle: 'Skiddle',
 };
 
 export function sourceLabel(s) {

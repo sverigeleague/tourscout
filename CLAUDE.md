@@ -16,12 +16,12 @@ A consumer app (web + iOS + Android) that shows every upcoming tour date for an 
 - App: `cd app && npm install && npx expo install --fix && npm run web`
 
 ## Status
-- Backend: tested with mocked HTTP responses. **Not yet tested against the live provider APIs.** First job with real keys: check each adapter's field mapping against real responses, and add a recorded response for each to `test/` as a fixture.
+- Backend: tested with mocked HTTP responses. **Not yet tested against the live provider APIs.** The Songkick and Skiddle adapters were written without official response docs (field names come from other projects' code), so check them first. First job with real keys: check each adapter's field mapping against real responses, and add a recorded response for each to `test/` as a fixture.
 - App: installs cleanly, bundles, and runs on **web** against the mock backend (`USE_MOCK=1`): search, list, light/dark, buy links, and the error state when the backend is down. **Not yet run on iOS or Android.**
 
 ## Roadmap (rough priority)
 1. Verify adapters against live APIs; add fixtures.
-2. Add sources: Songkick (partner API), Eventim, See Tickets, DICE, AXS, Skiddle, Resident Advisor where access exists. Festival lineups are a big gap.
+2. Add sources: Eventim, See Tickets, DICE, AXS, Resident Advisor where access exists (Songkick and Skiddle adapters exist; see the coverage table in README.md). Festival lineups are a big gap.
 3. Artist search with autocomplete + images (Spotify Web API or MusicBrainz) so the app uses one artist ID across providers instead of name matching.
 4. Accounts + "follow artist" + push alerts for new dates (Expo Notifications). Import artists from Spotify or Apple Music.
 5. Background job that refreshes followed artists and stores events in Postgres instead of fetching live per request.

@@ -2,7 +2,7 @@
 
 Every tour date for an artist, from every ticket seller, in one list, with a buy link for each seller.
 
-- **backend/**: Node API (no dependencies). Queries Ticketmaster, Bandsintown and SeatGeek in parallel, merges duplicate listings of the same show, and flags dates only one source knows about.
+- **backend/**: Node API (no dependencies). Queries Ticketmaster, Bandsintown, SeatGeek, Songkick and Skiddle in parallel, merges duplicate listings of the same show, and flags dates only one source knows about.
 - **app/**: Expo (React Native) app. One codebase for iPhone, Android and the web.
 
 "Tourscout" is a placeholder name.
@@ -33,11 +33,40 @@ Add keys to `backend/.env`. Any provider without a key is skipped.
 
 | Provider | Covers | Get access |
 |---|---|---|
-| Ticketmaster Discovery API | Ticketmaster + Live Nation, global | developer.ticketmaster.com (free, instant) |
+| Ticketmaster Discovery API | Ticketmaster + Live Nation, global (incl. most of Europe) | developer.ticketmaster.com (free, instant) |
 | Bandsintown | Dates artists add themselves, global | Request an `app_id` from Bandsintown |
 | SeatGeek | Primary + resale, mostly US | seatgeek.com/account/develop |
+| Songkick | Tour dates gathered from many sellers, strong in Europe | songkick.com/developer (partner agreement for new keys) |
+| Skiddle | UK gigs, club nights and festivals | skiddle.com/api/join.php (free) |
 
 Read each provider's terms before launch. Some require attribution, limit caching, or restrict commercial use without a partner agreement.
+
+## European ticket seller coverage
+
+Tourscout can't list every European seller: most have no public API, and scraping their sites breaks their terms. This table tracks the main ones and how to get their listings. Access routes are as best known in December 2026 and haven't been checked against each seller's current site, so confirm before applying.
+
+Status: **live** = adapter written and switched on with a key · **adapter** = written, needs a key and a check against real responses · **indirect** = not connected, but often reached through Songkick or Bandsintown links · **gap** = not covered.
+
+| Seller | Main markets | Access route | Status |
+|---|---|---|---|
+| Ticketmaster / Live Nation | UK, IE, DE, NL, BE, ES, NO, SE, DK, FI, PL and more | Public API (free key) | adapter |
+| Bandsintown | Global | Public API (`app_id`) | adapter |
+| Songkick | Global, strong in Europe | Partner API | adapter |
+| Skiddle | UK | Public API (free key) | adapter |
+| SeatGeek | Mostly US, some UK | Public API (free key) | adapter |
+| Eventim (incl. TicketOne, Ticketcorner, oeticket) | DE, AT, CH, IT, NL and more | Affiliate feed / partner programme | gap |
+| See Tickets | UK, NL, FR, ES | Affiliate feed | gap |
+| DICE | UK, FR, ES, IT, DE | Partner API | gap |
+| AXS | UK, SE, DE | Partner programme | gap |
+| Fnac Spectacles / France Billet | FR | Affiliate feed | gap |
+| Ticketswap | NL and across Europe (resale) | Partner programme | gap |
+| Viagogo / StubHub | Europe-wide (resale) | Affiliate programme | gap |
+| Resident Advisor | Europe-wide club and electronic | No public API | gap |
+| Eventbrite | Europe-wide, smaller events | Public event search was removed | gap |
+| Regional sellers (Tickster, TicketCo, Billetto, Gigantic and others) | Single countries | Contact each for a partner feed | indirect |
+| Venue and festival box offices | Everywhere | Usually none; artist tour pages (roadmap item 6) | indirect |
+
+Next to apply for, by European reach: Eventim, See Tickets, DICE.
 
 ## Tests
 

@@ -1,11 +1,13 @@
 import * as ticketmaster from './providers/ticketmaster.js';
 import * as bandsintown from './providers/bandsintown.js';
 import * as seatgeek from './providers/seatgeek.js';
+import * as songkick from './providers/songkick.js';
+import * as skiddle from './providers/skiddle.js';
 import * as mock from './providers/mock.js';
 import { mergeEvents } from './dedupe.js';
 
 // Add new providers here. Each exports: name, label, isEnabled(env), fetchEvents(artist, env, opts).
-export const ALL_PROVIDERS = [ticketmaster, bandsintown, seatgeek, mock];
+export const ALL_PROVIDERS = [ticketmaster, bandsintown, seatgeek, songkick, skiddle, mock];
 
 const PROVIDER_TIMEOUT_MS = 8000;
 
