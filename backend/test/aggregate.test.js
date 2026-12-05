@@ -47,6 +47,7 @@ test('aggregates two providers, merges the shared show', async () => {
   });
   assert.equal(out.providers.length, 2);
   assert.ok(out.providers.every((p) => p.ok));
+  assert.equal(out.providers.find((p) => p.provider === 'ticketmaster').label, ticketmaster.label);
   assert.equal(out.events.length, 2);
   const london = out.events[0];
   assert.equal(london.city, 'London');

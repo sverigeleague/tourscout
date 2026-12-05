@@ -68,7 +68,9 @@ function absorb(m, ev) {
   if (!m.time && ev.time) m.time = ev.time;
   if ((ev.venue?.length ?? 0) > (m.venue?.length ?? 0)) m.venue = ev.venue;
   m.region ??= ev.region ?? null;
-  m.country ??= ev.country ?? null;
+  // Sources disagree on format ("GB" vs "United Kingdom"); prefer the ISO code.
+  if (isCountryCode(ev.country) && !isCountryCode(m.country)) m.country = ev.country;
+  else m.country ??= ev.country ?? null;
   m.lat ??= ev.lat ?? null;
   m.lng ??= ev.lng ?? null;
   m.title ??= ev.title ?? null;
@@ -92,6 +94,10 @@ function offerOrder(a, b) {
   const s = (STATUS_RANK[a.status] ?? 2) - (STATUS_RANK[b.status] ?? 2);
   if (s !== 0) return s;
   return (a.priceMin ?? Infinity) - (b.priceMin ?? Infinity);
+}
+
+function isCountryCode(c) {
+  return typeof c === 'string' && /^[A-Z]{2}$/.test(c);
 }
 
 function slug(s) {

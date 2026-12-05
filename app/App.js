@@ -66,11 +66,11 @@ export default function App() {
             <Text style={[s.summary, { color: t.muted }]}>
               {state.data.events.length} date{state.data.events.length === 1 ? '' : 's'} for{' '}
               <Text style={{ color: t.text, fontWeight: '700' }}>{state.data.artist}</Text>
-              {' · '}checked {state.data.providers.map((p) => sourceLabel(p.provider)).join(', ')}
+              {' · '}checked {state.data.providers.map(providerLabel).join(', ')}
             </Text>
             {failed.length > 0 && (
               <Text style={[s.warn, { color: t.warn }]}>
-                Couldn't reach {failed.map((p) => sourceLabel(p.provider)).join(', ')}. Results may be incomplete.
+                Couldn't reach {failed.map(providerLabel).join(', ')}. Results may be incomplete.
               </Text>
             )}
             <SectionList
@@ -91,6 +91,10 @@ export default function App() {
       </View>
     </SafeAreaView>
   );
+}
+
+function providerLabel(p) {
+  return p.label ?? sourceLabel(p.provider);
 }
 
 function groupByMonth(events) {

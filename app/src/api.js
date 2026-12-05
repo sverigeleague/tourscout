@@ -1,7 +1,13 @@
 const API_URL = process.env.EXPO_PUBLIC_API_URL ?? 'http://localhost:8787';
 
 export async function fetchTourDates(artist, { signal } = {}) {
-  const res = await fetch(`${API_URL}/api/events?artist=${encodeURIComponent(artist)}`, { signal });
+  let res;
+  try {
+    res = await fetch(`${API_URL}/api/events?artist=${encodeURIComponent(artist)}`, { signal });
+  } catch (e) {
+    if (e.name === 'AbortError') throw e;
+    throw new Error(`Couldn't reach the Tourscout server at ${API_URL}. Is the backend running?`);
+  }
   const body = await res.json().catch(() => ({}));
   if (!res.ok) throw new Error(body.error ?? `Request failed (${res.status})`);
   return body;

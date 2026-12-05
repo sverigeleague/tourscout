@@ -20,9 +20,9 @@ export async function aggregate(artist, env, { providers = ALL_PROVIDERS, fetchI
       const started = Date.now();
       try {
         const events = await withTimeout(p.fetchEvents(artist, env, { fetchImpl }), PROVIDER_TIMEOUT_MS);
-        return { provider: p.name, ok: true, count: events.length, ms: Date.now() - started, events };
+        return { provider: p.name, label: p.label, ok: true, count: events.length, ms: Date.now() - started, events };
       } catch (err) {
-        return { provider: p.name, ok: false, error: String(err.message ?? err), ms: Date.now() - started, events: [] };
+        return { provider: p.name, label: p.label, ok: false, error: String(err.message ?? err), ms: Date.now() - started, events: [] };
       }
     }),
   );

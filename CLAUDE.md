@@ -17,7 +17,7 @@ A consumer app (web + iOS + Android) that shows every upcoming tour date for an 
 
 ## Status
 - Backend: tested with mocked HTTP responses. **Not yet tested against the live provider APIs.** First job with real keys: check each adapter's field mapping against real responses, and add a recorded response for each to `test/` as a fixture.
-- App: written but **never run**; it was written in an environment without npm access. First job: `npm install`, `npx expo install --fix`, run on web + iOS, and fix anything that breaks.
+- App: installs cleanly, bundles, and runs on **web** against the mock backend (`USE_MOCK=1`): search, list, light/dark, buy links, and the error state when the backend is down. **Not yet run on iOS or Android.**
 
 ## Roadmap (rough priority)
 1. Verify adapters against live APIs; add fixtures.

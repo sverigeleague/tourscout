@@ -31,6 +31,15 @@ test('merges the same show from two sources and keeps both buy links', () => {
   assert.equal(out[0].confidence, 'confirmed');
 });
 
+test('prefers an ISO country code over a country name when merging', () => {
+  const out = mergeEvents([
+    { ...base, source: 'bandsintown', date: '2027-04-02', venue: 'Annexet', city: 'Stockholm', country: 'Sweden', url: '1' },
+    { ...base, source: 'eventim', date: '2027-04-02', venue: 'Annexet Stockholm', city: 'Stockholm', country: 'SE', url: '2' },
+  ]);
+  assert.equal(out.length, 1);
+  assert.equal(out[0].country, 'SE');
+});
+
 test('keeps different venues in the same city on the same day separate', () => {
   const out = mergeEvents([
     { ...base, source: 'a', date: '2027-03-14', venue: 'The O2 Arena', city: 'London', url: '1' },
