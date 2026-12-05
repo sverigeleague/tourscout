@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Tourscout",
+    "slug": "tourscout",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.tourscout.app" },
+    "android": { "package": "com.tourscout.app" },
+    "web": { "bundler": "metro" }
+  }
+}
