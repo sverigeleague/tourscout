@@ -11,21 +11,30 @@ export const bluesky = {
   isEnabled: () => true,
   async fetchPosts(handle, { fetchImpl = fetch } = {}) {
     const url = `https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?${new URLSearchParams({
-      actor: handle, limit: '30', filter: 'posts_no_replies',
+      actor: handle, limit: '30', filter: 'posts_no_replies', includePins: 'true',
     })}`;
     const res = await fetchImpl(url, { headers: { Accept: 'application/json' } });
     if (res.status === 400 || res.status === 404) return []; // unknown handle
     if (!res.ok) throw new Error(`bluesky ${res.status}`);
     const data = await res.json();
     return (data.feed ?? [])
-      .filter((f) => !f.reason && f.post?.author?.handle?.toLowerCase() === handle.toLowerCase()) // no reposts
+      // No reposts; pinned posts stay (often the tour announcement).
+      .filter((f) => !String(f.reason?.$type ?? '').includes('reasonRepost')
+        && f.post?.author?.handle?.toLowerCase() === handle.toLowerCase())
       .map((f) => {
         const rkey = String(f.post.uri ?? '').split('/').pop();
+        const embed = f.post.embed ?? {};
+        const images = embed.images ?? embed.media?.images ?? [];
+        const link = embed.external ?? embed.media?.external ?? null;
+        // A post can be just a flyer or a link card: add alt text and the link's title so the free check sees it.
+        const text = [f.post.record?.text, ...images.map((i) => i.alt), link?.title, link?.description]
+          .filter(Boolean).join('\n');
         return {
           id: f.post.uri,
-          text: f.post.record?.text ?? '',
+          text,
           url: `https://bsky.app/profile/${f.post.author.handle}/post/${rkey}`,
           at: f.post.record?.createdAt ?? f.post.indexedAt ?? null,
+          ...(images[0]?.fullsize ? { imageUrl: images[0].fullsize } : {}),
         };
       });
   },

@@ -57,17 +57,29 @@ async function mbidFromName(artist, ctx) {
   return hit?.id ?? null;
 }
 
+// MusicBrainz answers 503 ("server is currently busy") when over its rate
+// limit or overloaded: wait and try again, up to RETRIES times.
+const RETRIES = 2;
+export let retryDelayMs = 3000;
+
 async function mbJson(url, { fetchImpl, ua }) {
-  const wait = lastCall + 1100 - Date.now();
-  if (wait > 0) await new Promise((r) => setTimeout(r, wait));
-  lastCall = Date.now();
-  const res = await fetchImpl(url, { headers: { 'User-Agent': ua, Accept: 'application/json' } });
-  if (res.status === 404) return null;
-  if (!res.ok) throw new Error(`musicbrainz ${res.status}`);
-  return res.json();
+  for (let attempt = 0; ; attempt++) {
+    const wait = lastCall + 1100 - Date.now();
+    if (wait > 0) await new Promise((r) => setTimeout(r, wait));
+    lastCall = Date.now();
+    const res = await fetchImpl(url, { headers: { 'User-Agent': ua, Accept: 'application/json' } });
+    if (res.status === 404) return null;
+    if (res.status === 503 && attempt < RETRIES) {
+      await new Promise((r) => setTimeout(r, retryDelayMs * (attempt + 1)));
+      continue;
+    }
+    if (!res.ok) throw new Error(`musicbrainz ${res.status}`);
+    return res.json();
+  }
 }
 
-export function resetForTests() {
+export function resetForTests({ retryMs = 3000 } = {}) {
   linkCache.clear();
   lastCall = 0;
+  retryDelayMs = retryMs;
 }

@@ -1,0 +1,1005 @@
+{
+ "https://musicbrainz.org/ws/2/artist?query=artist%3A%22Fontaines+D.C.%22&limit=5&fmt=json": {
+  "created": "2026-12-06T12:19:38.132Z",
+  "count": 1,
+  "offset": 0,
+  "artists": [
+   {
+    "id": "fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68",
+    "type": "Group",
+    "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+    "score": 100,
+    "name": "Fontaines D.C.",
+    "sort-name": "Fontaines D.C.",
+    "country": "IE",
+    "area": {
+     "id": "390b05d4-11ec-3bce-a343-703a366b34a5",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "Ireland",
+     "sort-name": "Ireland",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "462e7952-4fa9-43cd-bc24-2c5c9cd5dd47",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Dublin",
+     "sort-name": "Dublin",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "isnis": [
+     "000000047120211X"
+    ],
+    "life-span": {
+     "begin": "2014",
+     "ended": null
+    },
+    "tags": [
+     {
+      "count": 2,
+      "name": "rock"
+     },
+     {
+      "count": 5,
+      "name": "post-punk"
+     },
+     {
+      "count": 2,
+      "name": "indie rock"
+     },
+     {
+      "count": 0,
+      "name": "indie"
+     },
+     {
+      "count": 0,
+      "name": "alternative"
+     },
+     {
+      "count": 0,
+      "name": "post-punk revival"
+     },
+     {
+      "count": 1,
+      "name": "gothic rock"
+     },
+     {
+      "count": -1,
+      "name": "english"
+     },
+     {
+      "count": 2,
+      "name": "dublin"
+     },
+     {
+      "count": 0,
+      "name": "irland"
+     },
+     {
+      "count": -1,
+      "name": "englisch"
+     },
+     {
+      "count": 1,
+      "name": "windmill scene"
+     },
+     {
+      "count": 1,
+      "name": "post-punk 2k"
+     }
+    ]
+   }
+  ]
+ },
+ "https://musicbrainz.org/ws/2/artist/fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68?inc=url-rels&fmt=json": {
+  "gender-id": null,
+  "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+  "area": {
+   "sort-name": "Ireland",
+   "disambiguation": "",
+   "name": "Ireland",
+   "type": null,
+   "type-id": null,
+   "iso-3166-1-codes": [
+    "IE"
+   ],
+   "id": "390b05d4-11ec-3bce-a343-703a366b34a5"
+  },
+  "sort-name": "Fontaines D.C.",
+  "gender": null,
+  "isnis": [
+   "000000047120211X"
+  ],
+  "end-area": null,
+  "disambiguation": "",
+  "begin-area": {
+   "disambiguation": "",
+   "sort-name": "Dublin",
+   "type": null,
+   "name": "Dublin",
+   "type-id": null,
+   "id": "462e7952-4fa9-43cd-bc24-2c5c9cd5dd47"
+  },
+  "type": "Group",
+  "relations": [
+   {
+    "ended": false,
+    "attribute-values": {},
+    "end": null,
+    "direction": "forward",
+    "attribute-ids": {},
+    "target-type": "url",
+    "type": "allmusic",
+    "begin": null,
+    "attributes": [],
+    "url": {
+     "resource": "https://www.allmusic.com/artist/mn0003768677",
+     "id": "90900d6e-78a7-418b-b407-0d96420e9758"
+    },
+    "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
+    "source-credit": "",
+    "target-credit": ""
+   },
+   {
+    "url": {
+     "resource": "https://fontainesdc.bandcamp.com/",
+     "id": "7304cb2f-cdc0-496c-8b56-47705978fc43"
+    },
+    "begin": null,
+    "attributes": [],
+    "target-credit": "",
+    "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+    "source-credit": "",
+    "end": null,
+    "attribute-values": {},
+    "ended": false,
+    "type": "bandcamp",
+    "target-type": "url",
+    "attribute-ids": {},
+    "direction": "forward"
+   },
+   {
+    "direction": "forward",
+    "attribute-ids": {},
+    "target-type": "url",
+    "type": "bandsintown",
+    "ended": false,
+    "attribute-values": {},
+    "end": null,
+    "source-credit": "",
+    "type-id": "ea45ed3d-2d5e-456e-8c32-94b6f51426e2",
+    "target-credit": "",
+    "attributes": [],
+    "begin": null,
+    "url": {
+     "id": "438efabc-3539-47d6-b5f0-f440c6f9df1f",
+     "resource": "https://www.bandsintown.com/a/8296081"
+    }
+   },
+   {
+    "ended": false,
+    "attribute-values": {},
+    "end": null,
+    "attribute-ids": {},
+    "direction": "forward",
+    "type": "discography page",
+    "target-type": "url",
+    "begin": null,
+    "attributes": [],
+    "url": {
+     "resource": "https://concertspunk.fr/band/fontaines-d-c-0072133",
+     "id": "dce92f51-b0de-42d6-b381-f7a4fc9c23c6"
+    },
+    "type-id": "4fb0eeec-a6eb-4ae3-ad52-b55765b94e8f",
+    "source-credit": "",
+    "target-credit": ""
+   },
+   {
+    "target-credit": "",
+    "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+    "source-credit": "",
+    "url": {
+     "id": "083e5253-b15c-459c-bf0a-94871410be62",
+     "resource": "https://www.discogs.com/artist/6322880"
+    },
+    "begin": null,
+    "attributes": [],
+    "type": "discogs",
+    "target-type": "url",
+    "attribute-ids": {},
+    "direction": "forward",
+    "end": null,
+    "attribute-values": {},
+    "ended": false
+   },
+   {
+    "begin": null,
+    "attributes": [],
+    "url": {
+     "resource": "https://open.spotify.com/artist/3SXwqSqAoBz9WCI9PDQzY6",
+     "id": "8f2b9c79-d3bd-4817-b3b1-9b3bdce9ce6d"
+    },
+    "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "attribute-values": {},
+    "end": null,
+    "attribute-ids": {},
+    "direction": "forward",
+    "type": "free streaming",
+    "target-type": "url"
+   },
+   {
+    "type": "free streaming",
+    "target-type": "url",
+    "direction": "forward",
+    "attribute-ids": {},
+    "attribute-values": {},
+    "end": null,
+    "ended": false,
+    "target-credit": "",
+    "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+    "source-credit": "",
+    "url": {
+     "id": "5de0c097-779d-4db7-9154-93c0d4c60e7d",
+     "resource": "https://www.deezer.com/artist/14175163"
+    },
+    "begin": null,
+    "attributes": []
+   },
+   {
+    "direction": "forward",
+    "attribute-ids": {},
+    "target-type": "url",
+    "type": "IMDb",
+    "ended": false,
+    "attribute-values": {},
+    "end": null,
+    "type-id": "94c8b0cc-4477-4106-932c-da60e63de61c",
+    "source-credit": "",
+    "target-credit": "",
+    "begin": null,
+    "attributes": [],
+    "url": {
+     "resource": "https://www.imdb.com/name/nm10659299/",
+     "id": "fe8b5f3d-07ae-4482-9e7f-3e992176ca49"
+    }
+   },
+   {
+    "target-type": "url",
+    "type": "last.fm",
+    "attribute-ids": {},
+    "direction": "forward",
+    "attribute-values": {},
+    "end": null,
+    "ended": false,
+    "target-credit": "",
+    "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
+    "source-credit": "",
+    "url": {
+     "id": "084806ac-7fd5-45ca-95d9-41af269ce1f7",
+     "resource": "https://www.last.fm/music/Fontaines+D.C."
+    },
+    "begin": null,
+    "attributes": []
+   },
+   {
+    "type": "lyrics",
+    "target-type": "url",
+    "direction": "forward",
+    "attribute-ids": {},
+    "end": null,
+    "attribute-values": {},
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "type-id": "e4d73442-3762-45a8-905c-401da65544ed",
+    "url": {
+     "id": "5973bd36-3168-46d5-bedb-b781e43e52e6",
+     "resource": "https://genius.com/artists/Fontaines-dc"
+    },
+    "attributes": [],
+    "begin": null
+   },
+   {
+    "begin": null,
+    "attributes": [],
+    "url": {
+     "id": "5a37a1ef-e974-410a-9d66-6409a8622cdb",
+     "resource": "https://muzikum.eu/en/fontaines-dc/lyrics"
+    },
+    "type-id": "e4d73442-3762-45a8-905c-401da65544ed",
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "attribute-values": {},
+    "end": null,
+    "attribute-ids": {},
+    "direction": "forward",
+    "target-type": "url",
+    "type": "lyrics"
+   },
+   {
+    "end": null,
+    "attribute-values": {},
+    "ended": false,
+    "target-type": "url",
+    "type": "lyrics",
+    "attribute-ids": {},
+    "direction": "forward",
+    "url": {
+     "id": "7e8231b3-90f2-4e28-993b-c74bc856c38b",
+     "resource": "https://www.musixmatch.com/artist/FONTAINES-D-C"
+    },
+    "begin": null,
+    "attributes": [],
+    "target-credit": "",
+    "type-id": "e4d73442-3762-45a8-905c-401da65544ed",
+    "source-credit": ""
+   },
+   {
+    "attributes": [],
+    "begin": null,
+    "url": {
+     "resource": "https://fontainesdc.com/",
+     "id": "6b025053-3e25-4147-bdf5-e0dbe8045589"
+    },
+    "source-credit": "",
+    "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+    "target-credit": "",
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "direction": "forward",
+    "attribute-ids": {},
+    "target-type": "url",
+    "type": "official homepage"
+   },
+   {
+    "end": null,
+    "attribute-values": {},
+    "ended": false,
+    "target-type": "url",
+    "type": "other databases",
+    "attribute-ids": {},
+    "direction": "forward",
+    "url": {
+     "resource": "https://imvdb.com/n/fontaines-dc",
+     "id": "3cd0e454-65d5-458e-8b79-d36bb43b3d70"
+    },
+    "attributes": [],
+    "begin": null,
+    "target-credit": "",
+    "source-credit": "",
+    "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55"
+   },
+   {
+    "attributes": [],
+    "begin": null,
+    "url": {
+     "resource": "https://rateyourmusic.com/artist/fontaines-d_c",
+     "id": "b53ffe93-662a-42a3-805e-6c569e664ab9"
+    },
+    "source-credit": "",
+    "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+    "target-credit": "",
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "direction": "forward",
+    "attribute-ids": {},
+    "target-type": "url",
+    "type": "other databases"
+   },
+   {
+    "target-credit": "",
+    "source-credit": "",
+    "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+    "url": {
+     "resource": "https://www.livefans.jp/artists/140199",
+     "id": "60457b52-849a-4037-8b2e-52a3a4ba226c"
+    },
+    "attributes": [],
+    "begin": null,
+    "type": "other databases",
+    "target-type": "url",
+    "attribute-ids": {},
+    "direction": "forward",
+    "attribute-values": {},
+    "end": null,
+    "ended": false
+   },
+   {
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "direction": "forward",
+    "attribute-ids": {},
+    "target-type": "url",
+    "type": "other databases",
+    "begin": null,
+    "attributes": [],
+    "url": {
+     "resource": "https://www.musik-sammler.de/artist/fontaines-d-c/",
+     "id": "b029e6b1-677a-4746-a235-bc84602bef5d"
+    },
+    "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+    "source-credit": "",
+    "target-credit": ""
+   },
+   {
+    "source-credit": "",
+    "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+    "target-credit": "",
+    "attributes": [],
+    "begin": null,
+    "url": {
+     "id": "707b203f-746d-41e5-a018-718e8071c6c2",
+     "resource": "https://www.muziekweb.nl/Link/M00000538805/POPULAR/"
+    },
+    "direction": "forward",
+    "attribute-ids": {},
+    "target-type": "url",
+    "type": "other databases",
+    "ended": false,
+    "attribute-values": {},
+    "end": null
+   },
+   {
+    "end": null,
+    "attribute-values": {},
+    "ended": false,
+    "target-type": "url",
+    "type": "other databases",
+    "direction": "forward",
+    "attribute-ids": {},
+    "url": {
+     "id": "ca9fe80a-f760-432d-be42-e35fd53992c7",
+     "resource": "https://www.whosampled.com/Fontaines-D.C./"
+    },
+    "attributes": [],
+    "begin": null,
+    "target-credit": "",
+    "source-credit": "",
+    "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55"
+   },
+   {
+    "type": "purchase for download",
+    "target-type": "url",
+    "attribute-ids": {},
+    "direction": "forward",
+    "attribute-values": {},
+    "end": null,
+    "ended": false,
+    "target-credit": "",
+    "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+    "source-credit": "",
+    "url": {
+     "id": "0250910d-7c0f-4d2f-8545-11d841834613",
+     "resource": "https://mora.jp/artist/1455960/all"
+    },
+    "begin": null,
+    "attributes": []
+   },
+   {
+    "attributes": [],
+    "begin": null,
+    "url": {
+     "id": "9cf75b9d-0cfe-49fe-ba5b-88185077d8c3",
+     "resource": "https://music.apple.com/ie/artist/1341828470"
+    },
+    "source-credit": "",
+    "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+    "target-credit": "",
+    "ended": false,
+    "attribute-values": {},
+    "end": null,
+    "attribute-ids": {},
+    "direction": "forward",
+    "type": "purchase for download",
+    "target-type": "url"
+   },
+   {
+    "target-type": "url",
+    "type": "purchase for download",
+    "direction": "forward",
+    "attribute-ids": {},
+    "attribute-values": {},
+    "end": null,
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+    "url": {
+     "resource": "https://music.apple.com/us/artist/1341828470",
+     "id": "e94053fe-e20a-4b3d-b61d-7937708b3ef0"
+    },
+    "attributes": [],
+    "begin": null
+   },
+   {
+    "ended": false,
+    "attribute-values": {},
+    "end": null,
+    "attribute-ids": {},
+    "direction": "forward",
+    "target-type": "url",
+    "type": "purchase for download",
+    "begin": null,
+    "attributes": [],
+    "url": {
+     "resource": "https://open.qobuz.com/artist/3534225",
+     "id": "8160aac6-914d-4452-8127-f36515c147a0"
+    },
+    "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+    "source-credit": "",
+    "target-credit": ""
+   },
+   {
+    "target-credit": "",
+    "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+    "source-credit": "",
+    "url": {
+     "id": "1371754b-8403-4250-9899-b0c297411070",
+     "resource": "https://us.7digital.com/artist/fontaines-dc-4179538"
+    },
+    "begin": null,
+    "attributes": [],
+    "target-type": "url",
+    "type": "purchase for download",
+    "direction": "forward",
+    "attribute-ids": {},
+    "attribute-values": {},
+    "end": null,
+    "ended": false
+   },
+   {
+    "ended": false,
+    "attribute-values": {},
+    "end": null,
+    "attribute-ids": {},
+    "direction": "forward",
+    "type": "purchase for download",
+    "target-type": "url",
+    "begin": null,
+    "attributes": [],
+    "url": {
+     "resource": "https://www.beatport.com/artist/fontaines-dc/949796",
+     "id": "6f4c80bf-483b-44b7-8f56-2e95146b344b"
+    },
+    "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+    "source-credit": "",
+    "target-credit": ""
+   },
+   {
+    "url": {
+     "resource": "https://www.qobuz.com/us-en/interpreter/fontainesdc-10003534225/3534225",
+     "id": "d3740e0b-acc5-43f8-b2dd-300a35329cb1"
+    },
+    "begin": null,
+    "attributes": [],
+    "target-credit": "",
+    "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+    "source-credit": "",
+    "attribute-values": {},
+    "end": null,
+    "ended": false,
+    "type": "purchase for download",
+    "target-type": "url",
+    "direction": "forward",
+    "attribute-ids": {}
+   },
+   {
+    "type": "purchase for download",
+    "target-type": "url",
+    "attribute-ids": {},
+    "direction": "forward",
+    "attribute-values": {},
+    "end": null,
+    "ended": true,
+    "target-credit": "",
+    "source-credit": "",
+    "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+    "url": {
+     "resource": "https://itunes.apple.com/us/artist/id1341828470",
+     "id": "fa206f70-5be9-4aaf-ac96-dae99840c67a"
+    },
+    "attributes": [],
+    "begin": null
+   },
+   {
+    "direction": "forward",
+    "attribute-ids": {},
+    "target-type": "url",
+    "type": "purchase for mail-order",
+    "ended": false,
+    "attribute-values": {},
+    "end": null,
+    "source-credit": "",
+    "type-id": "611b1862-67af-4253-a64f-34adba305d1d",
+    "target-credit": "",
+    "attributes": [],
+    "begin": null,
+    "url": {
+     "id": "13f1495a-fe8f-44bb-ae28-d95a08837054",
+     "resource": "https://www.cdjapan.co.jp/person/700829682"
+    }
+   },
+   {
+    "begin": null,
+    "attributes": [],
+    "url": {
+     "resource": "https://secondhandsongs.com/artist/183595",
+     "id": "65e08a80-8a59-490c-8c3d-61a8420daaca"
+    },
+    "type-id": "79c5b84d-a206-4f4c-9832-78c028c312c3",
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "attribute-values": {},
+    "end": null,
+    "attribute-ids": {},
+    "direction": "forward",
+    "target-type": "url",
+    "type": "secondhandsongs"
+   },
+   {
+    "attributes": [],
+    "begin": null,
+    "url": {
+     "resource": "https://www.setlist.fm/setlists/fontaines-dc-2bcac0f6.html",
+     "id": "104b8508-ccfd-4fc9-9409-ce73ee2c52c1"
+    },
+    "source-credit": "",
+    "type-id": "bf5d0d5e-27a1-4e94-9df7-3cdc67b3b207",
+    "target-credit": "",
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "attribute-ids": {},
+    "direction": "forward",
+    "target-type": "url",
+    "type": "setlistfm"
+   },
+   {
+    "attributes": [],
+    "begin": null,
+    "url": {
+     "id": "568408d8-bcca-43aa-821a-8f4169dac394",
+     "resource": "https://twitter.com/fontainesdublin"
+    },
+    "source-credit": "",
+    "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+    "target-credit": "",
+    "ended": false,
+    "attribute-values": {},
+    "end": null,
+    "direction": "forward",
+    "attribute-ids": {},
+    "target-type": "url",
+    "type": "social network"
+   },
+   {
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "direction": "forward",
+    "attribute-ids": {},
+    "type": "social network",
+    "target-type": "url",
+    "attributes": [],
+    "begin": null,
+    "url": {
+     "id": "c10e9cdd-ec76-4540-85ae-904f6276f644",
+     "resource": "https://www.facebook.com/fontainesband"
+    },
+    "source-credit": "",
+    "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+    "target-credit": ""
+   },
+   {
+    "attribute-values": {},
+    "end": null,
+    "ended": false,
+    "target-type": "url",
+    "type": "social network",
+    "attribute-ids": {},
+    "direction": "forward",
+    "url": {
+     "resource": "https://www.instagram.com/fontainesband/",
+     "id": "fe04619e-b51c-4d96-8782-ed61e1b68899"
+    },
+    "attributes": [],
+    "begin": null,
+    "target-credit": "",
+    "source-credit": "",
+    "type-id": "99429741-f3f6-484b-84f8-23af51991770"
+   },
+   {
+    "attribute-values": {},
+    "end": null,
+    "ended": false,
+    "target-type": "url",
+    "type": "songkick",
+    "direction": "forward",
+    "attribute-ids": {},
+    "url": {
+     "resource": "https://www.songkick.com/artists/9231359",
+     "id": "fe4b54bf-ec6c-4d24-be89-3b69d8594940"
+    },
+    "attributes": [],
+    "begin": null,
+    "target-credit": "",
+    "source-credit": "",
+    "type-id": "aac9c4bc-a5b9-30b8-9839-e3ac314c6e58"
+   },
+   {
+    "direction": "forward",
+    "attribute-ids": {},
+    "type": "soundcloud",
+    "target-type": "url",
+    "ended": false,
+    "attribute-values": {},
+    "end": null,
+    "source-credit": "",
+    "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
+    "target-credit": "",
+    "attributes": [],
+    "begin": null,
+    "url": {
+     "resource": "https://soundcloud.com/fontainesdublin",
+     "id": "3266040a-a7d5-4904-b106-a4c59392a0c3"
+    }
+   },
+   {
+    "source-credit": "",
+    "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+    "target-credit": "",
+    "attributes": [],
+    "begin": null,
+    "url": {
+     "id": "3a75815e-cd57-4e94-a815-0c878433827f",
+     "resource": "https://music.amazon.com/artists/B079DY61KC"
+    },
+    "direction": "forward",
+    "attribute-ids": {},
+    "target-type": "url",
+    "type": "streaming",
+    "ended": false,
+    "attribute-values": {},
+    "end": null
+   },
+   {
+    "url": {
+     "resource": "https://music.apple.com/au/artist/1341828470",
+     "id": "ca681add-8262-48b0-b8fb-867f8562798a"
+    },
+    "begin": null,
+    "attributes": [],
+    "target-credit": "",
+    "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+    "source-credit": "",
+    "attribute-values": {},
+    "end": null,
+    "ended": false,
+    "type": "streaming",
+    "target-type": "url",
+    "direction": "forward",
+    "attribute-ids": {}
+   },
+   {
+    "begin": null,
+    "attributes": [],
+    "url": {
+     "resource": "https://music.apple.com/ie/artist/1341828470",
+     "id": "9cf75b9d-0cfe-49fe-ba5b-88185077d8c3"
+    },
+    "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "direction": "forward",
+    "attribute-ids": {},
+    "type": "streaming",
+    "target-type": "url"
+   },
+   {
+    "attribute-values": {},
+    "end": null,
+    "ended": false,
+    "target-type": "url",
+    "type": "streaming",
+    "attribute-ids": {},
+    "direction": "forward",
+    "url": {
+     "resource": "https://music.apple.com/in/artist/1341828470",
+     "id": "f68ece58-f27b-4b6a-8440-f9be3d0394db"
+    },
+    "begin": null,
+    "attributes": [],
+    "target-credit": "",
+    "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+    "source-credit": ""
+   },
+   {
+    "url": {
+     "id": "71d7d674-25d5-4efb-9438-b5e5534a4ca6",
+     "resource": "https://music.apple.com/se/artist/1341828470"
+    },
+    "attributes": [],
+    "begin": null,
+    "target-credit": "",
+    "source-credit": "",
+    "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+    "end": null,
+    "attribute-values": {},
+    "ended": false,
+    "target-type": "url",
+    "type": "streaming",
+    "direction": "forward",
+    "attribute-ids": {}
+   },
+   {
+    "url": {
+     "id": "e94053fe-e20a-4b3d-b61d-7937708b3ef0",
+     "resource": "https://music.apple.com/us/artist/1341828470"
+    },
+    "attributes": [],
+    "begin": null,
+    "target-credit": "",
+    "source-credit": "",
+    "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+    "attribute-values": {},
+    "end": null,
+    "ended": false,
+    "target-type": "url",
+    "type": "streaming",
+    "attribute-ids": {},
+    "direction": "forward"
+   },
+   {
+    "target-type": "url",
+    "type": "streaming",
+    "direction": "forward",
+    "attribute-ids": {},
+    "end": null,
+    "attribute-values": {},
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+    "url": {
+     "resource": "https://open.qobuz.com/artist/3534225",
+     "id": "8160aac6-914d-4452-8127-f36515c147a0"
+    },
+    "attributes": [],
+    "begin": null
+   },
+   {
+    "attribute-ids": {},
+    "direction": "forward",
+    "target-type": "url",
+    "type": "streaming",
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "source-credit": "",
+    "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+    "target-credit": "",
+    "attributes": [],
+    "begin": null,
+    "url": {
+     "id": "cd6f8e09-6d8e-48ff-9560-14f63a4a2bcf",
+     "resource": "https://tidal.com/artist/9484963"
+    }
+   },
+   {
+    "direction": "forward",
+    "attribute-ids": {},
+    "target-type": "url",
+    "type": "streaming",
+    "ended": false,
+    "attribute-values": {},
+    "end": null,
+    "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+    "source-credit": "",
+    "target-credit": "",
+    "begin": null,
+    "attributes": [],
+    "url": {
+     "resource": "https://www.qobuz.com/us-en/interpreter/fontainesdc-10003534225/3534225",
+     "id": "d3740e0b-acc5-43f8-b2dd-300a35329cb1"
+    }
+   },
+   {
+    "ended": false,
+    "attribute-values": {},
+    "end": null,
+    "direction": "forward",
+    "attribute-ids": {},
+    "target-type": "url",
+    "type": "ticketing",
+    "attributes": [],
+    "begin": null,
+    "url": {
+     "resource": "https://www.ticketmaster.com/artist/2557986",
+     "id": "f167c446-6959-4e0b-8489-bee88bf39758"
+    },
+    "source-credit": "",
+    "type-id": "34beaf28-cbdd-4bf7-bc41-e7de18135245",
+    "target-credit": ""
+   },
+   {
+    "ended": false,
+    "attribute-values": {},
+    "end": null,
+    "direction": "forward",
+    "attribute-ids": {},
+    "target-type": "url",
+    "type": "wikidata",
+    "begin": null,
+    "attributes": [],
+    "url": {
+     "id": "ce82b41a-944c-4d02-aec9-d332b8346ee1",
+     "resource": "https://www.wikidata.org/wiki/Q65056403"
+    },
+    "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
+    "source-credit": "",
+    "target-credit": ""
+   },
+   {
+    "type": "youtube",
+    "target-type": "url",
+    "direction": "forward",
+    "attribute-ids": {},
+    "end": null,
+    "attribute-values": {},
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
+    "url": {
+     "resource": "https://www.youtube.com/channel/UCVtO4Hc3qiKScQBad51RAIQ",
+     "id": "becdc6ae-d2cf-4295-9d68-5e89f6e28401"
+    },
+    "attributes": [],
+    "begin": null
+   },
+   {
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "attribute-ids": {},
+    "direction": "forward",
+    "target-type": "url",
+    "type": "youtube music",
+    "attributes": [],
+    "begin": null,
+    "url": {
+     "id": "f80e585f-10d5-4aec-b52e-e65a320639b9",
+     "resource": "https://music.youtube.com/channel/UC0nEcTGDKDsdF4KcCh3-NUQ"
+    },
+    "source-credit": "",
+    "type-id": "631712a0-7525-42ba-b7a3-605aa7a238c4",
+    "target-credit": ""
+   }
+  ],
+  "name": "Fontaines D.C.",
+  "country": "IE",
+  "life-span": {
+   "ended": false,
+   "begin": "2014",
+   "end": null
+  },
+  "id": "fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68",
+  "ipis": []
+ }
+}
