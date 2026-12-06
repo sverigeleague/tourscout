@@ -4,7 +4,7 @@
   "status": 200,
   "body": {
    "error": 0,
-   "totalcount": "442",
+   "totalcount": "443",
    "pagecount": 100,
    "results": [
     {
@@ -491,9 +491,9 @@
     }
    ],
    "elastic": {
-    "timing": 9
+    "timing": 14
    },
-   "requestId": "api_6b1567e41d0cb9.02961411"
+   "requestId": "api_6b157066979317.03526474"
   }
  },
  {
@@ -501,9 +501,106 @@
   "status": 200,
   "body": {
    "error": 0,
-   "totalcount": "442",
+   "totalcount": "443",
    "pagecount": 100,
    "results": [
+    {
+     "id": "43026861",
+     "listingid": "2449662",
+     "isSBT": false,
+     "uniquelistingidentifier": "2449662",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "CLUB",
+     "eventname": "THE MIDLANDS' BIGGEST XMAS PARTY - All Black Affair - 2026",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 126338,
+      "name": "Maher Centre",
+      "address": "15 Ravensbridge Drive",
+      "town": "Leicester",
+      "postcode_lookup": "Leicester",
+      "postcode": "LE4 0BZ",
+      "region": "Leicestershire",
+      "country": "GB",
+      "phone": "01162425360",
+      "latitude": 52.6461168,
+      "longitude": -1.142457,
+      "type": "Exhibition Centre",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/3/b/5/2449662_467207b2_the-midlands-biggest-xmas-party-all-black-affair-2026_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/3/b/5/2449662_467207b2_the-midlands-biggest-xmas-party-all-black-affair-2026.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/3/b/5/2449662_467207b2_the-midlands-biggest-xmas-party-all-black-affair-2026_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/3/b/5/2449662_467207b2_the-midlands-biggest-xmas-party-all-black-affair-2026_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Leicester/Maher-Centre/THE-MIDLANDS-BIGGEST-XMAS-PARTY---All-Black-Affair---2026/43026861/",
+     "date": "2026-12-19",
+     "startdate": "2026-12-19T17:00:00+00:00",
+     "enddate": "2026-12-20T01:00:00+00:00",
+     "description": "Eastside presents the ultimate festive takeover as THE MIDLANDS' BIGGEST XMAS PARTY returns for an unforgettable night of Christmas celebration",
+     "openingtimes": {
+      "doorsopen": "17:00",
+      "doorsclose": "01:00",
+      "lastentry": ""
+     },
+     "minage": "23",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 10,
+      "maxPrice": 25
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#f8f8f8",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123612535",
+       "name": "Dj Escobar",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/5/123612535_4_1024.jpg",
+       "spotifyartisturl": "spotify:artist:65tpb4BwAnD3HOUs8MC6TB"
+      },
+      {
+       "artistid": "123527116",
+       "name": "Dj Supa D",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/6/123527116_267.jpg",
+       "spotifyartisturl": "spotify:artist:0y84aioPoEjBOzm24Iranq"
+      },
+      {
+       "artistid": "123500472",
+       "name": "DJ Pioneer",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/2/123500472_267.jpg",
+       "spotifyartisturl": "spotify:artist:1xReU0l2uJ5gyEwlL1XK0r"
+      },
+      {
+       "artistid": "123542091",
+       "name": "Seani B",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/1/123542091_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:2LTw7ARg3d4pjYcPC1LIKr"
+      },
+      {
+       "artistid": "123575777",
+       "name": "MALIKA",
+       "image": "https://d1plawd8huk6hh.cloudfront.net/assets/default400.png",
+       "spotifyartisturl": "spotify:artist:4oCDlRaa8yRpe4keBeoVjb"
+      }
+     ],
+     "genres": [],
+     "healthAndSafety": []
+    },
     {
      "id": "43167654",
      "listingid": "2468792",
@@ -810,75 +907,12 @@
      "artists": [],
      "genres": [],
      "healthAndSafety": []
-    },
-    {
-     "id": "43016024",
-     "listingid": "2447356",
-     "isSBT": false,
-     "uniquelistingidentifier": "1JBGL",
-     "hascollapsedresults": false,
-     "countcollapsedresults": 0,
-     "EventCode": "THEATRE",
-     "eventname": "Dirty Dancing - The Classic Story On Stage",
-     "cancelled": "0",
-     "cancellationDate": "",
-     "cancellationType": "",
-     "cancellationReason": "",
-     "rescheduledDate": "",
-     "venue": {
-      "id": 128871,
-      "name": "Prince Edward Theatre Old Compton St London W1D 4HS",
-      "address": "Old Compton St",
-      "town": "London",
-      "postcode_lookup": "London",
-      "postcode": "W1D 4HS",
-      "region": "London",
-      "country": "GB",
-      "phone": "344 482 5151",
-      "latitude": 51.5135117,
-      "longitude": -0.1307417,
-      "type": "Theatre",
-      "rating": 0,
-      "reviewCount": 0
-     },
-     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/b/f/a/2447356_1791801158_dirty-dancing--the-classic-story-on-stage_th.jpg",
-     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/b/f/a/2447356_1791801158_dirty-dancing--the-classic-story-on-stage.jpg",
-     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/b/f/a/2447356_1791801158_dirty-dancing--the-classic-story-on-stage_1024.jpg",
-     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/b/f/a/2447356_1791801158_dirty-dancing--the-classic-story-on-stage_1024.webp",
-     "link": "https://www.skiddle.com/whats-on/London/Prince-Edward-Theatre-Old-Compton-St-London-W1D-4HS/Dirty-Dancing---The-Classic-Story-On-Stage/43016024/",
-     "date": "2027-03-25",
-     "startdate": "2027-03-25T19:30:00+00:00",
-     "enddate": "2027-03-25T21:30:00+00:00",
-     "description": "Dirty Dancing returns to the West End for a limited 15-week season, with hit songs, iconic scenes and sensational dancing.",
-     "openingtimes": {
-      "doorsopen": "19:30",
-      "doorsclose": "00:00",
-      "lastentry": "00:00"
-     },
-     "minage": "0",
-     "imgoing": null,
-     "goingtos": 0,
-     "goingtocount": "0",
-     "tickets": false,
-     "ticketpricing": null,
-     "entryprice": "£30.00 - £180.00",
-     "eventvisibility": "public",
-     "ticketUrl": "https%3A%2F%2Fentertainment.skiddle.com%2Fbook%2F1JBGL-dirty-dancing-the-classic-story-on-stage%2F",
-     "hotSeller": false,
-     "rep": {
-      "enabled": false
-     },
-     "headerHex": "",
-     "currency": "GBP",
-     "artists": [],
-     "genres": [],
-     "healthAndSafety": []
     }
    ],
    "elastic": {
-    "timing": 11
+    "timing": 16
    },
-   "requestId": "api_6b1567e4f1f1f5.37171610"
+   "requestId": "api_6b15706a808e58.53147873"
   }
  },
  {
@@ -886,52 +920,52 @@
   "status": 200,
   "body": {
    "error": 0,
-   "totalcount": "442",
+   "totalcount": "443",
    "pagecount": 100,
    "results": [
     {
-     "id": "43180289",
-     "listingid": "2470319",
+     "id": "43169496",
+     "listingid": "2469299",
      "isSBT": false,
-     "uniquelistingidentifier": "2470319",
+     "uniquelistingidentifier": "2469299",
      "hascollapsedresults": false,
      "countcollapsedresults": 0,
      "EventCode": "CLUB",
-     "eventname": "ACCESS: D&B & UKG Free Rave",
+     "eventname": "block: Danny P",
      "cancelled": "0",
      "cancellationDate": "",
      "cancellationType": "",
      "cancellationReason": "",
      "rescheduledDate": "",
      "venue": {
-      "id": 1846,
-      "name": "Lakota",
-      "address": "Lakota, 6 Upper York St, Stokes Croft, ",
-      "town": "Bristol",
-      "postcode_lookup": "Bristol",
-      "postcode": "BS2 8QN",
-      "region": "Bristol",
-      "country": "GB",
-      "phone": "01179232225",
-      "latitude": 51.461795,
-      "longitude": -2.589646,
+      "id": 137175,
+      "name": "Block.",
+      "address": "13-14 Liberty Ln, Portobello, Co. Dublin D08 NF86",
+      "town": "Dublin",
+      "postcode_lookup": "Ireland",
+      "postcode": "",
+      "region": "Ireland",
+      "country": "IE",
+      "phone": "",
+      "latitude": 53.3366613,
+      "longitude": -6.2663817,
       "type": "Nightclub",
       "rating": 4,
-      "reviewCount": 1790
+      "reviewCount": 122
      },
-     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/a/a/7/2470319_ebe2bfd8_access-d-b-ukg-free-rave_th.jpg",
-     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/a/a/7/2470319_ebe2bfd8_access-d-b-ukg-free-rave.jpg",
-     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/a/a/7/2470319_ebe2bfd8_access-d-b-ukg-free-rave_1024.jpg",
-     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/a/a/7/2470319_ebe2bfd8_access-d-b-ukg-free-rave_1024.webp",
-     "link": "https://www.skiddle.com/whats-on/Bristol/Lakota/ACCESS-DB--UKG-Free-Rave/43180289/",
-     "date": "2027-01-15",
-     "startdate": "2027-01-15T22:00:00+00:00",
-     "enddate": "2027-01-16T03:00:00+00:00",
-     "description": "ACCESS returns for a D&B meets UKG special.",
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/a/f/d/2469299_52aa9b7c_block-danny-p_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/a/f/d/2469299_52aa9b7c_block-danny-p.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/a/f/d/2469299_52aa9b7c_block-danny-p_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/a/f/d/2469299_52aa9b7c_block-danny-p_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Ireland/Block./block-Danny-P/43169496/",
+     "date": "2026-12-26",
+     "startdate": "2026-12-26T22:00:00+00:00",
+     "enddate": "2026-12-27T02:30:00+00:00",
+     "description": "Dublin's no-phone underground club on Liberty Lane, powered by a world-class sound system.",
      "openingtimes": {
       "doorsopen": "22:00",
-      "doorsclose": "03:00",
-      "lastentry": "00:00"
+      "doorsclose": "02:30",
+      "lastentry": "01:00"
      },
      "minage": "18",
      "imgoing": null,
@@ -939,8 +973,86 @@
      "goingtocount": "0",
      "tickets": true,
      "ticketpricing": {
-      "minPrice": 0,
-      "maxPrice": 5
+      "minPrice": 15,
+      "maxPrice": 30
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": true,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#888888",
+     "currency": "EUR",
+     "artists": [
+      {
+       "artistid": "123595648",
+       "name": "danny p",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/8/123595648_b1396b54_1024.jpg",
+       "spotifyartisturl": "spotify:artist:1VXEjgYHxCIHIJhf9GDdN4"
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "61",
+       "name": "Electronic"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43195487",
+     "listingid": "2473979",
+     "isSBT": false,
+     "uniquelistingidentifier": "2473979",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "CLUB",
+     "eventname": "Shelleys Laserdome Reunion 2027",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 68371,
+      "name": "Keele SU (Keele University Students' Union)",
+      "address": "Keele University, Keele Rd, Newcastle-under-Lyme",
+      "town": "Newcastle-under-Lyme",
+      "postcode_lookup": "Newcastle-under-lyme",
+      "postcode": "ST5 5BJ",
+      "region": "Staffordshire",
+      "country": "GB",
+      "phone": "01782 733700",
+      "latitude": 53.002292,
+      "longitude": -2.270663,
+      "type": "live",
+      "rating": 4,
+      "reviewCount": 810
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/0/e/f/2473979_b84e86f1_shelleys-laserdome-reunion-2027_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/0/e/f/2473979_b84e86f1_shelleys-laserdome-reunion-2027.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/0/e/f/2473979_b84e86f1_shelleys-laserdome-reunion-2027_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/0/e/f/2473979_b84e86f1_shelleys-laserdome-reunion-2027_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Newcastle-under-lyme/Keele-SU-%28Keele-University-Students%27-Union%29/Shelleys-Laserdome-Reunion-2027/43195487/",
+     "date": "2027-11-20",
+     "startdate": "2027-11-20T19:00:00+00:00",
+     "enddate": "2027-11-21T03:00:00+00:00",
+     "description": "Shelleys is back bigger than ever",
+     "openingtimes": {
+      "doorsopen": "19:00",
+      "doorsclose": "03:00",
+      "lastentry": "01:30"
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 20,
+      "maxPrice": 20
      },
      "entryprice": "",
      "eventvisibility": "public",
@@ -951,61 +1063,72 @@
      },
      "headerHex": "#080808",
      "currency": "GBP",
-     "artists": [],
+     "artists": [
+      {
+       "artistid": "123538848",
+       "name": "Daz Willott",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/8/123538848_1_1024.jpg",
+       "spotifyartisturl": null
+      }
+     ],
      "genres": [
       {
-       "genreid": "3",
-       "name": "UK Garage"
+       "genreid": "1",
+       "name": "House"
       },
       {
-       "genreid": "8",
-       "name": "Drum and Bass"
+       "genreid": "15",
+       "name": "Acid House"
+      },
+      {
+       "genreid": "19",
+       "name": "Old Skool"
       }
      ],
      "healthAndSafety": []
     },
     {
-     "id": "43147767",
-     "listingid": "2465971",
+     "id": "42729479",
+     "listingid": "2339790",
      "isSBT": false,
-     "uniquelistingidentifier": "2465971",
+     "uniquelistingidentifier": "2339790",
      "hascollapsedresults": false,
      "countcollapsedresults": 0,
-     "EventCode": "LIVE",
-     "eventname": "E.N.D Rave Buzz NYE",
+     "EventCode": "FEST",
+     "eventname": "Timescape Festival 2027",
      "cancelled": "0",
      "cancellationDate": "",
      "cancellationType": "",
      "cancellationReason": "",
      "rescheduledDate": "",
      "venue": {
-      "id": 142941,
-      "name": "North Quay",
-      "address": "Lord Street",
-      "town": "North Quay",
-      "postcode_lookup": "",
-      "postcode": "",
-      "region": "",
-      "country": "IM",
+      "id": 111727,
+      "name": "Abbots Ripton Cambridgeshire",
+      "address": "Grange Cottage, Abbots Ripton",
+      "town": "Huntingdon",
+      "postcode_lookup": "Peterborough",
+      "postcode": "PE28 2PH",
+      "region": "Cambridgeshire",
+      "country": "GB",
       "phone": "",
-      "latitude": 55.3781729,
-      "longitude": -3.435973,
-      "type": "Other",
-      "rating": 0,
-      "reviewCount": 0
+      "latitude": 52.381072,
+      "longitude": -0.16606,
+      "type": "Outdoors",
+      "rating": 4,
+      "reviewCount": 178
      },
-     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/1/8/f/2465971_08b1fad3_e-n-d-rave-buzz-nye_th.jpg",
-     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/1/8/f/2465971_08b1fad3_e-n-d-rave-buzz-nye.jpg",
-     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/1/8/f/2465971_08b1fad3_e-n-d-rave-buzz-nye_1024.jpg",
-     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/1/8/f/2465971_08b1fad3_e-n-d-rave-buzz-nye_1024.webp",
-     "link": "https://www.skiddle.com/whats-on/Unknown/North-Quay/END-Rave-Buzz-NYE/43147767/",
-     "date": "2026-12-31",
-     "startdate": "2026-12-31T19:00:00+00:00",
-     "enddate": "2027-01-01T01:00:00+00:00",
-     "description": "E.N.D RAVE BUZZ - NEW YEAR'S EVE 2026",
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/8/8/2/2339790_e51b66bd_timescape-festival-2027_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/8/8/2/2339790_e51b66bd_timescape-festival-2027.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/8/8/2/2339790_e51b66bd_timescape-festival-2027_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/8/8/2/2339790_e51b66bd_timescape-festival-2027_1024.webp",
+     "link": "https://www.skiddle.com/festivals/timescape-festival/",
+     "date": "2027-08-13",
+     "startdate": "2027-08-13T12:30:00+00:00",
+     "enddate": "2027-08-15T23:00:00+00:00",
+     "description": "Timescape returns for its three days & nights of non-stop music community festival. Spreading across five unique multi-genre stages.",
      "openingtimes": {
-      "doorsopen": "19:00",
-      "doorsclose": "01:00",
+      "doorsopen": "12:30",
+      "doorsclose": "23:00",
       "lastentry": "19:00"
      },
      "minage": "18",
@@ -1014,83 +1137,78 @@
      "goingtocount": "0",
      "tickets": true,
      "ticketpricing": {
-      "minPrice": 22.5,
-      "maxPrice": 22.5
+      "minPrice": 10,
+      "maxPrice": 187.5
      },
      "entryprice": "",
      "eventvisibility": "public",
      "ticketUrl": "",
      "hotSeller": false,
+     "festivalId": 3183,
+     "festival": {
+      "id": 3183,
+      "name": "Timescape Festival ",
+      "earliestStartDate": null
+     },
      "rep": {
       "enabled": false
      },
-     "headerHex": "#080808",
+     "headerHex": "#1888e8",
      "currency": "GBP",
-     "artists": [],
-     "genres": [],
-     "healthAndSafety": []
-    },
-    {
-     "id": "43231177",
-     "listingid": "2479054",
-     "isSBT": false,
-     "uniquelistingidentifier": "2479054",
-     "hascollapsedresults": false,
-     "countcollapsedresults": 0,
-     "EventCode": "LIVE",
-     "eventname": "D:MODE - The Ultimate Depeche Mode tribute",
-     "cancelled": "0",
-     "cancellationDate": "",
-     "cancellationType": "",
-     "cancellationReason": "",
-     "rescheduledDate": "",
-     "venue": {
-      "id": 143297,
-      "name": "Bank Lane Waterford",
-      "address": "3 Bank Lane",
-      "town": "Waterford",
-      "postcode_lookup": "Ireland",
-      "postcode": "",
-      "region": "Ireland",
-      "country": "IE",
-      "phone": "",
-      "latitude": 52.2593253,
-      "longitude": -7.1061741,
-      "type": "live",
-      "rating": 0,
-      "reviewCount": 0
-     },
-     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/6/3/4/2479054_79497666_D-MODE---The-Ultimate-Depeche-Mode-tribute_th.jpg",
-     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/6/3/4/2479054_79497666_D-MODE---The-Ultimate-Depeche-Mode-tribute.jpg",
-     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/6/3/4/2479054_79497666_D-MODE---The-Ultimate-Depeche-Mode-tribute_1024.jpg",
-     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/6/3/4/2479054_79497666_D-MODE---The-Ultimate-Depeche-Mode-tribute_1024.webp",
-     "link": "https://www.skiddle.com/whats-on/Ireland/Bank-Lane-Waterford/DMODE---The-Ultimate-Depeche-Mode-tribute/43231177/",
-     "date": "2027-01-16",
-     "startdate": "2027-01-16T20:00:00+00:00",
-     "enddate": "2027-01-16T23:30:00+00:00",
-     "description": "This homage to Depeche Mode spans everything from electro-pop classics like 'New Life' right through to 'Enjoy the Silence' and beyond.",
-     "openingtimes": {
-      "doorsopen": "20:00",
-      "doorsclose": "23:30",
-      "lastentry": ""
-     },
-     "minage": "",
-     "imgoing": null,
-     "goingtos": 0,
-     "goingtocount": "0",
-     "tickets": false,
-     "ticketpricing": null,
-     "entryprice": "0",
-     "eventvisibility": "public",
-     "ticketUrl": "",
-     "hotSeller": false,
-     "rep": {
-      "enabled": false
-     },
-     "headerHex": "#080818",
-     "currency": "EUR",
-     "artists": [],
-     "genres": [],
+     "artists": [
+      {
+       "artistid": "123537418",
+       "name": "Ian Van Dahl",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/8/123537418_2_1024.jpg",
+       "spotifyartisturl": "spotify:artist:27IuDZNaLuEtupD8QZftiZ"
+      },
+      {
+       "artistid": "123460996",
+       "name": "John O'Callaghan",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/6/123460996_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:6H2JQ8igAAa5UBr2u496mb"
+      },
+      {
+       "artistid": "123460989",
+       "name": "Lange",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/9/123460989_1_267.jpg",
+       "spotifyartisturl": "spotify:artist:0zgmzl8NLEOsqYNOQcSmAA"
+      },
+      {
+       "artistid": "123487580",
+       "name": "Richard Durand",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/0/123487580_267.jpg",
+       "spotifyartisturl": "spotify:artist:7wne8sUhTAJdIsnuO4GjnR"
+      },
+      {
+       "artistid": "123517680",
+       "name": "Craig Connelly",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/0/123517680_1_267.jpg",
+       "spotifyartisturl": "spotify:artist:78UUH1buA0gDtDnkX2dPgL"
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "2",
+       "name": "Trance"
+      },
+      {
+       "genreid": "16",
+       "name": "Hard House"
+      },
+      {
+       "genreid": "17",
+       "name": "Psy/GoaTrance"
+      },
+      {
+       "genreid": "28",
+       "name": "Hard Trance"
+      },
+      {
+       "genreid": "61",
+       "name": "Electronic"
+      }
+     ],
      "healthAndSafety": []
     },
     {
@@ -1247,9 +1365,9 @@
     }
    ],
    "elastic": {
-    "timing": 9
+    "timing": 14
    },
-   "requestId": "api_6b1567e4b2c3d9.78241895"
+   "requestId": "api_6b15706aa9c104.40948533"
   }
  },
  {
@@ -1662,9 +1780,9 @@
     }
    ],
    "elastic": {
-    "timing": 7
+    "timing": 8
    },
-   "requestId": "api_6b1567eab34195.22038617"
+   "requestId": "api_6b15706b7c0258.17092223"
   }
  },
  {
@@ -2078,9 +2196,9 @@
     }
    ],
    "elastic": {
-    "timing": 13
+    "timing": 8
    },
-   "requestId": "api_6b1567eb68ce43.90973318"
+   "requestId": "api_6b15706bc68d42.93596597"
   }
  },
  {
@@ -2643,9 +2761,9 @@
     }
    ],
    "elastic": {
-    "timing": 6
+    "timing": 9
    },
-   "requestId": "api_6b1567ec158382.33894029"
+   "requestId": "api_6b157077edf312.32895157"
   }
  },
  {
@@ -3180,7 +3298,7 @@
    "elastic": {
     "timing": 2
    },
-   "requestId": "api_6b1567ecab6432.89957753"
+   "requestId": "api_6b157078d66624.06418666"
   }
  },
  {
@@ -3604,7 +3722,7 @@
    "elastic": {
     "timing": 9
    },
-   "requestId": "api_6b1567ed2d3149.22043868"
+   "requestId": "api_6b15707904d5b1.80110392"
   }
  },
  {
@@ -4043,9 +4161,9 @@
     }
    ],
    "elastic": {
-    "timing": 5
+    "timing": 4
    },
-   "requestId": "api_6b1567ee07c4c3.17716862"
+   "requestId": "api_6b15707beb13a5.48028616"
   }
  },
  {
@@ -4545,9 +4663,9 @@
     }
    ],
    "elastic": {
-    "timing": 4
+    "timing": 6
    },
-   "requestId": "api_6b1567eec6cdb8.34399517"
+   "requestId": "api_6b15707c45c342.24666291"
   }
  },
  {
@@ -4967,9 +5085,9 @@
     }
    ],
    "elastic": {
-    "timing": 6
+    "timing": 5
    },
-   "requestId": "api_6b1567ef129839.05546816"
+   "requestId": "api_6b15707c9c6799.77889738"
   }
  }
 ]

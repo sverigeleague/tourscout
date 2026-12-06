@@ -1,6 +1,6 @@
 # Live check
 
-Run: 2026-12-06T13:49:18.523Z
+Run: 2026-12-06T14:25:38.069Z
 
 ## Keys found
 - TICKETMASTER_API_KEY: no
@@ -30,13 +30,13 @@ Run: 2026-12-06T13:49:18.523Z
 
 ## Ticket sources
 ### SeatGeek
-- Fontaines D.C.: 25 dates (545 ms) · US Canada
-- Arctic Monkeys: 0 dates (278 ms)
-- Sam Fender: 11 dates (338 ms) · US Canada
-- Dua Lipa: 2 dates (503 ms) · US
-- Fred again..: 0 dates (284 ms)
-- Ella Langley: 32 dates (521 ms) · US Canada
-- Coldplay: 0 dates (512 ms)
+- Fontaines D.C.: 25 dates (320 ms) · US Canada
+- Arctic Monkeys: 0 dates (250 ms)
+- Sam Fender: 11 dates (286 ms) · US Canada
+- Dua Lipa: 2 dates (625 ms) · US
+- Fred again..: 0 dates (229 ms)
+- Ella Langley: 32 dates (405 ms) · US Canada
+- Coldplay: 0 dates (205 ms)
 - Fields filled: date 100%, time 93%, venue 100%, city 100%, country 100%, lat 100%, url 100%, priceMin 0%, status 100%
 - Example:
 ```json
@@ -65,13 +65,13 @@ Run: 2026-12-06T13:49:18.523Z
 ```
 
 ### Skiddle
-- Fontaines D.C.: 14 dates (6955 ms) · FR HU AU NZ IN PT NL AR US BR CL ES
-- Arctic Monkeys: 0 dates (438 ms)
-- Sam Fender: 2 dates (1530 ms) · BE GB
-- Dua Lipa: 1 dates (229 ms) · US
-- Fred again..: 0 dates (1880 ms)
-- Ella Langley: 1 dates (266 ms) · US
-- Coldplay: 0 dates (220 ms)
+- Fontaines D.C.: 14 dates (4945 ms) · FR HU AU NZ IN PT NL AR US BR CL ES
+- Arctic Monkeys: 0 dates (306 ms)
+- Sam Fender: 2 dates (13066 ms) · BE GB
+- Dua Lipa: 1 dates (142 ms) · US
+- Fred again..: 0 dates (3265 ms)
+- Ella Langley: 1 dates (240 ms) · US
+- Coldplay: 0 dates (352 ms)
 - Fields filled: date 100%, time 100%, venue 100%, city 100%, country 100%, lat 89%, url 100%, priceMin 0%, status 100%
 - Example:
 ```json
@@ -105,13 +105,13 @@ Run: 2026-12-06T13:49:18.523Z
 ```
 
 ### Artist website
-- Fontaines D.C.: 0 dates (2608 ms)
-- Arctic Monkeys: 0 dates (1937 ms)
-- Sam Fender: 0 dates (6107 ms)
-- Dua Lipa: 0 dates (3133 ms)
-- Fred again..: 0 dates (1974 ms)
-- Ella Langley: 0 dates (8544 ms)
-- Coldplay: 0 dates (3188 ms)
+- Fontaines D.C.: 0 dates (5889 ms)
+- Arctic Monkeys: 0 dates (5351 ms)
+- Sam Fender: 0 dates (1621 ms)
+- Dua Lipa: 0 dates (3369 ms)
+- Fred again..: 0 dates (1537 ms)
+- Ella Langley: 0 dates (2381 ms)
+- Coldplay: 0 dates (3123 ms)
 
 ## Claude (reading a post)
 - Read by: cheap · artist: Fontaines D.C. · 3 dates: 2099-03-14 Berlin, 2099-03-16 Amsterdam, 2099-03-18 Paris
