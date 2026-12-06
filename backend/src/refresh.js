@@ -8,11 +8,11 @@ import { storeKey } from './eventStore.js';
 export async function refreshDue({
   store, env, aggregateImpl = aggregate, limit = 200, concurrency = 2, pauseMs = 300, log = () => {},
 } = {}) {
-  const due = store.entries()
+  const allDue = store.entries()
     .filter(([, e]) => store.state(e) !== 'fresh')
-    .sort(([, a], [, b]) => (b.hits - a.hits) || ((b.lastHit ?? 0) - (a.lastHit ?? 0)) || (a.at - b.at))
-    .slice(0, limit);
-  const report = { due: due.length, refreshed: 0, failed: 0 };
+    .sort(([, a], [, b]) => (b.hits - a.hits) || ((b.lastHit ?? 0) - (a.lastHit ?? 0)) || (a.at - b.at));
+  const due = allDue.slice(0, limit);
+  const report = { due: allDue.length, refreshed: 0, failed: 0 };
   let i = 0;
   async function worker() {
     while (i < due.length) {
