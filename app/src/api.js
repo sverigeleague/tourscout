@@ -57,3 +57,8 @@ export const POST_SOURCES = new Set(['announcement', 'instagram', 'x', 'bluesky'
 export function sourceLabel(s) {
   return SOURCE_LABELS[s] ?? s.charAt(0).toUpperCase() + s.slice(1);
 }
+
+// Artists with upcoming dates already stored on the server (home screen).
+export function fetchFeatured({ signal } = {}) {
+  return request('/api/featured', { signal });
+}

@@ -6,6 +6,7 @@ import { StatusBar } from 'expo-status-bar';
 import EventCard from './src/EventCard';
 import ArtistSearch from './src/ArtistSearch';
 import AnnouncementPanel from './src/AnnouncementPanel';
+import FeaturedArtists from './src/FeaturedArtists';
 import { fetchTourDates, sourceLabel } from './src/api';
 import { useTheme } from './src/theme';
 
@@ -49,6 +50,8 @@ export default function App() {
             setState({ status: 'done', data, error: null });
           }}
         />
+
+        {state.status === 'idle' && <FeaturedArtists theme={t} onPick={search} />}
 
         {state.status === 'loading' && <ActivityIndicator style={{ marginTop: 32 }} color={t.accent} />}
 

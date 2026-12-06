@@ -29,7 +29,15 @@ To try it on your phone, install **Expo Go**, scan the QR code from `npx expo st
 
 ## Get real data
 
-**Every sign-up link, and what each key costs, is in [docs/API_KEYS.md](docs/API_KEYS.md).**
+**Every sign-up link, and what each key costs, is in [docs/API_KEYS.md](docs/API_KEYS.md).** Pending applications: [docs/TODO.md](docs/TODO.md).
+
+### Keeping the site fast
+
+Searches are answered from stored results, not by asking every ticket seller while the user waits:
+- `npm run refresh -- --discover` (once, then weekly): adds artists touring Europe, found on Ticketmaster (~40 API calls), and fetches their dates.
+- `npm run refresh` (hourly, from cron): refreshes results older than 6 hours, most-searched artists first, at most `REFRESH_LIMIT` per run.
+- The server serves stored results instantly. A result older than 6 hours is still served, and refreshed in the background. Only an artist nobody has searched before is fetched live.
+- Responses are gzipped and carry ETag and Cache-Control, so a CDN in front of the backend can answer repeat requests.
 
 Add keys to `backend/.env`. Any provider without a key is skipped.
 
