@@ -164,6 +164,8 @@ function send(res, status, body) {
 }
 
 server.listen(PORT, () => {
+  // Catalogue feeds (Eventim, See Tickets, DICE) start downloading now, so the first search doesn't wait.
+  for (const p of ALL_PROVIDERS) if (p.warm && p.isEnabled(env)) p.warm(env);
   const on = ALL_PROVIDERS.filter((p) => p.isEnabled(env)).map((p) => p.name);
   console.log(`tourscout backend on http://localhost:${PORT}  providers: ${on.join(', ') || 'none'}`
     + `  artist search: ${spotify.isEnabled(env) ? 'spotify' : env.USE_MOCK === '1' ? 'demo' : 'off'}`

@@ -15,7 +15,21 @@ These links weren't checked from the build environment (it can't reach these sit
 | Skiddle | https://www.skiddle.com/api/join.php | `SKIDDLE_API_KEY` | Free | UK gigs, clubs and festivals. |
 | MusicBrainz | https://musicbrainz.org/doc/MusicBrainz_API | `MUSICBRAINZ_CONTACT` (an email or URL, no key) | Free | Finds each artist's website and social accounts. About 1 request a second. |
 
-Partner or affiliate access only, no self-serve key: **Eventim, See Tickets, DICE, AXS, Fnac Spectacles, Ticketswap**. Eventim and See Tickets run affiliate programmes (See Tickets through Awin, https://www.awin.com). For the others, contact their partnerships teams. See the coverage table in the README.
+### Eventim, See Tickets, DICE (no open API; adapters are built and waiting)
+
+| Source | How to get access | `.env` setting | Cost |
+|---|---|---|---|
+| Eventim | Join Awin as a publisher (https://www.awin.com), apply to the Eventim programme for each country you want (eventim.de, .at, .ch, .nl, .it, .co.uk ...), then build a product feed in Awin's **Create-a-Feed** tool and copy its download URL. | `EVENTIM_FEED_URL`, optional `EVENTIM_FEED_COLUMNS` | Free; you earn commission on sales |
+| See Tickets | Same route: apply to See Tickets (UK and Europe) on Awin, build a feed, copy the URL. | `SEETICKETS_FEED_URL`, optional `SEETICKETS_FEED_COLUMNS` | Free; commission |
+| DICE | Email DICE's partnerships team (via https://dice.fm/partners) and ask for events API access for a discovery app. DICE's Partner API covers only your own events, so ask specifically for the **events API** (`events-api.dice.fm`). | `DICE_API_KEY`, optional `DICE_CITIES` | Unknown |
+
+Things to know:
+- **Awin's terms can restrict price comparison.** Read each programme's terms before launch. Tourscout lists every seller side by side and keeps the buy button neutral, which you may need to explain in your application.
+- **Feed columns weren't checked against a real feed.** The adapter guesses the date, venue and city columns. If those come out empty, open the feed, find the right columns, and set e.g. `EVENTIM_FEED_COLUMNS={"date":"custom_1","venue":"custom_2","city":"custom_3"}`.
+- **Never use a DICE key copied from a venue's ticket widget.** Some projects do; that key was issued to the venue, and using it is unauthorised.
+- Feeds are downloaded when the server starts and every 6 hours, and only when they changed (an unchanged feed costs one empty response).
+
+Partner access only, not built: **AXS, Fnac Spectacles, Ticketswap, Resident Advisor**. See the coverage table in the README.
 
 ## Features
 
@@ -63,3 +77,18 @@ Rough costs at current list prices (Haiku 5.5: $0.10 / $0.50 per million input /
 Free APIs have request limits rather than prices. Tourscout stays under them by caching: search results for 10 minutes, the Spotify token until it expires, and MusicBrainz lookups for a day.
 
 To change the models (for example, after testing quality on your own posts): `EXTRACTION_CHEAP_MODEL`, `EXTRACTION_STRONG_MODEL`.
+
+## How to hand the keys over
+
+Never paste a key into the chat.
+
+**Running Tourscout on your own computer or server:** copy `backend/.env.example` to `backend/.env` and fill in the values. `.env` is ignored by git, so it won't be committed.
+
+**Letting Claude use them in a cloud session (to check the adapters against live data):**
+1. Open the cloud environment menu in the session's title bar and choose **Edit**.
+2. Under **Environment variables**, add each key with exactly the name from the tables above, one per line, e.g. `TICKETMASTER_API_KEY=...`. The Anthropic key must go here; Anthropic keys can't be saved as network secrets.
+3. Start a new session; it picks the variables up. Then ask Claude to verify the adapters.
+
+The cloud sandbox currently blocks these providers' hosts. Once your keys are in, Claude will ask (with an approval prompt) to allow just those hosts. Environment variables are stored in plain text and readable by anyone who uses that environment, so use keys you can revoke, and keep production keys on your server.
+
+For the hosting provider at launch (Fly.io, Railway, Render), put the same names in its secrets settings.

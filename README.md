@@ -66,9 +66,9 @@ Status: **live** = adapter written and switched on with a key · **adapter** = w
 | Songkick | Global, strong in Europe | Partner API | adapter |
 | Skiddle | UK | Public API (free key) | adapter |
 | SeatGeek | Mostly US, some UK | Public API (free key) | adapter |
-| Eventim (incl. TicketOne, Ticketcorner, oeticket) | DE, AT, CH, IT, NL and more | Affiliate feed / partner programme | gap |
-| See Tickets | UK, NL, FR, ES | Affiliate feed | gap |
-| DICE | UK, FR, ES, IT, DE | Partner API | gap |
+| Eventim (incl. TicketOne, Ticketcorner, oeticket) | DE, AT, CH, IT, NL and more | Awin affiliate product feed (`EVENTIM_FEED_URL`) | adapter (unverified) |
+| See Tickets | UK, NL, FR, ES | Awin affiliate product feed (`SEETICKETS_FEED_URL`) | adapter (unverified) |
+| DICE | UK, FR, ES, IT, DE | Events API with a key DICE issues to you (`DICE_API_KEY`) | adapter (unverified) |
 | AXS | UK, SE, DE | Partner programme | gap |
 | Fnac Spectacles / France Billet | FR | Affiliate feed | gap |
 | Ticketswap | NL and across Europe (resale) | Partner programme | gap |

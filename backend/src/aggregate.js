@@ -3,6 +3,9 @@ import * as bandsintown from './providers/bandsintown.js';
 import * as seatgeek from './providers/seatgeek.js';
 import * as songkick from './providers/songkick.js';
 import * as skiddle from './providers/skiddle.js';
+import * as eventim from './providers/eventim.js';
+import * as seetickets from './providers/seetickets.js';
+import * as dice from './providers/dice.js';
 import * as website from './providers/website.js';
 import * as announcement from './providers/announcement.js';
 import * as mock from './providers/mock.js';
@@ -10,7 +13,7 @@ import { mergeEvents } from './dedupe.js';
 
 // Add new providers here. Each exports: name, label, isEnabled(env), fetchEvents(artist, env, opts).
 // opts: { fetchImpl, spotifyId } - spotifyId is set when the user picked an exact artist.
-export const ALL_PROVIDERS = [ticketmaster, bandsintown, seatgeek, songkick, skiddle, website, announcement, mock];
+export const ALL_PROVIDERS = [ticketmaster, bandsintown, seatgeek, songkick, skiddle, eventim, seetickets, dice, website, announcement, mock];
 
 const PROVIDER_TIMEOUT_MS = 8000;
 

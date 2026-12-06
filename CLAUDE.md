@@ -12,6 +12,7 @@ A consumer app (web + iOS + Android) that shows every upcoming tour date for an 
   - `src/spotify.js`: artist search (identity only; Spotify has no concert data). `spotifyId` is passed to every provider as `opts.spotifyId`.
   - `src/announcements.js`: Claude reads dates from a pasted post or screenshot; stored (memory or `ANNOUNCEMENTS_FILE`) and served by `providers/announcement.js`.
   - `src/providers/website.js` + `src/robots.js`: official homepage via MusicBrainz, robots.txt check, schema.org JSON-LD events.
+  - `src/feeds.js`: catalogue feeds downloaded in the background with ETag/304 (Awin CSV feeds for `providers/eventim.js` and `providers/seetickets.js` via `awinFeed.js`; city listings for `providers/dice.js`). Providers with a `warm(env)` start downloading at server start.
   - `src/musicbrainz.js`: artist ID, homepage and social handles (shared by the website adapter and the social scan).
   - `src/social/`: the scheduled social scan (`npm run scan`, `scripts/scan.js`): Instagram Business Discovery, X, Bluesky through official APIs. Found dates go into the same store as shared posts, with their platform as the source.
   - `src/claudeBatch.js`: background Claude reads through the Message Batches API (queue, send, collect next run).
@@ -22,13 +23,13 @@ A consumer app (web + iOS + Android) that shows every upcoming tour date for an 
 - App: `cd app && npm install && npx expo install --fix && npm run web`
 
 ## Status
-- Backend: tested with mocked HTTP responses. **Not yet tested against the live provider APIs.** The Songkick and Skiddle adapters were written without official response docs (field names come from other projects' code), so check them first. The same goes for the Spotify, MusicBrainz, Claude, Instagram, X and Bluesky calls (artist search, website lookup, post reading), which were tested only against fake responses. First job with real keys: check each adapter's field mapping against real responses, and add a recorded response for each to `test/` as a fixture.
+- Backend: tested with mocked HTTP responses. **Not yet tested against the live provider APIs.** The Songkick, Skiddle, Eventim, See Tickets and DICE adapters were written without official response docs (field names come from other projects' code), so check them first. The same goes for the Spotify, MusicBrainz, Claude, Instagram, X and Bluesky calls (artist search, website lookup, post reading), which were tested only against fake responses. First job with real keys: check each adapter's field mapping against real responses, and add a recorded response for each to `test/` as a fixture.
 - App: installs cleanly, bundles, and runs on **web** against the mock backend (`USE_MOCK=1`): artist autocomplete, search, list, light/dark, buy links, sharing a post (text + screenshot), and the error state when the backend is down. **Not yet run on iOS or Android.**
 - Shared posts are user-submitted and go live with no review. **Before launch:** add moderation (review queue or trust rules), rate limiting on `POST /api/announcements`, and a way to remove bad dates.
 
 ## Roadmap (rough priority)
 1. Verify adapters against live APIs; add fixtures.
-2. Add sources: Eventim, See Tickets, DICE, AXS, Resident Advisor where access exists (Songkick and Skiddle adapters exist; see the coverage table in README.md). Festival lineups are a big gap.
+2. Add sources: AXS, Resident Advisor where access exists (Songkick, Skiddle, Eventim/See Tickets via Awin feeds and DICE adapters exist; never use a DICE key taken from a venue widget; see the coverage table in README.md). Festival lineups are a big gap.
 3. Artist ID across providers: Spotify search is in, and Ticketmaster and the website lookup use the ID. Next: Songkick/Bandsintown/SeatGeek by MusicBrainz ID where they accept it.
 4. Accounts + "follow artist" + push alerts for new dates (Expo Notifications). Import artists from Spotify or Apple Music.
 5. Background job that refreshes followed artists and stores events in Postgres instead of fetching live per request.
