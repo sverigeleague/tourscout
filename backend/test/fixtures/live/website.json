@@ -7,172 +7,165 @@
    "id": "8f2b9c79-d3bd-4817-b3b1-9b3bdce9ce6d",
    "relations": [
     {
-     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-     "artist": {
-      "sort-name": "Fontaines D.C.",
-      "country": "IE",
-      "disambiguation": "",
-      "name": "Fontaines D.C.",
-      "type": "Group",
-      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
-      "id": "fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68"
-     },
-     "source-credit": "",
-     "direction": "backward",
+     "attributes": [],
+     "ended": false,
+     "begin": null,
+     "end": null,
+     "attribute-values": {},
      "attribute-ids": {},
-     "target-credit": "",
+     "direction": "backward",
+     "source-credit": "",
+     "artist": {
+      "id": "fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "type": "Group",
+      "name": "Fontaines D.C.",
+      "disambiguation": "",
+      "country": "IE",
+      "sort-name": "Fontaines D.C."
+     },
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
      "target-type": "artist",
      "type": "free streaming",
-     "begin": null,
-     "ended": false,
-     "attributes": [],
-     "attribute-values": {},
-     "end": null
+     "target-credit": ""
     }
    ]
   }
  },
  {
   "url": "https://musicbrainz.org/ws/2/artist/fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68?inc=url-rels&fmt=json",
-  "status": 503,
-  "body": {
-   "error": "The MusicBrainz web server is currently busy. Please try again later."
-  }
- },
- {
-  "url": "https://musicbrainz.org/ws/2/artist/fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68?inc=url-rels&fmt=json",
   "status": 200,
   "body": {
-   "disambiguation": "",
-   "type": "Group",
-   "area": {
-    "id": "390b05d4-11ec-3bce-a343-703a366b34a5",
-    "type-id": null,
-    "name": "Ireland",
-    "sort-name": "Ireland",
-    "type": null,
-    "disambiguation": "",
-    "iso-3166-1-codes": [
-     "IE"
-    ]
-   },
-   "end-area": null,
    "gender": null,
+   "sort-name": "Fontaines D.C.",
+   "ipis": [],
+   "relations": [
+    {
+     "url": {
+      "resource": "https://www.allmusic.com/artist/mn0003768677",
+      "id": "90900d6e-78a7-418b-b407-0d96420e9758"
+     },
+     "attributes": [],
+     "attribute-ids": {},
+     "end": null,
+     "source-credit": "",
+     "type": "allmusic",
+     "attribute-values": {},
+     "target-credit": "",
+     "ended": false,
+     "direction": "forward",
+     "target-type": "url",
+     "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
+     "begin": null
+    },
+    {
+     "ended": false,
+     "source-credit": "",
+     "type": "bandcamp",
+     "target-credit": "",
+     "attribute-values": {},
+     "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+     "begin": null,
+     "direction": "forward",
+     "target-type": "url",
+     "url": {
+      "resource": "https://fontainesdc.bandcamp.com/",
+      "id": "7304cb2f-cdc0-496c-8b56-47705978fc43"
+     },
+     "end": null,
+     "attributes": [],
+     "attribute-ids": {}
+    },
+    {
+     "end": null,
+     "attributes": [],
+     "attribute-ids": {},
+     "url": {
+      "id": "438efabc-3539-47d6-b5f0-f440c6f9df1f",
+      "resource": "https://www.bandsintown.com/a/8296081"
+     },
+     "type-id": "ea45ed3d-2d5e-456e-8c32-94b6f51426e2",
+     "begin": null,
+     "direction": "forward",
+     "target-type": "url",
+     "ended": false,
+     "type": "bandsintown",
+     "source-credit": "",
+     "attribute-values": {},
+     "target-credit": ""
+    },
+    {
+     "attributes": [],
+     "attribute-ids": {},
+     "end": null,
+     "url": {
+      "id": "dce92f51-b0de-42d6-b381-f7a4fc9c23c6",
+      "resource": "https://concertspunk.fr/band/fontaines-d-c-0072133"
+     },
+     "direction": "forward",
+     "target-type": "url",
+     "begin": null,
+     "type-id": "4fb0eeec-a6eb-4ae3-ad52-b55765b94e8f",
+     "attribute-values": {},
+     "target-credit": "",
+     "type": "discography page",
+     "source-credit": "",
+     "ended": false
+    },
+    {
+     "ended": false,
+     "source-credit": "",
+     "type": "discogs",
+     "target-credit": "",
+     "attribute-values": {},
+     "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+     "begin": null,
+     "target-type": "url",
+     "direction": "forward",
+     "url": {
+      "resource": "https://www.discogs.com/artist/6322880",
+      "id": "083e5253-b15c-459c-bf0a-94871410be62"
+     },
+     "end": null,
+     "attribute-ids": {},
+     "attributes": []
+    }
+   ],
+   "id": "fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68",
    "isnis": [
     "000000047120211X"
    ],
    "begin-area": {
+    "type-id": null,
     "name": "Dublin",
-    "id": "462e7952-4fa9-43cd-bc24-2c5c9cd5dd47",
-    "disambiguation": "",
     "type": null,
     "sort-name": "Dublin",
-    "type-id": null
+    "id": "462e7952-4fa9-43cd-bc24-2c5c9cd5dd47",
+    "disambiguation": ""
    },
-   "sort-name": "Fontaines D.C.",
+   "end-area": null,
+   "name": "Fontaines D.C.",
    "life-span": {
-    "end": null,
     "ended": false,
+    "end": null,
     "begin": "2014"
    },
-   "ipis": [],
-   "relations": [
-    {
-     "attributes": [],
-     "attribute-ids": {},
-     "end": null,
-     "target-type": "url",
-     "begin": null,
-     "type": "allmusic",
-     "source-credit": "",
-     "target-credit": "",
-     "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
-     "url": {
-      "id": "90900d6e-78a7-418b-b407-0d96420e9758",
-      "resource": "https://www.allmusic.com/artist/mn0003768677"
-     },
-     "attribute-values": {},
-     "ended": false,
-     "direction": "forward"
-    },
-    {
-     "source-credit": "",
-     "type": "bandcamp",
-     "begin": null,
-     "end": null,
-     "target-type": "url",
-     "attribute-ids": {},
-     "attributes": [],
-     "direction": "forward",
-     "ended": false,
-     "attribute-values": {},
-     "url": {
-      "id": "7304cb2f-cdc0-496c-8b56-47705978fc43",
-      "resource": "https://fontainesdc.bandcamp.com/"
-     },
-     "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
-     "target-credit": ""
-    },
-    {
-     "begin": null,
-     "type": "bandsintown",
-     "source-credit": "",
-     "attributes": [],
-     "attribute-ids": {},
-     "end": null,
-     "target-type": "url",
-     "url": {
-      "resource": "https://www.bandsintown.com/a/8296081",
-      "id": "438efabc-3539-47d6-b5f0-f440c6f9df1f"
-     },
-     "attribute-values": {},
-     "ended": false,
-     "direction": "forward",
-     "target-credit": "",
-     "type-id": "ea45ed3d-2d5e-456e-8c32-94b6f51426e2"
-    },
-    {
-     "type": "discography page",
-     "source-credit": "",
-     "begin": null,
-     "attribute-ids": {},
-     "target-type": "url",
-     "end": null,
-     "attributes": [],
-     "ended": false,
-     "direction": "forward",
-     "url": {
-      "resource": "https://concertspunk.fr/band/fontaines-d-c-0072133",
-      "id": "dce92f51-b0de-42d6-b381-f7a4fc9c23c6"
-     },
-     "attribute-values": {},
-     "type-id": "4fb0eeec-a6eb-4ae3-ad52-b55765b94e8f",
-     "target-credit": ""
-    },
-    {
-     "attribute-ids": {},
-     "target-type": "url",
-     "end": null,
-     "attributes": [],
-     "type": "discogs",
-     "source-credit": "",
-     "begin": null,
-     "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
-     "target-credit": "",
-     "ended": false,
-     "direction": "forward",
-     "url": {
-      "id": "083e5253-b15c-459c-bf0a-94871410be62",
-      "resource": "https://www.discogs.com/artist/6322880"
-     },
-     "attribute-values": {}
-    }
-   ],
+   "type": "Group",
+   "area": {
+    "sort-name": "Ireland",
+    "type": null,
+    "id": "390b05d4-11ec-3bce-a343-703a366b34a5",
+    "disambiguation": "",
+    "iso-3166-1-codes": [
+     "IE"
+    ],
+    "type-id": null,
+    "name": "Ireland"
+   },
+   "disambiguation": "",
    "gender-id": null,
    "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
-   "id": "fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68",
-   "country": "IE",
-   "name": "Fontaines D.C."
+   "country": "IE"
   }
  },
  {
@@ -206,167 +199,167 @@
   "body": {
    "relations": [
     {
-     "target-credit": "",
-     "target-type": "artist",
-     "type": "free streaming",
-     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-     "artist": {
-      "sort-name": "Arctic Monkeys",
-      "country": "GB",
-      "disambiguation": "",
-      "name": "Arctic Monkeys",
-      "type": "Group",
-      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
-      "id": "ada7a83c-e3e1-40f1-93f9-3e73dbc9298a"
-     },
+     "ended": false,
+     "attributes": [],
+     "begin": null,
+     "attribute-values": {},
+     "end": null,
      "source-credit": "",
      "direction": "backward",
      "attribute-ids": {},
-     "attribute-values": {},
-     "end": null,
-     "begin": null,
-     "ended": false,
-     "attributes": []
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "artist": {
+      "type": "Group",
+      "name": "Arctic Monkeys",
+      "disambiguation": "",
+      "country": "GB",
+      "sort-name": "Arctic Monkeys",
+      "id": "ada7a83c-e3e1-40f1-93f9-3e73dbc9298a",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+     },
+     "type": "free streaming",
+     "target-type": "artist",
+     "target-credit": ""
     }
    ],
-   "id": "a0b411f8-a9bf-4adc-99b5-94479d608e17",
-   "resource": "https://open.spotify.com/artist/7Ln80lUS6He07XvHI8qqHH"
+   "resource": "https://open.spotify.com/artist/7Ln80lUS6He07XvHI8qqHH",
+   "id": "a0b411f8-a9bf-4adc-99b5-94479d608e17"
   }
  },
  {
   "url": "https://musicbrainz.org/ws/2/artist/ada7a83c-e3e1-40f1-93f9-3e73dbc9298a?inc=url-rels&fmt=json",
   "status": 200,
   "body": {
-   "country": "GB",
-   "sort-name": "Arctic Monkeys",
-   "gender-id": null,
-   "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
-   "type": "Group",
    "disambiguation": "",
-   "relations": [
-    {
-     "begin": null,
-     "end": null,
-     "source-credit": "",
-     "target-credit": "",
-     "attributes": [],
-     "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
-     "ended": false,
-     "type": "allmusic",
-     "url": {
-      "resource": "https://www.allmusic.com/artist/mn0000325357",
-      "id": "32f3e125-0079-4494-8e8a-71678d71e2d4"
-     },
-     "direction": "forward",
-     "target-type": "url",
-     "attribute-ids": {},
-     "attribute-values": {}
-    },
-    {
-     "begin": null,
-     "end": null,
-     "target-credit": "",
-     "source-credit": "",
-     "type": "bandsintown",
-     "type-id": "ea45ed3d-2d5e-456e-8c32-94b6f51426e2",
-     "ended": false,
-     "attributes": [],
-     "url": {
-      "resource": "https://www.bandsintown.com/a/430",
-      "id": "82dfc4b4-1405-45bc-9072-55b86bfbf28a"
-     },
-     "target-type": "url",
-     "direction": "forward",
-     "attribute-values": {},
-     "attribute-ids": {}
-    },
-    {
-     "attributes": [],
-     "type": "BBC Music page",
-     "type-id": "d028a975-000c-4525-9333-d3c8425e4b54",
-     "ended": true,
-     "target-credit": "",
-     "source-credit": "",
-     "end": "2020-11-19",
-     "begin": null,
-     "attribute-ids": {},
-     "attribute-values": {},
-     "target-type": "url",
-     "direction": "forward",
-     "url": {
-      "id": "4bfb8fbb-ab9e-4141-9da0-412bbae57945",
-      "resource": "https://www.bbc.co.uk/music/artists/ada7a83c-e3e1-40f1-93f9-3e73dbc9298a"
-     }
-    },
-    {
-     "url": {
-      "resource": "https://www.discogs.com/artist/391170",
-      "id": "b59cc083-1a06-4719-9f92-34ec36b68774"
-     },
-     "target-type": "url",
-     "direction": "forward",
-     "attribute-values": {},
-     "attribute-ids": {},
-     "begin": null,
-     "end": null,
-     "target-credit": "",
-     "source-credit": "",
-     "type": "discogs",
-     "ended": false,
-     "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
-     "attributes": []
-    },
-    {
-     "source-credit": "",
-     "target-credit": "",
-     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-     "ended": false,
-     "type": "free streaming",
-     "attributes": [],
-     "begin": null,
-     "end": null,
-     "direction": "forward",
-     "target-type": "url",
-     "attribute-values": {},
-     "attribute-ids": {},
-     "url": {
-      "resource": "https://open.spotify.com/artist/7Ln80lUS6He07XvHI8qqHH",
-      "id": "a0b411f8-a9bf-4adc-99b5-94479d608e17"
-     }
-    }
-   ],
-   "life-span": {
-    "ended": false,
-    "end": null,
-    "begin": "2002"
-   },
-   "gender": null,
-   "begin-area": {
-    "sort-name": "High Green",
-    "type": null,
-    "type-id": null,
-    "disambiguation": "",
-    "name": "High Green",
-    "id": "90f11ec3-6204-4fc3-b0e9-67a1a6771d63"
-   },
-   "ipis": [],
+   "gender-id": null,
    "area": {
+    "type-id": null,
     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
     "type": null,
+    "name": "United Kingdom",
     "iso-3166-1-codes": [
      "GB"
     ],
-    "type-id": null,
-    "sort-name": "United Kingdom",
-    "name": "United Kingdom",
-    "disambiguation": ""
+    "disambiguation": "",
+    "sort-name": "United Kingdom"
    },
-   "name": "Arctic Monkeys",
+   "sort-name": "Arctic Monkeys",
+   "id": "ada7a83c-e3e1-40f1-93f9-3e73dbc9298a",
    "end-area": null,
    "isnis": [
     "000000012270850X"
    ],
-   "id": "ada7a83c-e3e1-40f1-93f9-3e73dbc9298a"
+   "country": "GB",
+   "life-span": {
+    "begin": "2002",
+    "ended": false,
+    "end": null
+   },
+   "type": "Group",
+   "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+   "relations": [
+    {
+     "source-credit": "",
+     "target-credit": "",
+     "direction": "forward",
+     "attribute-values": {},
+     "attribute-ids": {},
+     "ended": false,
+     "end": null,
+     "begin": null,
+     "target-type": "url",
+     "attributes": [],
+     "type": "allmusic",
+     "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
+     "url": {
+      "resource": "https://www.allmusic.com/artist/mn0000325357",
+      "id": "32f3e125-0079-4494-8e8a-71678d71e2d4"
+     }
+    },
+    {
+     "ended": false,
+     "end": null,
+     "attribute-values": {},
+     "attribute-ids": {},
+     "type": "bandsintown",
+     "attributes": [],
+     "url": {
+      "id": "82dfc4b4-1405-45bc-9072-55b86bfbf28a",
+      "resource": "https://www.bandsintown.com/a/430"
+     },
+     "type-id": "ea45ed3d-2d5e-456e-8c32-94b6f51426e2",
+     "begin": null,
+     "target-type": "url",
+     "direction": "forward",
+     "source-credit": "",
+     "target-credit": ""
+    },
+    {
+     "direction": "forward",
+     "source-credit": "",
+     "target-credit": "",
+     "ended": true,
+     "end": "2020-11-19",
+     "attribute-values": {},
+     "attribute-ids": {},
+     "attributes": [],
+     "type": "BBC Music page",
+     "url": {
+      "resource": "https://www.bbc.co.uk/music/artists/ada7a83c-e3e1-40f1-93f9-3e73dbc9298a",
+      "id": "4bfb8fbb-ab9e-4141-9da0-412bbae57945"
+     },
+     "type-id": "d028a975-000c-4525-9333-d3c8425e4b54",
+     "begin": null,
+     "target-type": "url"
+    },
+    {
+     "attribute-values": {},
+     "attribute-ids": {},
+     "ended": false,
+     "end": null,
+     "begin": null,
+     "target-type": "url",
+     "attributes": [],
+     "type": "discogs",
+     "url": {
+      "resource": "https://www.discogs.com/artist/391170",
+      "id": "b59cc083-1a06-4719-9f92-34ec36b68774"
+     },
+     "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+     "source-credit": "",
+     "target-credit": "",
+     "direction": "forward"
+    },
+    {
+     "target-credit": "",
+     "source-credit": "",
+     "direction": "forward",
+     "type": "free streaming",
+     "attributes": [],
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "url": {
+      "resource": "https://open.spotify.com/artist/7Ln80lUS6He07XvHI8qqHH",
+      "id": "a0b411f8-a9bf-4adc-99b5-94479d608e17"
+     },
+     "begin": null,
+     "target-type": "url",
+     "ended": false,
+     "end": null,
+     "attribute-values": {},
+     "attribute-ids": {}
+    }
+   ],
+   "name": "Arctic Monkeys",
+   "ipis": [],
+   "gender": null,
+   "begin-area": {
+    "name": "High Green",
+    "type": null,
+    "type-id": null,
+    "id": "90f11ec3-6204-4fc3-b0e9-67a1a6771d63",
+    "sort-name": "High Green",
+    "disambiguation": ""
+   }
   }
  },
  {
@@ -390,27 +383,27 @@
   "body": {
    "relations": [
     {
+     "end": null,
+     "begin": null,
+     "attributes": [],
+     "ended": false,
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "type": "free streaming",
+     "source-credit": "",
+     "target-credit": "",
      "artist": {
       "name": "Sam Fender",
       "id": "3478a5d1-bd96-4584-aa54-4d6e0a329658",
       "disambiguation": "GB pop/rock",
       "type": "Person",
-      "country": "GB",
       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-      "sort-name": "Fender, Sam"
+      "sort-name": "Fender, Sam",
+      "country": "GB"
      },
-     "begin": null,
-     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
      "attribute-ids": {},
-     "type": "free streaming",
-     "target-credit": "",
      "attribute-values": {},
-     "source-credit": "",
-     "attributes": [],
      "direction": "backward",
-     "end": null,
-     "target-type": "artist",
-     "ended": false
+     "target-type": "artist"
     }
    ],
    "id": "f34a47bb-fff6-4625-a7ee-94a5092f4197",
@@ -419,140 +412,147 @@
  },
  {
   "url": "https://musicbrainz.org/ws/2/artist/3478a5d1-bd96-4584-aa54-4d6e0a329658?inc=url-rels&fmt=json",
+  "status": 503,
+  "body": {
+   "error": "The MusicBrainz web server is currently busy. Please try again later."
+  }
+ },
+ {
+  "url": "https://musicbrainz.org/ws/2/artist/3478a5d1-bd96-4584-aa54-4d6e0a329658?inc=url-rels&fmt=json",
   "status": 200,
   "body": {
-   "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+   "isnis": [
+    "0000000465297183"
+   ],
    "end-area": null,
+   "id": "3478a5d1-bd96-4584-aa54-4d6e0a329658",
+   "name": "Sam Fender",
+   "area": {
+    "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+    "sort-name": "United Kingdom",
+    "type-id": null,
+    "type": null,
+    "iso-3166-1-codes": [
+     "GB"
+    ],
+    "disambiguation": "",
+    "name": "United Kingdom"
+   },
+   "begin-area": {
+    "disambiguation": "",
+    "id": "e7246087-6e50-41e2-a365-c243aacfcdc9",
+    "name": "North Shields",
+    "sort-name": "North Shields",
+    "type-id": null,
+    "type": null
+   },
+   "ipis": [
+    "00856058905"
+   ],
+   "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+   "type": "Person",
+   "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+   "sort-name": "Fender, Sam",
+   "country": "GB",
    "gender": "Male",
+   "life-span": {
+    "begin": "1994-04-25",
+    "end": null,
+    "ended": false
+   },
+   "disambiguation": "GB pop/rock",
    "relations": [
     {
-     "ended": false,
+     "url": {
+      "resource": "https://www.allmusic.com/artist/mn0003776943",
+      "id": "fb6abdb2-8ab3-4262-8683-b5294eb156c0"
+     },
+     "attribute-values": {},
+     "attribute-ids": {},
      "direction": "forward",
      "target-type": "url",
      "end": null,
-     "attributes": [],
-     "source-credit": "",
-     "target-credit": "",
-     "attribute-values": {},
-     "attribute-ids": {},
-     "type": "allmusic",
+     "begin": null,
      "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
-     "url": {
-      "id": "fb6abdb2-8ab3-4262-8683-b5294eb156c0",
-      "resource": "https://www.allmusic.com/artist/mn0003776943"
-     },
-     "begin": null
-    },
-    {
-     "type": "bandsintown",
-     "attribute-ids": {},
-     "begin": null,
-     "url": {
-      "resource": "https://www.bandsintown.com/a/6592776",
-      "id": "7a9404ec-cd5b-4bc9-b592-f31377ee83e8"
-     },
-     "type-id": "ea45ed3d-2d5e-456e-8c32-94b6f51426e2",
-     "end": null,
-     "target-type": "url",
-     "direction": "forward",
      "ended": false,
-     "attribute-values": {},
-     "target-credit": "",
-     "source-credit": "",
-     "attributes": []
-    },
-    {
-     "type": "discogs",
-     "attribute-ids": {},
-     "begin": null,
-     "url": {
-      "id": "7991a713-fab4-4ab0-aa44-729caf0d7680",
-      "resource": "https://www.discogs.com/artist/6007239"
-     },
-     "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
-     "target-type": "url",
-     "end": null,
-     "direction": "forward",
-     "ended": false,
-     "attribute-values": {},
-     "target-credit": "",
-     "source-credit": "",
-     "attributes": []
-    },
-    {
-     "direction": "forward",
-     "end": null,
-     "target-type": "url",
-     "ended": false,
-     "attribute-values": {},
-     "target-credit": "",
+     "type": "allmusic",
      "attributes": [],
      "source-credit": "",
-     "attribute-ids": {},
-     "type": "free streaming",
-     "url": {
-      "resource": "https://music.migu.cn/v3/music/artist/1111019722",
-      "id": "e09876f2-2844-4275-8d0b-c59a358d1474"
-     },
-     "begin": null,
-     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd"
+     "target-credit": ""
     },
     {
+     "end": null,
+     "begin": null,
+     "attributes": [],
+     "type": "bandsintown",
+     "type-id": "ea45ed3d-2d5e-456e-8c32-94b6f51426e2",
+     "ended": false,
+     "target-credit": "",
+     "source-credit": "",
+     "url": {
+      "id": "7a9404ec-cd5b-4bc9-b592-f31377ee83e8",
+      "resource": "https://www.bandsintown.com/a/6592776"
+     },
      "attribute-ids": {},
-     "type": "free streaming",
+     "attribute-values": {},
+     "target-type": "url",
+     "direction": "forward"
+    },
+    {
+     "url": {
+      "resource": "https://www.discogs.com/artist/6007239",
+      "id": "7991a713-fab4-4ab0-aa44-729caf0d7680"
+     },
+     "attribute-values": {},
+     "attribute-ids": {},
+     "direction": "forward",
+     "target-type": "url",
+     "end": null,
+     "begin": null,
+     "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+     "ended": false,
+     "type": "discogs",
+     "attributes": [],
+     "source-credit": "",
+     "target-credit": ""
+    },
+    {
+     "source-credit": "",
+     "target-credit": "",
      "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "ended": false,
+     "type": "free streaming",
+     "attributes": [],
+     "begin": null,
+     "end": null,
+     "direction": "forward",
+     "target-type": "url",
+     "attribute-values": {},
+     "attribute-ids": {},
+     "url": {
+      "id": "e09876f2-2844-4275-8d0b-c59a358d1474",
+      "resource": "https://music.migu.cn/v3/music/artist/1111019722"
+     }
+    },
+    {
+     "end": null,
+     "begin": null,
+     "attributes": [],
+     "type": "free streaming",
+     "ended": false,
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "target-credit": "",
+     "source-credit": "",
      "url": {
       "id": "f34a47bb-fff6-4625-a7ee-94a5092f4197",
       "resource": "https://open.spotify.com/artist/6zlR5ttMfMNmwf2lecU9Cc"
      },
-     "begin": null,
-     "ended": false,
-     "direction": "forward",
+     "attribute-ids": {},
+     "attribute-values": {},
      "target-type": "url",
-     "end": null,
-     "attributes": [],
-     "source-credit": "",
-     "target-credit": "",
-     "attribute-values": {}
+     "direction": "forward"
     }
-   ],
-   "sort-name": "Fender, Sam",
-   "name": "Sam Fender",
-   "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
-   "type": "Person",
-   "isnis": [
-    "0000000465297183"
-   ],
-   "ipis": [
-    "00856058905"
-   ],
-   "country": "GB",
-   "life-span": {
-    "ended": false,
-    "begin": "1994-04-25",
-    "end": null
-   },
-   "begin-area": {
-    "disambiguation": "",
-    "type": null,
-    "sort-name": "North Shields",
-    "name": "North Shields",
-    "type-id": null,
-    "id": "e7246087-6e50-41e2-a365-c243aacfcdc9"
-   },
-   "area": {
-    "type-id": null,
-    "sort-name": "United Kingdom",
-    "iso-3166-1-codes": [
-     "GB"
-    ],
-    "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
-    "name": "United Kingdom",
-    "type": null,
-    "disambiguation": ""
-   },
-   "id": "3478a5d1-bd96-4584-aa54-4d6e0a329658",
-   "disambiguation": "GB pop/rock"
+   ]
   }
  },
  {
@@ -569,32 +569,32 @@
   "url": "https://musicbrainz.org/ws/2/url?resource=https%3A%2F%2Fopen.spotify.com%2Fartist%2F6M2wZ9GZgrQXHCFfjv46we&inc=artist-rels&fmt=json",
   "status": 200,
   "body": {
-   "id": "aae56cb5-b333-4a02-95de-ed7ec144c972",
    "relations": [
     {
-     "begin": null,
-     "end": null,
      "source-credit": "",
-     "target-credit": "",
-     "ended": false,
-     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-     "type": "free streaming",
-     "attributes": [],
-     "direction": "backward",
-     "target-type": "artist",
-     "attribute-values": {},
      "attribute-ids": {},
+     "direction": "backward",
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
      "artist": {
+      "id": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "name": "Dua Lipa",
+      "type": "Person",
       "sort-name": "Lipa, Dua",
       "country": "GB",
-      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-      "type": "Person",
-      "disambiguation": "",
-      "id": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
-      "name": "Dua Lipa"
-     }
+      "disambiguation": ""
+     },
+     "target-type": "artist",
+     "type": "free streaming",
+     "target-credit": "",
+     "ended": false,
+     "attributes": [],
+     "begin": null,
+     "attribute-values": {},
+     "end": null
     }
    ],
+   "id": "aae56cb5-b333-4a02-95de-ed7ec144c972",
    "resource": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we"
   }
  },
@@ -602,139 +602,139 @@
   "url": "https://musicbrainz.org/ws/2/artist/6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f?inc=url-rels&fmt=json",
   "status": 200,
   "body": {
-   "life-span": {
-    "end": null,
-    "ended": false,
-    "begin": "1995-08-22"
-   },
+   "type": "Person",
    "name": "Dua Lipa",
-   "end-area": null,
-   "begin-area": {
-    "name": "London",
-    "type-id": null,
-    "disambiguation": "Greater London",
-    "id": "f03d09b3-39dc-4083-afd6-159e3f0d462f",
-    "sort-name": "London",
-    "type": null
-   },
-   "isnis": [
-    "0000000462998427",
-    "0000000464135414"
-   ],
-   "id": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
-   "ipis": [
-    "00798414000"
-   ],
    "relations": [
     {
-     "end": null,
-     "attributes": [],
+     "type": "allmusic",
+     "target-type": "url",
+     "direction": "forward",
      "attribute-ids": {},
+     "end": null,
+     "attribute-values": {},
+     "ended": false,
+     "target-credit": "",
+     "source-credit": "",
+     "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
      "url": {
       "resource": "https://www.allmusic.com/artist/mn0003426731",
       "id": "458d2a56-839f-4fe7-9ee5-38a162675a9c"
      },
-     "begin": null,
-     "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
-     "direction": "forward",
-     "target-type": "url",
-     "ended": false,
-     "attribute-values": {},
-     "target-credit": "",
-     "type": "allmusic",
-     "source-credit": ""
+     "attributes": [],
+     "begin": null
     },
     {
+     "type": "bandsintown",
+     "target-type": "url",
+     "direction": "forward",
+     "attribute-ids": {},
+     "attribute-values": {},
+     "end": null,
+     "ended": false,
+     "target-credit": "",
+     "source-credit": "",
+     "type-id": "ea45ed3d-2d5e-456e-8c32-94b6f51426e2",
      "url": {
       "id": "5cd28be8-f9d7-48a8-9511-5725d77e8ca8",
       "resource": "https://www.bandsintown.com/a/1750816"
      },
-     "end": null,
      "attributes": [],
-     "attribute-ids": {},
-     "ended": false,
-     "attribute-values": {},
-     "target-credit": "",
-     "type": "bandsintown",
-     "source-credit": "",
-     "begin": null,
-     "type-id": "ea45ed3d-2d5e-456e-8c32-94b6f51426e2",
-     "direction": "forward",
-     "target-type": "url"
+     "begin": null
     },
     {
-     "ended": false,
-     "source-credit": "",
-     "type": "discogs",
-     "target-credit": "",
-     "attribute-values": {},
-     "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
-     "begin": null,
-     "target-type": "url",
-     "direction": "forward",
      "url": {
       "resource": "https://www.discogs.com/artist/4357593",
       "id": "de2d2561-301f-4fa4-a095-a0a61e9d6257"
      },
+     "begin": null,
+     "attributes": [],
+     "target-credit": "",
+     "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+     "source-credit": "",
      "end": null,
+     "attribute-values": {},
+     "ended": false,
+     "type": "discogs",
+     "target-type": "url",
      "attribute-ids": {},
-     "attributes": []
+     "direction": "forward"
     },
     {
      "url": {
-      "id": "fc0cd0b2-43ff-4842-85c0-2168c5d002df",
-      "resource": "https://audiomack.com/dualipaofficial"
+      "resource": "https://audiomack.com/dualipaofficial",
+      "id": "fc0cd0b2-43ff-4842-85c0-2168c5d002df"
      },
-     "end": null,
-     "attribute-ids": {},
      "attributes": [],
-     "ended": false,
-     "attribute-values": {},
-     "target-credit": "",
-     "type": "free streaming",
-     "source-credit": "",
      "begin": null,
+     "target-credit": "",
+     "source-credit": "",
      "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "attribute-values": {},
+     "end": null,
+     "ended": false,
      "target-type": "url",
+     "type": "free streaming",
+     "attribute-ids": {},
      "direction": "forward"
     },
     {
      "direction": "forward",
-     "target-type": "url",
-     "begin": null,
-     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-     "attribute-values": {},
-     "target-credit": "",
-     "type": "free streaming",
-     "source-credit": "",
-     "ended": false,
-     "attributes": [],
      "attribute-ids": {},
+     "target-type": "url",
+     "type": "free streaming",
+     "ended": false,
+     "attribute-values": {},
      "end": null,
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "source-credit": "",
+     "target-credit": "",
+     "begin": null,
+     "attributes": [],
      "url": {
-      "resource": "https://music.migu.cn/v3/music/artist/1002295332",
-      "id": "637d9592-804e-4226-bdf1-87d30a0192ef"
+      "id": "637d9592-804e-4226-bdf1-87d30a0192ef",
+      "resource": "https://music.migu.cn/v3/music/artist/1002295332"
      }
     }
    ],
-   "gender": "Female",
-   "sort-name": "Lipa, Dua",
    "country": "GB",
-   "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-   "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
-   "disambiguation": "",
+   "life-span": {
+    "begin": "1995-08-22",
+    "ended": false,
+    "end": null
+   },
+   "id": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+   "ipis": [
+    "00798414000"
+   ],
    "area": {
-    "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
-    "disambiguation": "",
-    "sort-name": "United Kingdom",
+    "name": "United Kingdom",
     "type": null,
+    "sort-name": "United Kingdom",
+    "disambiguation": "",
     "iso-3166-1-codes": [
      "GB"
     ],
-    "type-id": null,
-    "name": "United Kingdom"
+    "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+    "type-id": null
    },
-   "type": "Person"
+   "sort-name": "Lipa, Dua",
+   "gender": "Female",
+   "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
+   "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+   "end-area": null,
+   "disambiguation": "",
+   "begin-area": {
+    "disambiguation": "Greater London",
+    "sort-name": "London",
+    "type": null,
+    "name": "London",
+    "type-id": null,
+    "id": "f03d09b3-39dc-4083-afd6-159e3f0d462f"
+   },
+   "isnis": [
+    "0000000462998427",
+    "0000000464135414"
+   ]
   }
  },
  {
@@ -749,187 +749,173 @@
  },
  {
   "url": "https://musicbrainz.org/ws/2/url?resource=https%3A%2F%2Fopen.spotify.com%2Fartist%2F4oLeXFyACqeem2VImYeBFe&inc=artist-rels&fmt=json",
-  "status": 503,
-  "body": {
-   "error": "The MusicBrainz web server is currently busy. Please try again later."
-  }
- },
- {
-  "url": "https://musicbrainz.org/ws/2/url?resource=https%3A%2F%2Fopen.spotify.com%2Fartist%2F4oLeXFyACqeem2VImYeBFe&inc=artist-rels&fmt=json",
   "status": 200,
   "body": {
    "resource": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe",
    "id": "5923fae8-5e56-47eb-a496-a99dc70cb44d",
    "relations": [
     {
-     "source-credit": "",
-     "target-credit": "",
-     "attributes": [],
-     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
      "ended": false,
-     "type": "free streaming",
+     "attributes": [],
      "begin": null,
+     "attribute-values": {},
      "end": null,
+     "source-credit": "",
      "direction": "backward",
-     "target-type": "artist",
      "attribute-ids": {},
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
      "artist": {
-      "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
-      "name": "Fred again..",
-      "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-      "type": "Person",
+      "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+      "country": "GB",
+      "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
       "sort-name": "Fred again..",
-      "country": "GB"
+      "type": "Person",
+      "name": "Fred again.."
      },
-     "attribute-values": {}
+     "type": "free streaming",
+     "target-type": "artist",
+     "target-credit": ""
     }
    ]
   }
  },
  {
   "url": "https://musicbrainz.org/ws/2/artist/bca46a0c-25c9-42ca-98c2-e64c8a5e337e?inc=url-rels&fmt=json",
-  "status": 503,
-  "body": {
-   "error": "The MusicBrainz web server is currently busy. Please try again later."
-  }
- },
- {
-  "url": "https://musicbrainz.org/ws/2/artist/bca46a0c-25c9-42ca-98c2-e64c8a5e337e?inc=url-rels&fmt=json",
   "status": 200,
   "body": {
-   "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
-   "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
-   "name": "Fred again..",
+   "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+   "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
    "country": "GB",
-   "sort-name": "Fred again..",
+   "type": "Person",
+   "area": {
+    "disambiguation": "",
+    "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+    "sort-name": "United Kingdom",
+    "type": null,
+    "name": "United Kingdom",
+    "iso-3166-1-codes": [
+     "GB"
+    ],
+    "type-id": null
+   },
+   "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+   "begin-area": {
+    "type-id": null,
+    "name": "Balham",
+    "sort-name": "Balham",
+    "type": null,
+    "id": "41dc35d3-53a4-471c-aa42-b77adaa26b7c",
+    "disambiguation": ""
+   },
+   "name": "Fred again..",
+   "end-area": null,
    "life-span": {
     "end": null,
     "ended": false,
     "begin": "1993-07-19"
    },
+   "sort-name": "Fred again..",
+   "gender": "Male",
    "ipis": [
     "00228066278",
     "00731904650",
     "00731904748",
     "00803797322"
    ],
-   "gender": "Male",
-   "begin-area": {
-    "type": null,
-    "name": "Balham",
-    "id": "41dc35d3-53a4-471c-aa42-b77adaa26b7c",
-    "sort-name": "Balham",
-    "disambiguation": "",
-    "type-id": null
-   },
-   "type": "Person",
-   "end-area": null,
    "relations": [
     {
-     "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
-     "target-type": "url",
-     "ended": false,
-     "attribute-ids": {},
-     "direction": "forward",
      "end": null,
+     "attributes": [],
+     "attribute-ids": {},
      "url": {
       "resource": "https://www.allmusic.com/artist/mn0003882656",
       "id": "49305b89-2329-4ea0-82a7-8c8e790d55c5"
      },
-     "source-credit": "",
-     "attribute-values": {},
-     "target-credit": "",
+     "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
+     "begin": null,
+     "direction": "forward",
+     "target-type": "url",
+     "ended": false,
      "type": "allmusic",
-     "attributes": [],
-     "begin": null
+     "source-credit": "",
+     "target-credit": "",
+     "attribute-values": {}
     },
     {
-     "type": "bandcamp",
-     "target-credit": "",
-     "begin": null,
+     "attribute-ids": {},
      "attributes": [],
-     "ended": false,
-     "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
-     "target-type": "url",
      "end": null,
      "url": {
       "resource": "https://fredagainagain.bandcamp.com/",
       "id": "be16660a-1269-48ba-9787-276819b8ec22"
      },
+     "target-type": "url",
+     "direction": "forward",
+     "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+     "begin": null,
+     "type": "bandcamp",
      "source-credit": "",
      "attribute-values": {},
-     "attribute-ids": {},
-     "direction": "forward"
+     "target-credit": "",
+     "ended": false
     },
     {
-     "type": "discogs",
-     "target-credit": "",
-     "begin": null,
+     "attribute-ids": {},
      "attributes": [],
-     "ended": false,
-     "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
-     "target-type": "url",
+     "end": null,
      "url": {
       "id": "f00cd365-81e0-42de-be01-cd3877b58693",
       "resource": "https://www.discogs.com/artist/3807247"
      },
-     "end": null,
+     "target-type": "url",
+     "direction": "forward",
+     "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+     "begin": null,
      "source-credit": "Fred Gibson",
+     "type": "discogs",
      "attribute-values": {},
-     "attribute-ids": {},
-     "direction": "forward"
+     "target-credit": "",
+     "ended": false
     },
     {
-     "source-credit": "",
-     "attribute-values": {},
-     "end": null,
      "url": {
       "resource": "https://www.discogs.com/artist/8664813",
       "id": "2f9ea0bc-9ba6-4665-8140-490d9c61a042"
      },
-     "direction": "forward",
+     "end": null,
+     "attributes": [],
      "attribute-ids": {},
      "ended": false,
-     "target-type": "url",
-     "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
-     "begin": null,
-     "attributes": [],
+     "attribute-values": {},
+     "target-credit": "",
      "type": "discogs",
-     "target-credit": ""
+     "source-credit": "",
+     "begin": null,
+     "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+     "direction": "forward",
+     "target-type": "url"
     },
     {
-     "ended": false,
-     "target-type": "url",
-     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-     "attribute-values": {},
-     "source-credit": "",
+     "end": null,
+     "attribute-ids": {},
+     "attributes": [],
      "url": {
       "id": "5923fae8-5e56-47eb-a496-a99dc70cb44d",
       "resource": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe"
      },
-     "end": null,
+     "begin": null,
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "target-type": "url",
      "direction": "forward",
-     "attribute-ids": {},
-     "type": "free streaming",
+     "ended": false,
+     "attribute-values": {},
      "target-credit": "",
-     "attributes": [],
-     "begin": null
+     "source-credit": "",
+     "type": "free streaming"
     }
    ],
-   "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-   "area": {
-    "sort-name": "United Kingdom",
-    "name": "United Kingdom",
-    "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
-    "disambiguation": "",
-    "type": null,
-    "iso-3166-1-codes": [
-     "GB"
-    ],
-    "type-id": null
-   },
-   "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+   "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
    "isnis": [
     "0000000493795075"
    ]
@@ -947,171 +933,185 @@
  },
  {
   "url": "https://musicbrainz.org/ws/2/url?resource=https%3A%2F%2Fopen.spotify.com%2Fartist%2F6BRxQ8cD3eqnrVj6WKDok8&inc=artist-rels&fmt=json",
+  "status": 503,
+  "body": {
+   "error": "The MusicBrainz web server is currently busy. Please try again later."
+  }
+ },
+ {
+  "url": "https://musicbrainz.org/ws/2/url?resource=https%3A%2F%2Fopen.spotify.com%2Fartist%2F6BRxQ8cD3eqnrVj6WKDok8&inc=artist-rels&fmt=json",
   "status": 200,
   "body": {
-   "resource": "https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8",
    "id": "64c3064a-fade-459f-87cd-af321e410d30",
+   "resource": "https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8",
    "relations": [
     {
-     "target-type": "artist",
-     "direction": "backward",
-     "attribute-values": {},
      "artist": {
-      "sort-name": "Langley, Ella",
+      "name": "Ella Langley",
       "country": "US",
       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-      "type": "Person",
       "disambiguation": "",
       "id": "b16c0872-31a7-4db9-8569-0e3146fcecfc",
-      "name": "Ella Langley"
+      "type": "Person",
+      "sort-name": "Langley, Ella"
      },
-     "attribute-ids": {},
-     "begin": null,
-     "end": null,
+     "ended": false,
      "target-credit": "",
+     "attribute-values": {},
      "source-credit": "",
      "type": "free streaming",
+     "begin": null,
      "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-     "ended": false,
-     "attributes": []
+     "direction": "backward",
+     "target-type": "artist",
+     "end": null,
+     "attributes": [],
+     "attribute-ids": {}
     }
    ]
   }
  },
  {
   "url": "https://musicbrainz.org/ws/2/artist/b16c0872-31a7-4db9-8569-0e3146fcecfc?inc=url-rels&fmt=json",
+  "status": 503,
+  "body": {
+   "error": "The MusicBrainz web server is currently busy. Please try again later."
+  }
+ },
+ {
+  "url": "https://musicbrainz.org/ws/2/artist/b16c0872-31a7-4db9-8569-0e3146fcecfc?inc=url-rels&fmt=json",
   "status": 200,
   "body": {
+   "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
    "isnis": [
     "0000000509231582"
    ],
-   "type": "Person",
+   "area": {
+    "disambiguation": "",
+    "type-id": null,
+    "sort-name": "Montgomery",
+    "type": null,
+    "name": "Montgomery",
+    "id": "2054b43f-446c-45fd-b53e-f8bf23656dd1"
+   },
+   "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
+   "disambiguation": "",
+   "sort-name": "Langley, Ella",
+   "country": "US",
+   "name": "Ella Langley",
+   "id": "b16c0872-31a7-4db9-8569-0e3146fcecfc",
+   "gender": "Female",
    "ipis": [
     "00887349867",
     "01188154926"
    ],
-   "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
-   "name": "Ella Langley",
-   "sort-name": "Langley, Ella",
+   "life-span": {
+    "begin": "1999-05-03",
+    "ended": false,
+    "end": null
+   },
+   "begin-area": {
+    "type-id": null,
+    "disambiguation": "",
+    "id": "ea6c33bb-3e4d-4789-bf06-5ca7f52dc3f2",
+    "type": null,
+    "name": "Montgomery County",
+    "sort-name": "Montgomery County"
+   },
    "relations": [
     {
-     "end": null,
-     "target-type": "url",
-     "direction": "forward",
-     "ended": false,
-     "attribute-values": {},
      "target-credit": "",
-     "attributes": [],
-     "source-credit": "",
      "type": "allmusic",
-     "attribute-ids": {},
+     "attributes": [],
      "begin": null,
+     "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
+     "target-type": "url",
+     "ended": false,
+     "attribute-ids": {},
+     "direction": "forward",
      "url": {
       "id": "fbee5d4d-e074-4f05-8af1-2a7b66cfb31f",
       "resource": "https://www.allmusic.com/artist/mn0004386202"
      },
-     "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846"
+     "end": null,
+     "source-credit": "",
+     "attribute-values": {}
     },
     {
-     "ended": false,
-     "target-type": "url",
-     "end": null,
-     "direction": "forward",
-     "attributes": [],
-     "source-credit": "",
-     "target-credit": "",
-     "attribute-values": {},
-     "type": "bandsintown",
-     "attribute-ids": {},
-     "type-id": "ea45ed3d-2d5e-456e-8c32-94b6f51426e2",
      "begin": null,
+     "attributes": [],
+     "type": "bandsintown",
+     "target-credit": "",
+     "source-credit": "",
+     "attribute-values": {},
+     "end": null,
      "url": {
       "id": "c17ed29b-7ad0-4d1a-9646-0f6e15faf36d",
       "resource": "https://www.bandsintown.com/a/14902799"
-     }
+     },
+     "direction": "forward",
+     "attribute-ids": {},
+     "ended": false,
+     "target-type": "url",
+     "type-id": "ea45ed3d-2d5e-456e-8c32-94b6f51426e2"
     },
     {
-     "attribute-ids": {},
+     "begin": null,
+     "attributes": [],
+     "target-credit": "",
      "type": "discogs",
-     "url": {
-      "resource": "https://www.discogs.com/artist/12852494",
-      "id": "1cc3f153-8477-43f1-b5cb-da30e626e46e"
-     },
-     "begin": null,
-     "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
-     "direction": "forward",
-     "end": null,
-     "target-type": "url",
-     "ended": false,
-     "target-credit": "",
-     "attribute-values": {},
-     "attributes": [],
-     "source-credit": ""
-    },
-    {
-     "type": "free streaming",
      "attribute-ids": {},
-     "begin": null,
-     "url": {
-      "id": "64c3064a-fade-459f-87cd-af321e410d30",
-      "resource": "https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8"
-     },
-     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-     "target-type": "url",
-     "end": null,
      "direction": "forward",
-     "ended": false,
+     "url": {
+      "id": "1cc3f153-8477-43f1-b5cb-da30e626e46e",
+      "resource": "https://www.discogs.com/artist/12852494"
+     },
+     "end": null,
      "attribute-values": {},
-     "target-credit": "",
-     "attributes": [],
-     "source-credit": ""
+     "source-credit": "",
+     "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+     "target-type": "url",
+     "ended": false
     },
     {
      "ended": false,
-     "end": null,
      "target-type": "url",
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "attribute-values": {},
+     "source-credit": "",
+     "url": {
+      "resource": "https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8",
+      "id": "64c3064a-fade-459f-87cd-af321e410d30"
+     },
+     "end": null,
      "direction": "forward",
+     "attribute-ids": {},
+     "type": "free streaming",
+     "target-credit": "",
      "attributes": [],
+     "begin": null
+    },
+    {
+     "target-type": "url",
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "ended": false,
+     "direction": "forward",
+     "attribute-ids": {},
      "source-credit": "",
      "attribute-values": {},
+     "url": {
+      "id": "984e543b-5668-499d-a32a-854212560b6d",
+      "resource": "https://www.deezer.com/artist/14867123"
+     },
+     "end": null,
      "target-credit": "",
      "type": "free streaming",
-     "attribute-ids": {},
-     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-     "begin": null,
-     "url": {
-      "resource": "https://www.deezer.com/artist/14867123",
-      "id": "984e543b-5668-499d-a32a-854212560b6d"
-     }
+     "attributes": [],
+     "begin": null
     }
    ],
    "end-area": null,
-   "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-   "gender": "Female",
-   "disambiguation": "",
-   "id": "b16c0872-31a7-4db9-8569-0e3146fcecfc",
-   "begin-area": {
-    "type": null,
-    "disambiguation": "",
-    "sort-name": "Montgomery County",
-    "id": "ea6c33bb-3e4d-4789-bf06-5ca7f52dc3f2",
-    "type-id": null,
-    "name": "Montgomery County"
-   },
-   "life-span": {
-    "ended": false,
-    "end": null,
-    "begin": "1999-05-03"
-   },
-   "country": "US",
-   "area": {
-    "id": "2054b43f-446c-45fd-b53e-f8bf23656dd1",
-    "type-id": null,
-    "name": "Montgomery",
-    "sort-name": "Montgomery",
-    "type": null,
-    "disambiguation": ""
-   }
+   "type": "Person"
   }
  },
  {
@@ -1128,169 +1128,169 @@
   "url": "https://musicbrainz.org/ws/2/url?resource=https%3A%2F%2Fopen.spotify.com%2Fartist%2F4gzpq5DPGxSnKTe4SA8HAU&inc=artist-rels&fmt=json",
   "status": 200,
   "body": {
-   "id": "32a0701e-b889-4db2-99d5-182c5dd0138c",
-   "resource": "https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU",
    "relations": [
     {
-     "attribute-values": {},
-     "end": null,
-     "ended": false,
-     "attributes": [],
-     "begin": null,
-     "target-type": "artist",
-     "type": "free streaming",
-     "target-credit": "",
-     "source-credit": "",
-     "direction": "backward",
      "attribute-ids": {},
-     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "target-type": "artist",
+     "end": null,
+     "attributes": [],
+     "type": "free streaming",
+     "source-credit": "",
      "artist": {
-      "type": "Group",
       "name": "Coldplay",
-      "disambiguation": "",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
       "country": "GB",
-      "sort-name": "Coldplay",
       "id": "cc197bad-dc9c-440d-a5b5-d52ba2e14234",
-      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
-     }
+      "type": "Group",
+      "sort-name": "Coldplay",
+      "disambiguation": ""
+     },
+     "begin": null,
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "target-credit": "",
+     "ended": false,
+     "direction": "backward",
+     "attribute-values": {}
     }
-   ]
+   ],
+   "resource": "https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU",
+   "id": "32a0701e-b889-4db2-99d5-182c5dd0138c"
   }
  },
  {
   "url": "https://musicbrainz.org/ws/2/artist/cc197bad-dc9c-440d-a5b5-d52ba2e14234?inc=url-rels&fmt=json",
   "status": 200,
   "body": {
-   "disambiguation": "",
-   "type": "Group",
+   "sort-name": "Coldplay",
+   "gender": null,
    "area": {
+    "name": "United Kingdom",
+    "type": null,
+    "sort-name": "United Kingdom",
+    "disambiguation": "",
     "iso-3166-1-codes": [
      "GB"
     ],
-    "sort-name": "United Kingdom",
-    "disambiguation": "",
-    "type": null,
-    "name": "United Kingdom",
     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
     "type-id": null
    },
+   "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+   "gender-id": null,
+   "begin-area": {
+    "id": "f03d09b3-39dc-4083-afd6-159e3f0d462f",
+    "type-id": null,
+    "type": null,
+    "name": "London",
+    "disambiguation": "Greater London",
+    "sort-name": "London"
+   },
+   "disambiguation": "",
    "end-area": null,
-   "gender": null,
    "isnis": [
     "000000011551394X"
    ],
-   "sort-name": "Coldplay",
-   "begin-area": {
-    "name": "London",
-    "id": "f03d09b3-39dc-4083-afd6-159e3f0d462f",
-    "disambiguation": "Greater London",
-    "type": null,
-    "sort-name": "London",
-    "type-id": null
-   },
-   "ipis": [],
-   "life-span": {
-    "begin": "1996-09",
-    "end": null,
-    "ended": false
-   },
+   "country": "GB",
+   "name": "Coldplay",
    "relations": [
     {
+     "target-credit": "",
      "source-credit": "",
-     "type": "allmusic",
-     "begin": null,
-     "end": null,
-     "target-type": "url",
-     "attribute-ids": {},
-     "attributes": [],
-     "direction": "forward",
-     "ended": false,
-     "attribute-values": {},
+     "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
      "url": {
       "id": "8d6d2056-a60a-48cd-bac8-cb65e1779898",
       "resource": "https://www.allmusic.com/artist/mn0000775877"
      },
-     "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
-     "target-credit": ""
+     "attributes": [],
+     "begin": null,
+     "target-type": "url",
+     "type": "allmusic",
+     "direction": "forward",
+     "attribute-ids": {},
+     "attribute-values": {},
+     "end": null,
+     "ended": false
     },
     {
-     "target-credit": "",
+     "source-credit": "",
      "type-id": "ea45ed3d-2d5e-456e-8c32-94b6f51426e2",
-     "attribute-values": {},
+     "target-credit": "",
+     "attributes": [],
+     "begin": null,
      "url": {
       "id": "2069364e-4549-4ddb-96e8-75ae69936623",
       "resource": "https://www.bandsintown.com/a/99"
      },
      "direction": "forward",
-     "ended": false,
-     "attributes": [],
-     "target-type": "url",
-     "end": null,
      "attribute-ids": {},
-     "begin": null,
-     "source-credit": "",
-     "type": "bandsintown"
+     "type": "bandsintown",
+     "target-type": "url",
+     "ended": false,
+     "attribute-values": {},
+     "end": null
     },
     {
-     "attribute-values": {},
      "url": {
-      "resource": "https://www.bbc.co.uk/music/artists/cc197bad-dc9c-440d-a5b5-d52ba2e14234",
-      "id": "2f430844-6fbf-4146-9910-520e4156f151"
+      "id": "2f430844-6fbf-4146-9910-520e4156f151",
+      "resource": "https://www.bbc.co.uk/music/artists/cc197bad-dc9c-440d-a5b5-d52ba2e14234"
      },
-     "direction": "forward",
-     "ended": true,
-     "target-credit": "",
-     "type-id": "d028a975-000c-4525-9333-d3c8425e4b54",
-     "begin": null,
-     "source-credit": "",
-     "type": "BBC Music page",
      "attributes": [],
-     "target-type": "url",
+     "begin": null,
+     "target-credit": "",
+     "source-credit": "",
+     "type-id": "d028a975-000c-4525-9333-d3c8425e4b54",
      "end": "2020-11-19",
+     "attribute-values": {},
+     "ended": true,
+     "target-type": "url",
+     "type": "BBC Music page",
+     "direction": "forward",
      "attribute-ids": {}
     },
     {
      "type-id": "eb535226-f8ca-499d-9b18-6a144df4ae6f",
-     "target-credit": "",
-     "ended": false,
-     "direction": "forward",
-     "url": {
-      "resource": "http://coldplay.tumblr.com/",
-      "id": "e71ac1e0-0868-4659-ba96-1bdc17c178c6"
-     },
-     "attribute-values": {},
-     "attribute-ids": {},
-     "end": null,
-     "target-type": "url",
-     "attributes": [],
-     "type": "blog",
      "source-credit": "",
-     "begin": null
+     "target-credit": "",
+     "begin": null,
+     "attributes": [],
+     "url": {
+      "id": "e71ac1e0-0868-4659-ba96-1bdc17c178c6",
+      "resource": "http://coldplay.tumblr.com/"
+     },
+     "attribute-ids": {},
+     "direction": "forward",
+     "type": "blog",
+     "target-type": "url",
+     "ended": false,
+     "attribute-values": {},
+     "end": null
     },
     {
-     "attribute-ids": {},
-     "target-type": "url",
      "end": null,
-     "attributes": [],
-     "type": "discography page",
-     "source-credit": "",
-     "begin": null,
-     "type-id": "4fb0eeec-a6eb-4ae3-ad52-b55765b94e8f",
-     "target-credit": "",
+     "attribute-values": {},
      "ended": false,
+     "type": "discography page",
+     "target-type": "url",
      "direction": "forward",
+     "attribute-ids": {},
      "url": {
       "resource": "https://wmg.jp/coldplay/discography/",
       "id": "d8f613df-713c-4ea0-b162-eec152e084be"
      },
-     "attribute-values": {}
+     "begin": null,
+     "attributes": [],
+     "target-credit": "",
+     "type-id": "4fb0eeec-a6eb-4ae3-ad52-b55765b94e8f",
+     "source-credit": ""
     }
    ],
-   "gender-id": null,
-   "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+   "type": "Group",
+   "ipis": [],
    "id": "cc197bad-dc9c-440d-a5b5-d52ba2e14234",
-   "country": "GB",
-   "name": "Coldplay"
+   "life-span": {
+    "end": null,
+    "ended": false,
+    "begin": "1996-09"
+   }
   }
  },
  {

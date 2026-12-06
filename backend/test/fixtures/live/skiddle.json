@@ -491,9 +491,394 @@
     }
    ],
    "elastic": {
-    "timing": 13
+    "timing": 9
    },
-   "requestId": "api_6b1565519b0447.61704996"
+   "requestId": "api_6b1567e41d0cb9.02961411"
+  }
+ },
+ {
+  "url": "https://www.skiddle.com/api/v1/events/search/?api_key=REDACTED&keyword=Fontaines+D.C.&description=1&limit=100&offset=200",
+  "status": 200,
+  "body": {
+   "error": 0,
+   "totalcount": "442",
+   "pagecount": 100,
+   "results": [
+    {
+     "id": "43167654",
+     "listingid": "2468792",
+     "isSBT": false,
+     "uniquelistingidentifier": "2468792",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "CLUB",
+     "eventname": "HOUSE OF JOY 20th Anniversary",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 3122,
+      "name": "Faces",
+      "address": "458-462 Cranbrook Road",
+      "town": "Gants Hill",
+      "postcode_lookup": "Ilford",
+      "postcode": "IG2 6LE",
+      "region": "London",
+      "country": "GB",
+      "phone": "07982686733",
+      "latitude": 51.577118,
+      "longitude": 0.068407,
+      "type": "Nightclub",
+      "rating": 4,
+      "reviewCount": 35
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/e/7/c/2468792_ffb8ae0b_house-of-joy-20th-anniversary_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/e/7/c/2468792_ffb8ae0b_house-of-joy-20th-anniversary.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/e/7/c/2468792_ffb8ae0b_house-of-joy-20th-anniversary_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/e/7/c/2468792_ffb8ae0b_house-of-joy-20th-anniversary_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Ilford/Faces/HOUSE-OF-JOY-20th-Anniversary/43167654/",
+     "date": "2027-01-01",
+     "startdate": "2027-01-01T22:00:00+00:00",
+     "enddate": "2027-01-02T04:00:00+00:00",
+     "description": "The big one is back, celebrating 20 years in the game with some of the original faces that have been there from the beginning!",
+     "openingtimes": {
+      "doorsopen": "22:00",
+      "doorsclose": "04:00",
+      "lastentry": "01:00"
+     },
+     "minage": "21",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 10,
+      "maxPrice": 20
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#88b8c8",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123527116",
+       "name": "Dj Supa D",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/6/123527116_267.jpg",
+       "spotifyartisturl": "spotify:artist:0y84aioPoEjBOzm24Iranq"
+      },
+      {
+       "artistid": "123470463",
+       "name": "Booker T",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/3/123470463_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:5O2Gph0YtABIs0zaP65nlm"
+      },
+      {
+       "artistid": "123498018",
+       "name": "Mark Radford",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/8/123498018_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:26ZHikcy6I1xD7dSZr8z88"
+      },
+      {
+       "artistid": "123500472",
+       "name": "DJ Pioneer",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/2/123500472_267.jpg",
+       "spotifyartisturl": "spotify:artist:1xReU0l2uJ5gyEwlL1XK0r"
+      },
+      {
+       "artistid": "123574305",
+       "name": "MC Spidey G",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/5/123574305_1_1024.jpg",
+       "spotifyartisturl": null
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "1",
+       "name": "House"
+      },
+      {
+       "genreid": "10",
+       "name": "Deep House"
+      },
+      {
+       "genreid": "22",
+       "name": "Funky House"
+      },
+      {
+       "genreid": "108",
+       "name": "Soulful House"
+      },
+      {
+       "genreid": "110",
+       "name": "Amapiano"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43016053",
+     "listingid": "2447385",
+     "isSBT": false,
+     "uniquelistingidentifier": "1JBGL",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "THEATRE",
+     "eventname": "Dirty Dancing - The Classic Story On Stage",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 128871,
+      "name": "Prince Edward Theatre Old Compton St London W1D 4HS",
+      "address": "Old Compton St",
+      "town": "London",
+      "postcode_lookup": "London",
+      "postcode": "W1D 4HS",
+      "region": "London",
+      "country": "GB",
+      "phone": "344 482 5151",
+      "latitude": 51.5135117,
+      "longitude": -0.1307417,
+      "type": "Theatre",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/6/a/6/2447385_1791801158_dirty-dancing--the-classic-story-on-stage_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/6/a/6/2447385_1791801158_dirty-dancing--the-classic-story-on-stage.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/6/a/6/2447385_1791801158_dirty-dancing--the-classic-story-on-stage_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/6/a/6/2447385_1791801158_dirty-dancing--the-classic-story-on-stage_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/London/Prince-Edward-Theatre-Old-Compton-St-London-W1D-4HS/Dirty-Dancing---The-Classic-Story-On-Stage/43016053/",
+     "date": "2027-01-29",
+     "startdate": "2027-01-29T17:00:00+00:00",
+     "enddate": "2027-01-29T19:00:00+00:00",
+     "description": "Dirty Dancing returns to the West End for a limited 15-week season, with hit songs, iconic scenes and sensational dancing.",
+     "openingtimes": {
+      "doorsopen": "17:00",
+      "doorsclose": "00:00",
+      "lastentry": "00:00"
+     },
+     "minage": "0",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": false,
+     "ticketpricing": null,
+     "entryprice": "£30.00 - £180.00",
+     "eventvisibility": "public",
+     "ticketUrl": "https%3A%2F%2Fentertainment.skiddle.com%2Fbook%2F1JBGL-dirty-dancing-the-classic-story-on-stage%2F",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43016061",
+     "listingid": "2447393",
+     "isSBT": false,
+     "uniquelistingidentifier": "1JBGL",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "THEATRE",
+     "eventname": "Dirty Dancing - The Classic Story On Stage",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 128871,
+      "name": "Prince Edward Theatre Old Compton St London W1D 4HS",
+      "address": "Old Compton St",
+      "town": "London",
+      "postcode_lookup": "London",
+      "postcode": "W1D 4HS",
+      "region": "London",
+      "country": "GB",
+      "phone": "344 482 5151",
+      "latitude": 51.5135117,
+      "longitude": -0.1307417,
+      "type": "Theatre",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/9/c/b/2447393_1791801158_dirty-dancing--the-classic-story-on-stage_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/9/c/b/2447393_1791801158_dirty-dancing--the-classic-story-on-stage.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/9/c/b/2447393_1791801158_dirty-dancing--the-classic-story-on-stage_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/9/c/b/2447393_1791801158_dirty-dancing--the-classic-story-on-stage_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/London/Prince-Edward-Theatre-Old-Compton-St-London-W1D-4HS/Dirty-Dancing---The-Classic-Story-On-Stage/43016061/",
+     "date": "2027-01-21",
+     "startdate": "2027-01-21T19:30:00+00:00",
+     "enddate": "2027-01-21T21:30:00+00:00",
+     "description": "Dirty Dancing returns to the West End for a limited 15-week season, with hit songs, iconic scenes and sensational dancing.",
+     "openingtimes": {
+      "doorsopen": "19:30",
+      "doorsclose": "00:00",
+      "lastentry": "00:00"
+     },
+     "minage": "0",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": false,
+     "ticketpricing": null,
+     "entryprice": "£30.00 - £180.00",
+     "eventvisibility": "public",
+     "ticketUrl": "https%3A%2F%2Fentertainment.skiddle.com%2Fbook%2F1JBGL-dirty-dancing-the-classic-story-on-stage%2F",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43016011",
+     "listingid": "2447343",
+     "isSBT": false,
+     "uniquelistingidentifier": "1JBGL",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "THEATRE",
+     "eventname": "Dirty Dancing - The Classic Story On Stage",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 128871,
+      "name": "Prince Edward Theatre Old Compton St London W1D 4HS",
+      "address": "Old Compton St",
+      "town": "London",
+      "postcode_lookup": "London",
+      "postcode": "W1D 4HS",
+      "region": "London",
+      "country": "GB",
+      "phone": "344 482 5151",
+      "latitude": 51.5135117,
+      "longitude": -0.1307417,
+      "type": "Theatre",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/1/e/9/2447343_1791801157_dirty-dancing--the-classic-story-on-stage_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/1/e/9/2447343_1791801157_dirty-dancing--the-classic-story-on-stage.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/1/e/9/2447343_1791801157_dirty-dancing--the-classic-story-on-stage_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/1/e/9/2447343_1791801157_dirty-dancing--the-classic-story-on-stage_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/London/Prince-Edward-Theatre-Old-Compton-St-London-W1D-4HS/Dirty-Dancing---The-Classic-Story-On-Stage/43016011/",
+     "date": "2027-03-22",
+     "startdate": "2027-03-22T19:30:00+00:00",
+     "enddate": "2027-03-22T21:30:00+00:00",
+     "description": "Dirty Dancing returns to the West End for a limited 15-week season, with hit songs, iconic scenes and sensational dancing.",
+     "openingtimes": {
+      "doorsopen": "19:30",
+      "doorsclose": "00:00",
+      "lastentry": "00:00"
+     },
+     "minage": "0",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": false,
+     "ticketpricing": null,
+     "entryprice": "£30.00 - £180.00",
+     "eventvisibility": "public",
+     "ticketUrl": "https%3A%2F%2Fentertainment.skiddle.com%2Fbook%2F1JBGL-dirty-dancing-the-classic-story-on-stage%2F",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43016024",
+     "listingid": "2447356",
+     "isSBT": false,
+     "uniquelistingidentifier": "1JBGL",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "THEATRE",
+     "eventname": "Dirty Dancing - The Classic Story On Stage",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 128871,
+      "name": "Prince Edward Theatre Old Compton St London W1D 4HS",
+      "address": "Old Compton St",
+      "town": "London",
+      "postcode_lookup": "London",
+      "postcode": "W1D 4HS",
+      "region": "London",
+      "country": "GB",
+      "phone": "344 482 5151",
+      "latitude": 51.5135117,
+      "longitude": -0.1307417,
+      "type": "Theatre",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/b/f/a/2447356_1791801158_dirty-dancing--the-classic-story-on-stage_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/b/f/a/2447356_1791801158_dirty-dancing--the-classic-story-on-stage.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/b/f/a/2447356_1791801158_dirty-dancing--the-classic-story-on-stage_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/b/f/a/2447356_1791801158_dirty-dancing--the-classic-story-on-stage_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/London/Prince-Edward-Theatre-Old-Compton-St-London-W1D-4HS/Dirty-Dancing---The-Classic-Story-On-Stage/43016024/",
+     "date": "2027-03-25",
+     "startdate": "2027-03-25T19:30:00+00:00",
+     "enddate": "2027-03-25T21:30:00+00:00",
+     "description": "Dirty Dancing returns to the West End for a limited 15-week season, with hit songs, iconic scenes and sensational dancing.",
+     "openingtimes": {
+      "doorsopen": "19:30",
+      "doorsclose": "00:00",
+      "lastentry": "00:00"
+     },
+     "minage": "0",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": false,
+     "ticketpricing": null,
+     "entryprice": "£30.00 - £180.00",
+     "eventvisibility": "public",
+     "ticketUrl": "https%3A%2F%2Fentertainment.skiddle.com%2Fbook%2F1JBGL-dirty-dancing-the-classic-story-on-stage%2F",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [],
+     "healthAndSafety": []
+    }
+   ],
+   "elastic": {
+    "timing": 11
+   },
+   "requestId": "api_6b1567e4f1f1f5.37171610"
   }
  },
  {
@@ -504,69 +889,6 @@
    "totalcount": "442",
    "pagecount": 100,
    "results": [
-    {
-     "id": "43231177",
-     "listingid": "2479054",
-     "isSBT": false,
-     "uniquelistingidentifier": "2479054",
-     "hascollapsedresults": false,
-     "countcollapsedresults": 0,
-     "EventCode": "LIVE",
-     "eventname": "D:MODE - The Ultimate Depeche Mode tribute",
-     "cancelled": "0",
-     "cancellationDate": "",
-     "cancellationType": "",
-     "cancellationReason": "",
-     "rescheduledDate": "",
-     "venue": {
-      "id": 143297,
-      "name": "Bank Lane Waterford",
-      "address": "3 Bank Lane",
-      "town": "Waterford",
-      "postcode_lookup": "Ireland",
-      "postcode": "",
-      "region": "Ireland",
-      "country": "IE",
-      "phone": "",
-      "latitude": 52.2593253,
-      "longitude": -7.1061741,
-      "type": "live",
-      "rating": 0,
-      "reviewCount": 0
-     },
-     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/6/3/4/2479054_79497666_D-MODE---The-Ultimate-Depeche-Mode-tribute_th.jpg",
-     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/6/3/4/2479054_79497666_D-MODE---The-Ultimate-Depeche-Mode-tribute.jpg",
-     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/6/3/4/2479054_79497666_D-MODE---The-Ultimate-Depeche-Mode-tribute_1024.jpg",
-     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/6/3/4/2479054_79497666_D-MODE---The-Ultimate-Depeche-Mode-tribute_1024.webp",
-     "link": "https://www.skiddle.com/whats-on/Ireland/Bank-Lane-Waterford/DMODE---The-Ultimate-Depeche-Mode-tribute/43231177/",
-     "date": "2027-01-16",
-     "startdate": "2027-01-16T20:00:00+00:00",
-     "enddate": "2027-01-16T23:30:00+00:00",
-     "description": "This homage to Depeche Mode spans everything from electro-pop classics like 'New Life' right through to 'Enjoy the Silence' and beyond.",
-     "openingtimes": {
-      "doorsopen": "20:00",
-      "doorsclose": "23:30",
-      "lastentry": ""
-     },
-     "minage": "",
-     "imgoing": null,
-     "goingtos": 0,
-     "goingtocount": "0",
-     "tickets": false,
-     "ticketpricing": null,
-     "entryprice": "0",
-     "eventvisibility": "public",
-     "ticketUrl": "",
-     "hotSeller": false,
-     "rep": {
-      "enabled": false
-     },
-     "headerHex": "#080818",
-     "currency": "EUR",
-     "artists": [],
-     "genres": [],
-     "healthAndSafety": []
-    },
     {
      "id": "43180289",
      "listingid": "2470319",
@@ -704,6 +1026,69 @@
      },
      "headerHex": "#080808",
      "currency": "GBP",
+     "artists": [],
+     "genres": [],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43231177",
+     "listingid": "2479054",
+     "isSBT": false,
+     "uniquelistingidentifier": "2479054",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "D:MODE - The Ultimate Depeche Mode tribute",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 143297,
+      "name": "Bank Lane Waterford",
+      "address": "3 Bank Lane",
+      "town": "Waterford",
+      "postcode_lookup": "Ireland",
+      "postcode": "",
+      "region": "Ireland",
+      "country": "IE",
+      "phone": "",
+      "latitude": 52.2593253,
+      "longitude": -7.1061741,
+      "type": "live",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/6/3/4/2479054_79497666_D-MODE---The-Ultimate-Depeche-Mode-tribute_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/6/3/4/2479054_79497666_D-MODE---The-Ultimate-Depeche-Mode-tribute.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/6/3/4/2479054_79497666_D-MODE---The-Ultimate-Depeche-Mode-tribute_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/6/3/4/2479054_79497666_D-MODE---The-Ultimate-Depeche-Mode-tribute_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Ireland/Bank-Lane-Waterford/DMODE---The-Ultimate-Depeche-Mode-tribute/43231177/",
+     "date": "2027-01-16",
+     "startdate": "2027-01-16T20:00:00+00:00",
+     "enddate": "2027-01-16T23:30:00+00:00",
+     "description": "This homage to Depeche Mode spans everything from electro-pop classics like 'New Life' right through to 'Enjoy the Silence' and beyond.",
+     "openingtimes": {
+      "doorsopen": "20:00",
+      "doorsclose": "23:30",
+      "lastentry": ""
+     },
+     "minage": "",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": false,
+     "ticketpricing": null,
+     "entryprice": "0",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#080818",
+     "currency": "EUR",
      "artists": [],
      "genres": [],
      "healthAndSafety": []
@@ -862,339 +1247,9 @@
     }
    ],
    "elastic": {
-    "timing": 13
+    "timing": 9
    },
-   "requestId": "api_6b15655583f7a8.36670465"
-  }
- },
- {
-  "url": "https://www.skiddle.com/api/v1/events/search/?api_key=REDACTED&keyword=Fontaines+D.C.&description=1&limit=100&offset=200",
-  "status": 200,
-  "body": {
-   "error": 0,
-   "totalcount": "442",
-   "pagecount": 100,
-   "results": [
-    {
-     "id": "42793901",
-     "listingid": "2348771",
-     "isSBT": false,
-     "uniquelistingidentifier": "1J9ZR",
-     "hascollapsedresults": false,
-     "countcollapsedresults": 0,
-     "EventCode": "THEATRE",
-     "eventname": "Miss Saigon",
-     "cancelled": "0",
-     "cancellationDate": "",
-     "cancellationType": "",
-     "cancellationReason": "",
-     "rescheduledDate": "",
-     "venue": {
-      "id": 128871,
-      "name": "Prince Edward Theatre Old Compton St London W1D 4HS",
-      "address": "Old Compton St",
-      "town": "London",
-      "postcode_lookup": "London",
-      "postcode": "W1D 4HS",
-      "region": "London",
-      "country": "GB",
-      "phone": "344 482 5151",
-      "latitude": 51.5135117,
-      "longitude": -0.1307417,
-      "type": "Theatre",
-      "rating": 0,
-      "reviewCount": 0
-     },
-     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/e/3/4/2348771_1789999092_miss-saigon_th.jpg",
-     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/e/3/4/2348771_1789999092_miss-saigon.jpg",
-     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/e/3/4/2348771_1789999092_miss-saigon_1024.jpg",
-     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/e/3/4/2348771_1789999092_miss-saigon_1024.webp",
-     "link": "https://www.skiddle.com/whats-on/London/Prince-Edward-Theatre-Old-Compton-St-London-W1D-4HS/Miss-Saigon/42793901/",
-     "date": "2027-05-31",
-     "startdate": "2027-05-31T19:30:00+00:00",
-     "enddate": "2027-05-31T21:30:00+00:00",
-     "description": "Miss Saigon is reborn in a spectacular new production of Boublil and Schönberg’s legendary musical, with a soaring score and hit songs.",
-     "openingtimes": {
-      "doorsopen": "19:30",
-      "doorsclose": "00:00",
-      "lastentry": "00:00"
-     },
-     "minage": "0",
-     "imgoing": null,
-     "goingtos": 0,
-     "goingtocount": "0",
-     "tickets": false,
-     "ticketpricing": null,
-     "entryprice": "£24.00 - £270.00",
-     "eventvisibility": "public",
-     "ticketUrl": "https%3A%2F%2Fentertainment.skiddle.com%2Fbook%2F1J9ZR-miss-saigon%2F",
-     "hotSeller": false,
-     "rep": {
-      "enabled": false
-     },
-     "headerHex": "",
-     "currency": "GBP",
-     "artists": [],
-     "genres": [],
-     "healthAndSafety": []
-    },
-    {
-     "id": "43016026",
-     "listingid": "2447358",
-     "isSBT": false,
-     "uniquelistingidentifier": "1JBGL",
-     "hascollapsedresults": false,
-     "countcollapsedresults": 0,
-     "EventCode": "THEATRE",
-     "eventname": "Dirty Dancing - The Classic Story On Stage",
-     "cancelled": "0",
-     "cancellationDate": "",
-     "cancellationType": "",
-     "cancellationReason": "",
-     "rescheduledDate": "",
-     "venue": {
-      "id": 128871,
-      "name": "Prince Edward Theatre Old Compton St London W1D 4HS",
-      "address": "Old Compton St",
-      "town": "London",
-      "postcode_lookup": "London",
-      "postcode": "W1D 4HS",
-      "region": "London",
-      "country": "GB",
-      "phone": "344 482 5151",
-      "latitude": 51.5135117,
-      "longitude": -0.1307417,
-      "type": "Theatre",
-      "rating": 0,
-      "reviewCount": 0
-     },
-     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/d/2/8/2447358_1791801158_dirty-dancing--the-classic-story-on-stage_th.jpg",
-     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/d/2/8/2447358_1791801158_dirty-dancing--the-classic-story-on-stage.jpg",
-     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/d/2/8/2447358_1791801158_dirty-dancing--the-classic-story-on-stage_1024.jpg",
-     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/d/2/8/2447358_1791801158_dirty-dancing--the-classic-story-on-stage_1024.webp",
-     "link": "https://www.skiddle.com/whats-on/London/Prince-Edward-Theatre-Old-Compton-St-London-W1D-4HS/Dirty-Dancing---The-Classic-Story-On-Stage/43016026/",
-     "date": "2027-03-05",
-     "startdate": "2027-03-05T17:00:00+00:00",
-     "enddate": "2027-03-05T19:00:00+00:00",
-     "description": "Dirty Dancing returns to the West End for a limited 15-week season, with hit songs, iconic scenes and sensational dancing.",
-     "openingtimes": {
-      "doorsopen": "17:00",
-      "doorsclose": "00:00",
-      "lastentry": "00:00"
-     },
-     "minage": "0",
-     "imgoing": null,
-     "goingtos": 0,
-     "goingtocount": "0",
-     "tickets": false,
-     "ticketpricing": null,
-     "entryprice": "£30.00 - £180.00",
-     "eventvisibility": "public",
-     "ticketUrl": "https%3A%2F%2Fentertainment.skiddle.com%2Fbook%2F1JBGL-dirty-dancing-the-classic-story-on-stage%2F",
-     "hotSeller": false,
-     "rep": {
-      "enabled": false
-     },
-     "headerHex": "",
-     "currency": "GBP",
-     "artists": [],
-     "genres": [],
-     "healthAndSafety": []
-    },
-    {
-     "id": "42793888",
-     "listingid": "2348758",
-     "isSBT": false,
-     "uniquelistingidentifier": "1J9ZR",
-     "hascollapsedresults": false,
-     "countcollapsedresults": 0,
-     "EventCode": "THEATRE",
-     "eventname": "Miss Saigon",
-     "cancelled": "0",
-     "cancellationDate": "",
-     "cancellationType": "",
-     "cancellationReason": "",
-     "rescheduledDate": "",
-     "venue": {
-      "id": 128871,
-      "name": "Prince Edward Theatre Old Compton St London W1D 4HS",
-      "address": "Old Compton St",
-      "town": "London",
-      "postcode_lookup": "London",
-      "postcode": "W1D 4HS",
-      "region": "London",
-      "country": "GB",
-      "phone": "344 482 5151",
-      "latitude": 51.5135117,
-      "longitude": -0.1307417,
-      "type": "Theatre",
-      "rating": 0,
-      "reviewCount": 0
-     },
-     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/8/a/2/2348758_1789999092_miss-saigon_th.jpg",
-     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/8/a/2/2348758_1789999092_miss-saigon.jpg",
-     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/8/a/2/2348758_1789999092_miss-saigon_1024.jpg",
-     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/8/a/2/2348758_1789999092_miss-saigon_1024.webp",
-     "link": "https://www.skiddle.com/whats-on/London/Prince-Edward-Theatre-Old-Compton-St-London-W1D-4HS/Miss-Saigon/42793888/",
-     "date": "2027-07-30",
-     "startdate": "2027-07-30T19:30:00+00:00",
-     "enddate": "2027-07-30T21:30:00+00:00",
-     "description": "Miss Saigon is reborn in a spectacular new production of Boublil and Schönberg’s legendary musical, with a soaring score and hit songs.",
-     "openingtimes": {
-      "doorsopen": "19:30",
-      "doorsclose": "00:00",
-      "lastentry": "00:00"
-     },
-     "minage": "0",
-     "imgoing": null,
-     "goingtos": 0,
-     "goingtocount": "0",
-     "tickets": false,
-     "ticketpricing": null,
-     "entryprice": "£24.00 - £270.00",
-     "eventvisibility": "public",
-     "ticketUrl": "https%3A%2F%2Fentertainment.skiddle.com%2Fbook%2F1J9ZR-miss-saigon%2F",
-     "hotSeller": false,
-     "rep": {
-      "enabled": false
-     },
-     "headerHex": "",
-     "currency": "GBP",
-     "artists": [],
-     "genres": [],
-     "healthAndSafety": []
-    },
-    {
-     "id": "43159419",
-     "listingid": "2466671",
-     "isSBT": false,
-     "uniquelistingidentifier": "1JBGL",
-     "hascollapsedresults": false,
-     "countcollapsedresults": 0,
-     "EventCode": "THEATRE",
-     "eventname": "Dirty Dancing - The Classic Story On Stage",
-     "cancelled": "0",
-     "cancellationDate": "",
-     "cancellationType": "",
-     "cancellationReason": "",
-     "rescheduledDate": "",
-     "venue": {
-      "id": 128871,
-      "name": "Prince Edward Theatre Old Compton St London W1D 4HS",
-      "address": "Old Compton St",
-      "town": "London",
-      "postcode_lookup": "London",
-      "postcode": "W1D 4HS",
-      "region": "London",
-      "country": "GB",
-      "phone": "344 482 5151",
-      "latitude": 51.5135117,
-      "longitude": -0.1307417,
-      "type": "Theatre",
-      "rating": 0,
-      "reviewCount": 0
-     },
-     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/a/f/8/2466671_1793857611_dirty-dancing--the-classic-story-on-stage_th.jpg",
-     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/a/f/8/2466671_1793857611_dirty-dancing--the-classic-story-on-stage.jpg",
-     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/a/f/8/2466671_1793857611_dirty-dancing--the-classic-story-on-stage_1024.jpg",
-     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/a/f/8/2466671_1793857611_dirty-dancing--the-classic-story-on-stage_1024.webp",
-     "link": "https://www.skiddle.com/whats-on/London/Prince-Edward-Theatre-Old-Compton-St-London-W1D-4HS/Dirty-Dancing---The-Classic-Story-On-Stage/43159419/",
-     "date": "2027-02-14",
-     "startdate": "2027-02-14T14:30:00+00:00",
-     "enddate": "2027-02-14T16:30:00+00:00",
-     "description": "Dirty Dancing returns to the West End for a limited 15-week season, with hit songs, iconic scenes and sensational dancing.",
-     "openingtimes": {
-      "doorsopen": "14:30",
-      "doorsclose": "00:00",
-      "lastentry": "00:00"
-     },
-     "minage": "0",
-     "imgoing": null,
-     "goingtos": 0,
-     "goingtocount": "0",
-     "tickets": false,
-     "ticketpricing": null,
-     "entryprice": "£30.00 - £180.00",
-     "eventvisibility": "public",
-     "ticketUrl": "https%3A%2F%2Fentertainment.skiddle.com%2Fbook%2F1JBGL-dirty-dancing-the-classic-story-on-stage%2F",
-     "hotSeller": false,
-     "rep": {
-      "enabled": false
-     },
-     "headerHex": "",
-     "currency": "GBP",
-     "artists": [],
-     "genres": [],
-     "healthAndSafety": []
-    },
-    {
-     "id": "43016073",
-     "listingid": "2447405",
-     "isSBT": false,
-     "uniquelistingidentifier": "1JBGL",
-     "hascollapsedresults": false,
-     "countcollapsedresults": 0,
-     "EventCode": "THEATRE",
-     "eventname": "Dirty Dancing - The Classic Story On Stage",
-     "cancelled": "0",
-     "cancellationDate": "",
-     "cancellationType": "",
-     "cancellationReason": "",
-     "rescheduledDate": "",
-     "venue": {
-      "id": 128871,
-      "name": "Prince Edward Theatre Old Compton St London W1D 4HS",
-      "address": "Old Compton St",
-      "town": "London",
-      "postcode_lookup": "London",
-      "postcode": "W1D 4HS",
-      "region": "London",
-      "country": "GB",
-      "phone": "344 482 5151",
-      "latitude": 51.5135117,
-      "longitude": -0.1307417,
-      "type": "Theatre",
-      "rating": 0,
-      "reviewCount": 0
-     },
-     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/8/a/7/2447405_1791801159_dirty-dancing--the-classic-story-on-stage_th.jpg",
-     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/8/a/7/2447405_1791801159_dirty-dancing--the-classic-story-on-stage.jpg",
-     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/8/a/7/2447405_1791801159_dirty-dancing--the-classic-story-on-stage_1024.jpg",
-     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/8/a/7/2447405_1791801159_dirty-dancing--the-classic-story-on-stage_1024.webp",
-     "link": "https://www.skiddle.com/whats-on/London/Prince-Edward-Theatre-Old-Compton-St-London-W1D-4HS/Dirty-Dancing---The-Classic-Story-On-Stage/43016073/",
-     "date": "2027-02-20",
-     "startdate": "2027-02-20T14:30:00+00:00",
-     "enddate": "2027-02-20T16:30:00+00:00",
-     "description": "Dirty Dancing returns to the West End for a limited 15-week season, with hit songs, iconic scenes and sensational dancing.",
-     "openingtimes": {
-      "doorsopen": "14:30",
-      "doorsclose": "00:00",
-      "lastentry": "00:00"
-     },
-     "minage": "0",
-     "imgoing": null,
-     "goingtos": 0,
-     "goingtocount": "0",
-     "tickets": false,
-     "ticketpricing": null,
-     "entryprice": "£30.00 - £180.00",
-     "eventvisibility": "public",
-     "ticketUrl": "https%3A%2F%2Fentertainment.skiddle.com%2Fbook%2F1JBGL-dirty-dancing-the-classic-story-on-stage%2F",
-     "hotSeller": false,
-     "rep": {
-      "enabled": false
-     },
-     "headerHex": "",
-     "currency": "GBP",
-     "artists": [],
-     "genres": [],
-     "healthAndSafety": []
-    }
-   ],
-   "elastic": {
-    "timing": 12
-   },
-   "requestId": "api_6b15655988f744.50557629"
+   "requestId": "api_6b1567e4b2c3d9.78241895"
   }
  },
  {
@@ -1607,9 +1662,9 @@
     }
    ],
    "elastic": {
-    "timing": 8
+    "timing": 7
    },
-   "requestId": "api_6b15655a0ca359.32186856"
+   "requestId": "api_6b1567eab34195.22038617"
   }
  },
  {
@@ -2023,9 +2078,9 @@
     }
    ],
    "elastic": {
-    "timing": 6
+    "timing": 13
    },
-   "requestId": "api_6b15655a78e1d8.79804975"
+   "requestId": "api_6b1567eb68ce43.90973318"
   }
  },
  {
@@ -2588,9 +2643,9 @@
     }
    ],
    "elastic": {
-    "timing": 7
+    "timing": 6
    },
-   "requestId": "api_6b15655d21eca6.90111331"
+   "requestId": "api_6b1567ec158382.33894029"
   }
  },
  {
@@ -3123,9 +3178,9 @@
     }
    ],
    "elastic": {
-    "timing": 4
+    "timing": 2
    },
-   "requestId": "api_6b15655d684e25.46271600"
+   "requestId": "api_6b1567ecab6432.89957753"
   }
  },
  {
@@ -3547,9 +3602,9 @@
     }
    ],
    "elastic": {
-    "timing": 8
+    "timing": 9
    },
-   "requestId": "api_6b15655d96d2b8.76451310"
+   "requestId": "api_6b1567ed2d3149.22043868"
   }
  },
  {
@@ -3561,8 +3616,8 @@
    "pagecount": 36,
    "results": [
     {
-     "id": "42837263",
-     "listingid": "2360515",
+     "id": "42837270",
+     "listingid": "2360522",
      "isSBT": false,
      "uniquelistingidentifier": "nwHjsmMYY0",
      "hascollapsedresults": false,
@@ -3590,14 +3645,14 @@
       "rating": 0,
       "reviewCount": 0
      },
-     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/b/2/a/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_th.jpg",
-     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/b/2/a/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel.jpg",
-     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/b/2/a/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_1024.jpg",
-     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/b/2/a/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_1024.webp",
-     "link": "https://www.skiddle.com/whats-on/malta/Sliema-Ferries/Pukka-Up-Malta-Boat-Party--Malta-2027/42837263/",
-     "date": "2027-06-12",
-     "startdate": "2027-06-12T18:30:00+00:00",
-     "enddate": "2027-06-12T23:00:00+00:00",
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/3/5/1/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/3/5/1/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/3/5/1/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/3/5/1/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/malta/Sliema-Ferries/Pukka-Up-Malta-Boat-Party--Malta-2027/42837270/",
+     "date": "2027-07-31",
+     "startdate": "2027-07-31T18:30:00+00:00",
+     "enddate": "2027-07-31T23:00:00+00:00",
      "description": "Pukka Up is BACK in Malta for Summer 2027! Lock in for absolute scenes as the world's biggest boat party takes over the Mediterranean once again.",
      "openingtimes": {
       "doorsopen": "18:30",
@@ -3648,8 +3703,8 @@
      "healthAndSafety": []
     },
     {
-     "id": "42837272",
-     "listingid": "2360524",
+     "id": "42837273",
+     "listingid": "2360525",
      "isSBT": false,
      "uniquelistingidentifier": "nwHjsmMYY0",
      "hascollapsedresults": false,
@@ -3677,14 +3732,14 @@
       "rating": 0,
       "reviewCount": 0
      },
-     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/3/5/d/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_th.jpg",
-     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/3/5/d/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel.jpg",
-     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/3/5/d/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_1024.jpg",
-     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/3/5/d/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_1024.webp",
-     "link": "https://www.skiddle.com/whats-on/malta/Sliema-Ferries/Pukka-Up-Malta-Boat-Party--Malta-2027/42837272/",
-     "date": "2027-08-14",
-     "startdate": "2027-08-14T18:30:00+00:00",
-     "enddate": "2027-08-14T23:00:00+00:00",
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/a/5/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/a/5/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/a/5/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/2/a/5/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/malta/Sliema-Ferries/Pukka-Up-Malta-Boat-Party--Malta-2027/42837273/",
+     "date": "2027-08-21",
+     "startdate": "2027-08-21T18:30:00+00:00",
+     "enddate": "2027-08-21T23:00:00+00:00",
      "description": "Pukka Up is BACK in Malta for Summer 2027! Lock in for absolute scenes as the world's biggest boat party takes over the Mediterranean once again.",
      "openingtimes": {
       "doorsopen": "18:30",
@@ -3735,99 +3790,8 @@
      "healthAndSafety": []
     },
     {
-     "id": "43217290",
-     "listingid": "2476307",
-     "isSBT": false,
-     "uniquelistingidentifier": "2476307",
-     "hascollapsedresults": false,
-     "countcollapsedresults": 0,
-     "EventCode": "CLUB",
-     "eventname": "Bollywood Underground",
-     "cancelled": "0",
-     "cancellationDate": "",
-     "cancellationType": "",
-     "cancellationReason": "",
-     "rescheduledDate": "",
-     "venue": {
-      "id": 102468,
-      "name": "SWG3 Poetry Club",
-      "address": "",
-      "town": "Glasgow",
-      "postcode_lookup": "Glasgow",
-      "postcode": "G3 8QG",
-      "region": "Scotland",
-      "country": "GB",
-      "phone": "0141 337 1731",
-      "latitude": 55.8645845,
-      "longitude": -4.2996824,
-      "type": "other",
-      "rating": 4,
-      "reviewCount": 163
-     },
-     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/f/3/2/2476307_cff99693_bollywood-underground_th.jpg",
-     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/f/3/2/2476307_cff99693_bollywood-underground.jpg",
-     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/f/3/2/2476307_cff99693_bollywood-underground_1024.jpg",
-     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/f/3/2/2476307_cff99693_bollywood-underground_1024.webp",
-     "link": "https://www.skiddle.com/whats-on/Glasgow/SWG3-Poetry-Club/Bollywood-Underground/43217290/",
-     "date": "2026-12-18",
-     "startdate": "2026-12-18T23:00:00+00:00",
-     "enddate": "2026-12-19T03:00:00+00:00",
-     "description": "Desi Warehouse Vol. 16 was in the queue for a while, but, we are here again and the cult is being summoned to the legendary venue, SWG3. See you 18th.",
-     "openingtimes": {
-      "doorsopen": "23:00",
-      "doorsclose": "03:00",
-      "lastentry": "00:15"
-     },
-     "minage": "18",
-     "imgoing": null,
-     "goingtos": 0,
-     "goingtocount": "0",
-     "tickets": true,
-     "ticketpricing": {
-      "minPrice": 5,
-      "maxPrice": 9
-     },
-     "entryprice": "",
-     "eventvisibility": "public",
-     "ticketUrl": "",
-     "hotSeller": false,
-     "rep": {
-      "enabled": true,
-      "eligible": true,
-      "minCommission": 1.5,
-      "maxCommission": 3
-     },
-     "headerHex": "#180818",
-     "currency": "GBP",
-     "artists": [
-      {
-       "artistid": "123612054",
-       "name": "DJ Avyakt",
-       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/4/123612054_7982369c_1024.jpg",
-       "spotifyartisturl": null
-      },
-      {
-       "artistid": "123634124",
-       "name": "PSYNC.WAV",
-       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/4/123634124_1_1024.jpg",
-       "spotifyartisturl": null
-      }
-     ],
-     "genres": [
-      {
-       "genreid": "9",
-       "name": "Techno"
-      },
-      {
-       "genreid": "92",
-       "name": "Bollywood"
-      }
-     ],
-     "healthAndSafety": []
-    },
-    {
-     "id": "42837268",
-     "listingid": "2360520",
+     "id": "42837274",
+     "listingid": "2360526",
      "isSBT": false,
      "uniquelistingidentifier": "nwHjsmMYY0",
      "hascollapsedresults": false,
@@ -3855,14 +3819,101 @@
       "rating": 0,
       "reviewCount": 0
      },
-     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/a/2/9/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_th.jpg",
-     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/a/2/9/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel.jpg",
-     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/a/2/9/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_1024.jpg",
-     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/a/2/9/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_1024.webp",
-     "link": "https://www.skiddle.com/whats-on/malta/Sliema-Ferries/Pukka-Up-Malta-Boat-Party--Malta-2027/42837268/",
-     "date": "2027-07-17",
-     "startdate": "2027-07-17T18:30:00+00:00",
-     "enddate": "2027-07-17T23:00:00+00:00",
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/9/6/c/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/9/6/c/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/9/6/c/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/9/6/c/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/malta/Sliema-Ferries/Pukka-Up-Malta-Boat-Party--Malta-2027/42837274/",
+     "date": "2027-08-28",
+     "startdate": "2027-08-28T18:30:00+00:00",
+     "enddate": "2027-08-28T23:00:00+00:00",
+     "description": "Pukka Up is BACK in Malta for Summer 2027! Lock in for absolute scenes as the world's biggest boat party takes over the Mediterranean once again.",
+     "openingtimes": {
+      "doorsopen": "18:30",
+      "doorsclose": "23:00",
+      "lastentry": "18:45"
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 50,
+      "maxPrice": 50
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [
+      {
+       "genreid": "1",
+       "name": "House"
+      },
+      {
+       "genreid": "3",
+       "name": "UK Garage"
+      },
+      {
+       "genreid": "14",
+       "name": "Tech House"
+      },
+      {
+       "genreid": "79",
+       "name": "EDM"
+      },
+      {
+       "genreid": "102",
+       "name": "Disco House"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "42837265",
+     "listingid": "2360517",
+     "isSBT": false,
+     "uniquelistingidentifier": "nwHjsmMYY0",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "CLUB",
+     "eventname": "Pukka Up Malta Boat Party | Malta 2027",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 140231,
+      "name": "Sliema Ferries",
+      "address": "Sliema",
+      "town": "Siliema",
+      "postcode_lookup": "malta",
+      "postcode": "",
+      "region": "Malta",
+      "country": "MT",
+      "phone": "",
+      "latitude": 35.9083125,
+      "longitude": 14.5056875,
+      "type": "Outdoors",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/2/9/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/2/9/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/2/9/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/2/2/9/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/malta/Sliema-Ferries/Pukka-Up-Malta-Boat-Party--Malta-2027/42837265/",
+     "date": "2027-06-26",
+     "startdate": "2027-06-26T18:30:00+00:00",
+     "enddate": "2027-06-26T23:00:00+00:00",
      "description": "Pukka Up is BACK in Malta for Summer 2027! Lock in for absolute scenes as the world's biggest boat party takes over the Mediterranean once again.",
      "openingtimes": {
       "doorsopen": "18:30",
@@ -3992,9 +4043,9 @@
     }
    ],
    "elastic": {
-    "timing": 23
+    "timing": 5
    },
-   "requestId": "api_6b15655e273890.00015640"
+   "requestId": "api_6b1567ee07c4c3.17716862"
   }
  },
  {
@@ -4494,9 +4545,9 @@
     }
    ],
    "elastic": {
-    "timing": 5
+    "timing": 4
    },
-   "requestId": "api_6b15655e763d41.46385307"
+   "requestId": "api_6b1567eec6cdb8.34399517"
   }
  },
  {
@@ -4916,9 +4967,9 @@
     }
    ],
    "elastic": {
-    "timing": 5
+    "timing": 6
    },
-   "requestId": "api_6b15655eb45f08.05435787"
+   "requestId": "api_6b1567ef129839.05546816"
   }
  }
 ]
