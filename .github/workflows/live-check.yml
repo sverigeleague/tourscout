@@ -1,0 +1,57 @@
+# Checks every source that has a key, using the repository's GitHub secrets
+# (Settings → Secrets and variables → Actions). Writes docs/live-check.md and
+# backend/test/fixtures/live/*.json, with every key removed, and commits them back.
+name: Live check
+on:
+  push:
+    paths:
+      - 'backend/src/**'
+      - 'backend/scripts/live-check.js'
+      - '.github/workflows/live-check.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: live-check-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - name: Check live sources
+        run: node scripts/live-check.js
+        env:
+          TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
+          BANDSINTOWN_APP_ID: ${{ secrets.BANDSINTOWN_APP_ID }}
+          SEATGEEK_CLIENT_ID: ${{ secrets.SEATGEEK_CLIENT_ID }}
+          SEATGEEK_CLIENT_SECRET: ${{ secrets.SEATGEEK_CLIENT_SECRET }}
+          SONGKICK_API_KEY: ${{ secrets.SONGKICK_API_KEY }}
+          SKIDDLE_API_KEY: ${{ secrets.SKIDDLE_API_KEY }}
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MUSICBRAINZ_CONTACT: ${{ secrets.MUSICBRAINZ_CONTACT }}
+          EVENTIM_FEED_URL: ${{ secrets.EVENTIM_FEED_URL }}
+          SEETICKETS_FEED_URL: ${{ secrets.SEETICKETS_FEED_URL }}
+          DICE_API_KEY: ${{ secrets.DICE_API_KEY }}
+      - name: Commit results
+        working-directory: .
+        run: |
+          git config user.name "tourscout-live-check"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/live-check.md backend/test/fixtures/live
+          git diff --cached --quiet && exit 0
+          git commit -m "Live check results"
+          git push
