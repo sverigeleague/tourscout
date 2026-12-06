@@ -76,3 +76,23 @@ test('discoverTouringArtists collects attractions with Spotify IDs and skips tri
   assert.deepEqual(calls, ['GB', 'DE']);
   assert.deepEqual(out, [{ name: 'Ella Langley', spotifyId: 'abc123', image: 'https://img/1.jpg', count: 4 }]);
 });
+
+test('discoverAll merges Skiddle festival lineups and SeatGeek performers, skipping placeholders', async () => {
+  const { discoverAll } = await import('../src/discover.js');
+  const fetchImpl = async (url) => {
+    const u = new URL(url);
+    if (u.hostname.includes('skiddle')) {
+      const code = u.searchParams.get('eventcode');
+      return { ok: true, json: async () => ({ results: code === 'FEST'
+        ? [{ artists: [{ name: 'Fontaines D.C.' }, { name: 'Lola Young' }, { name: 'Special Guests' }] }]
+        : [{ artists: [{ name: 'Sam Fender' }, { name: 'Oasis Tribute' }] }] }) };
+    }
+    return { ok: true, json: async () => ({ performers: [
+      { name: 'Fontaines D.C.', image: 'https://img/f.jpg', has_upcoming_events: true },
+      { name: 'Retired Band', has_upcoming_events: false },
+    ] }) };
+  };
+  const out = await discoverAll({ SKIDDLE_API_KEY: 'k', SEATGEEK_CLIENT_ID: 'c' }, { fetchImpl });
+  assert.deepEqual(out.map((a) => a.name), ['Fontaines D.C.', 'Sam Fender', 'Lola Young']);
+  assert.equal(out[0].image, 'https://img/f.jpg');
+});

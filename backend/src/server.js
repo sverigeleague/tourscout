@@ -77,7 +77,9 @@ const server = http.createServer(async (req, res) => {
       if (!artist) return send(res, 400, { error: 'artist is required' });
       if (artist.length > 100) return send(res, 400, { error: 'artist too long' });
 
-      const key = storeKey(artist, spotifyId);
+      let key = storeKey(artist, spotifyId);
+      // Artists pre-filled by name (discovery) are stored under their name: use that entry.
+      if (spotifyId && !events.get(key)?.body && events.get(storeKey(artist))?.body) key = storeKey(artist);
       const entry = events.get(key);
       const state = events.state(entry);
       events.hit(key);
