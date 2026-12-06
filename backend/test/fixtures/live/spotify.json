@@ -1,0 +1,649 @@
+[
+ {
+  "url": "https://api.spotify.com/v1/search?q=Fontaines+D.C.&type=artist&limit=3",
+  "status": 200,
+  "body": {
+   "artists": {
+    "href": "https://api.spotify.com/v1/search?offset=0&limit=3&query=Fontaines%20D.C.&type=artist&locale=*",
+    "limit": 3,
+    "next": "https://api.spotify.com/v1/search?offset=3&limit=3&query=Fontaines%20D.C.&type=artist&locale=*",
+    "offset": 0,
+    "previous": null,
+    "total": 103,
+    "items": [
+     {
+      "external_urls": {
+       "spotify": "https://open.spotify.com/artist/3SXwqSqAoBz9WCI9PDQzY6"
+      },
+      "href": "https://api.spotify.com/v1/artists/3SXwqSqAoBz9WCI9PDQzY6",
+      "id": "3SXwqSqAoBz9WCI9PDQzY6",
+      "images": [
+       {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb50d562d05673af1ca1380a07",
+        "height": 640,
+        "width": 640
+       },
+       {
+        "url": "https://i.scdn.co/image/ab6761610000517450d562d05673af1ca1380a07",
+        "height": 320,
+        "width": 320
+       },
+       {
+        "url": "https://i.scdn.co/image/ab6761610000f17850d562d05673af1ca1380a07",
+        "height": 160,
+        "width": 160
+       }
+      ],
+      "name": "Fontaines D.C.",
+      "type": "artist",
+      "uri": "spotify:artist:3SXwqSqAoBz9WCI9PDQzY6"
+     },
+     {
+      "external_urls": {
+       "spotify": "https://open.spotify.com/artist/2tybha0l9Eo9ZRo5Lx2HBm"
+      },
+      "href": "https://api.spotify.com/v1/artists/2tybha0l9Eo9ZRo5Lx2HBm",
+      "id": "2tybha0l9Eo9ZRo5Lx2HBm",
+      "images": [],
+      "name": "Choeur du Scolasticat des Fontaines de Chantilly",
+      "type": "artist",
+      "uri": "spotify:artist:2tybha0l9Eo9ZRo5Lx2HBm"
+     },
+     {
+      "external_urls": {
+       "spotify": "https://open.spotify.com/artist/75mafsNqNE1WSEVxIKuY5C"
+      },
+      "href": "https://api.spotify.com/v1/artists/75mafsNqNE1WSEVxIKuY5C",
+      "id": "75mafsNqNE1WSEVxIKuY5C",
+      "images": [
+       {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb15a2ab2d3913d5b998e93e71",
+        "height": 640,
+        "width": 640
+       },
+       {
+        "url": "https://i.scdn.co/image/ab6761610000517415a2ab2d3913d5b998e93e71",
+        "height": 320,
+        "width": 320
+       },
+       {
+        "url": "https://i.scdn.co/image/ab6761610000f17815a2ab2d3913d5b998e93e71",
+        "height": 160,
+        "width": 160
+       }
+      ],
+      "name": "IDLES",
+      "type": "artist",
+      "uri": "spotify:artist:75mafsNqNE1WSEVxIKuY5C"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "url": "https://api.spotify.com/v1/search?q=Arctic+Monkeys&type=artist&limit=3",
+  "status": 200,
+  "body": {
+   "artists": {
+    "href": "https://api.spotify.com/v1/search?offset=0&limit=3&query=Arctic%20Monkeys&type=artist&locale=*",
+    "limit": 3,
+    "next": "https://api.spotify.com/v1/search?offset=3&limit=3&query=Arctic%20Monkeys&type=artist&locale=*",
+    "offset": 0,
+    "previous": null,
+    "total": 103,
+    "items": [
+     {
+      "external_urls": {
+       "spotify": "https://open.spotify.com/artist/7Ln80lUS6He07XvHI8qqHH"
+      },
+      "href": "https://api.spotify.com/v1/artists/7Ln80lUS6He07XvHI8qqHH",
+      "id": "7Ln80lUS6He07XvHI8qqHH",
+      "images": [
+       {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb7da39dea0a72f581535fb11f",
+        "height": 640,
+        "width": 640
+       },
+       {
+        "url": "https://i.scdn.co/image/ab676161000051747da39dea0a72f581535fb11f",
+        "height": 320,
+        "width": 320
+       },
+       {
+        "url": "https://i.scdn.co/image/ab6761610000f1787da39dea0a72f581535fb11f",
+        "height": 160,
+        "width": 160
+       }
+      ],
+      "name": "Arctic Monkeys",
+      "type": "artist",
+      "uri": "spotify:artist:7Ln80lUS6He07XvHI8qqHH"
+     },
+     {
+      "external_urls": {
+       "spotify": "https://open.spotify.com/artist/3NXfq0ThJ60keg6S4jFZ6z"
+      },
+      "href": "https://api.spotify.com/v1/artists/3NXfq0ThJ60keg6S4jFZ6z",
+      "id": "3NXfq0ThJ60keg6S4jFZ6z",
+      "images": [
+       {
+        "url": "https://i.scdn.co/image/ab67616d0000b2738960062b339395a607259cc3",
+        "height": 640,
+        "width": 640
+       },
+       {
+        "url": "https://i.scdn.co/image/ab67616d00001e028960062b339395a607259cc3",
+        "height": 300,
+        "width": 300
+       },
+       {
+        "url": "https://i.scdn.co/image/ab67616d000048518960062b339395a607259cc3",
+        "height": 64,
+        "width": 64
+       }
+      ],
+      "name": "Arctic Monkey",
+      "type": "artist",
+      "uri": "spotify:artist:3NXfq0ThJ60keg6S4jFZ6z"
+     },
+     {
+      "external_urls": {
+       "spotify": "https://open.spotify.com/artist/77SW9BnxLY8rJ0RciFqkHh"
+      },
+      "href": "https://api.spotify.com/v1/artists/77SW9BnxLY8rJ0RciFqkHh",
+      "id": "77SW9BnxLY8rJ0RciFqkHh",
+      "images": [
+       {
+        "url": "https://i.scdn.co/image/ab6761610000e5ebdf0b5ac84376a0a4b2166816",
+        "height": 640,
+        "width": 640
+       },
+       {
+        "url": "https://i.scdn.co/image/ab67616100005174df0b5ac84376a0a4b2166816",
+        "height": 320,
+        "width": 320
+       },
+       {
+        "url": "https://i.scdn.co/image/ab6761610000f178df0b5ac84376a0a4b2166816",
+        "height": 160,
+        "width": 160
+       }
+      ],
+      "name": "The Neighbourhood",
+      "type": "artist",
+      "uri": "spotify:artist:77SW9BnxLY8rJ0RciFqkHh"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "url": "https://api.spotify.com/v1/search?q=Sam+Fender&type=artist&limit=3",
+  "status": 200,
+  "body": {
+   "artists": {
+    "href": "https://api.spotify.com/v1/search?offset=0&limit=3&query=Sam%20Fender&type=artist&locale=*",
+    "limit": 3,
+    "next": "https://api.spotify.com/v1/search?offset=3&limit=3&query=Sam%20Fender&type=artist&locale=*",
+    "offset": 0,
+    "previous": null,
+    "total": 109,
+    "items": [
+     {
+      "external_urls": {
+       "spotify": "https://open.spotify.com/artist/6zlR5ttMfMNmwf2lecU9Cc"
+      },
+      "href": "https://api.spotify.com/v1/artists/6zlR5ttMfMNmwf2lecU9Cc",
+      "id": "6zlR5ttMfMNmwf2lecU9Cc",
+      "images": [
+       {
+        "url": "https://i.scdn.co/image/ab6761610000e5eba9075edde83b21c5137fad66",
+        "height": 640,
+        "width": 640
+       },
+       {
+        "url": "https://i.scdn.co/image/ab67616100005174a9075edde83b21c5137fad66",
+        "height": 320,
+        "width": 320
+       },
+       {
+        "url": "https://i.scdn.co/image/ab6761610000f178a9075edde83b21c5137fad66",
+        "height": 160,
+        "width": 160
+       }
+      ],
+      "name": "Sam Fender",
+      "type": "artist",
+      "uri": "spotify:artist:6zlR5ttMfMNmwf2lecU9Cc"
+     },
+     {
+      "external_urls": {
+       "spotify": "https://open.spotify.com/artist/3luuQQRuSBuDNnrkYvatnk"
+      },
+      "href": "https://api.spotify.com/v1/artists/3luuQQRuSBuDNnrkYvatnk",
+      "id": "3luuQQRuSBuDNnrkYvatnk",
+      "images": [
+       {
+        "url": "https://i.scdn.co/image/ab6761610000e5ebc89d2edcc13e5587fc84910c",
+        "height": 640,
+        "width": 640
+       },
+       {
+        "url": "https://i.scdn.co/image/ab67616100005174c89d2edcc13e5587fc84910c",
+        "height": 320,
+        "width": 320
+       },
+       {
+        "url": "https://i.scdn.co/image/ab6761610000f178c89d2edcc13e5587fc84910c",
+        "height": 160,
+        "width": 160
+       }
+      ],
+      "name": "Sam Gendel",
+      "type": "artist",
+      "uri": "spotify:artist:3luuQQRuSBuDNnrkYvatnk"
+     },
+     {
+      "external_urls": {
+       "spotify": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW"
+      },
+      "href": "https://api.spotify.com/v1/artists/00x1fYSGhdqScXBRpSj3DW",
+      "id": "00x1fYSGhdqScXBRpSj3DW",
+      "images": [
+       {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb5c7577ad44daeb7ce4b941a1",
+        "height": 640,
+        "width": 640
+       },
+       {
+        "url": "https://i.scdn.co/image/ab676161000051745c7577ad44daeb7ce4b941a1",
+        "height": 320,
+        "width": 320
+       },
+       {
+        "url": "https://i.scdn.co/image/ab6761610000f1785c7577ad44daeb7ce4b941a1",
+        "height": 160,
+        "width": 160
+       }
+      ],
+      "name": "Olivia Dean",
+      "type": "artist",
+      "uri": "spotify:artist:00x1fYSGhdqScXBRpSj3DW"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "url": "https://api.spotify.com/v1/search?q=Dua+Lipa&type=artist&limit=3",
+  "status": 200,
+  "body": {
+   "artists": {
+    "href": "https://api.spotify.com/v1/search?offset=0&limit=3&query=Dua%20Lipa&type=artist&locale=*",
+    "limit": 3,
+    "next": "https://api.spotify.com/v1/search?offset=3&limit=3&query=Dua%20Lipa&type=artist&locale=*",
+    "offset": 0,
+    "previous": null,
+    "total": 108,
+    "items": [
+     {
+      "external_urls": {
+       "spotify": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we"
+      },
+      "href": "https://api.spotify.com/v1/artists/6M2wZ9GZgrQXHCFfjv46we",
+      "id": "6M2wZ9GZgrQXHCFfjv46we",
+      "images": [
+       {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb0c68f6c95232e716f0abee8d",
+        "height": 640,
+        "width": 640
+       },
+       {
+        "url": "https://i.scdn.co/image/ab676161000051740c68f6c95232e716f0abee8d",
+        "height": 320,
+        "width": 320
+       },
+       {
+        "url": "https://i.scdn.co/image/ab6761610000f1780c68f6c95232e716f0abee8d",
+        "height": 160,
+        "width": 160
+       }
+      ],
+      "name": "Dua Lipa",
+      "type": "artist",
+      "uri": "spotify:artist:6M2wZ9GZgrQXHCFfjv46we"
+     },
+     {
+      "external_urls": {
+       "spotify": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm"
+      },
+      "href": "https://api.spotify.com/v1/artists/3fMbdgg4jU18AjLCKBhRSm",
+      "id": "3fMbdgg4jU18AjLCKBhRSm",
+      "images": [
+       {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb997cc9a4aec335d46c9481fd",
+        "height": 640,
+        "width": 640
+       },
+       {
+        "url": "https://i.scdn.co/image/ab67616100005174997cc9a4aec335d46c9481fd",
+        "height": 320,
+        "width": 320
+       },
+       {
+        "url": "https://i.scdn.co/image/ab6761610000f178997cc9a4aec335d46c9481fd",
+        "height": 160,
+        "width": 160
+       }
+      ],
+      "name": "Michael Jackson",
+      "type": "artist",
+      "uri": "spotify:artist:3fMbdgg4jU18AjLCKBhRSm"
+     },
+     {
+      "external_urls": {
+       "spotify": "https://open.spotify.com/artist/5dPAU1hj01l7evl47KdU9L"
+      },
+      "href": "https://api.spotify.com/v1/artists/5dPAU1hj01l7evl47KdU9L",
+      "id": "5dPAU1hj01l7evl47KdU9L",
+      "images": [
+       {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb08a1174707fcc917d7392d20",
+        "height": 640,
+        "width": 640
+       },
+       {
+        "url": "https://i.scdn.co/image/ab6761610000517408a1174707fcc917d7392d20",
+        "height": 320,
+        "width": 320
+       },
+       {
+        "url": "https://i.scdn.co/image/ab6761610000f17808a1174707fcc917d7392d20",
+        "height": 160,
+        "width": 160
+       }
+      ],
+      "name": "Dua Empat",
+      "type": "artist",
+      "uri": "spotify:artist:5dPAU1hj01l7evl47KdU9L"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "url": "https://api.spotify.com/v1/search?q=Fred+again..&type=artist&limit=3",
+  "status": 200,
+  "body": {
+   "artists": {
+    "href": "https://api.spotify.com/v1/search?offset=0&limit=3&query=Fred%20again..&type=artist&locale=*",
+    "limit": 3,
+    "next": "https://api.spotify.com/v1/search?offset=3&limit=3&query=Fred%20again..&type=artist&locale=*",
+    "offset": 0,
+    "previous": null,
+    "total": 104,
+    "items": [
+     {
+      "external_urls": {
+       "spotify": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe"
+      },
+      "href": "https://api.spotify.com/v1/artists/4oLeXFyACqeem2VImYeBFe",
+      "id": "4oLeXFyACqeem2VImYeBFe",
+      "images": [
+       {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb68935b1f2ab5f3c2cb8c181a",
+        "height": 640,
+        "width": 640
+       },
+       {
+        "url": "https://i.scdn.co/image/ab6761610000517468935b1f2ab5f3c2cb8c181a",
+        "height": 320,
+        "width": 320
+       },
+       {
+        "url": "https://i.scdn.co/image/ab6761610000f17868935b1f2ab5f3c2cb8c181a",
+        "height": 160,
+        "width": 160
+       }
+      ],
+      "name": "Fred again..",
+      "type": "artist",
+      "uri": "spotify:artist:4oLeXFyACqeem2VImYeBFe"
+     },
+     {
+      "external_urls": {
+       "spotify": "https://open.spotify.com/artist/5L5gdau8r5g6s8B1olSDMR"
+      },
+      "href": "https://api.spotify.com/v1/artists/5L5gdau8r5g6s8B1olSDMR",
+      "id": "5L5gdau8r5g6s8B1olSDMR",
+      "images": [
+       {
+        "url": "https://i.scdn.co/image/ab6761610000e5eba20ec0ddc9a10144d6e9c52d",
+        "height": 640,
+        "width": 640
+       },
+       {
+        "url": "https://i.scdn.co/image/ab67616100005174a20ec0ddc9a10144d6e9c52d",
+        "height": 320,
+        "width": 320
+       },
+       {
+        "url": "https://i.scdn.co/image/ab6761610000f178a20ec0ddc9a10144d6e9c52d",
+        "height": 160,
+        "width": 160
+       }
+      ],
+      "name": "Fred not again",
+      "type": "artist",
+      "uri": "spotify:artist:5L5gdau8r5g6s8B1olSDMR"
+     },
+     {
+      "external_urls": {
+       "spotify": "https://open.spotify.com/artist/6XTGKOV9jceQ6f67lnhpbF"
+      },
+      "href": "https://api.spotify.com/v1/artists/6XTGKOV9jceQ6f67lnhpbF",
+      "id": "6XTGKOV9jceQ6f67lnhpbF",
+      "images": [
+       {
+        "url": "https://i.scdn.co/image/ab6761610000e5ebbb08dec9f048a83643a0ea72",
+        "height": 640,
+        "width": 640
+       },
+       {
+        "url": "https://i.scdn.co/image/ab67616100005174bb08dec9f048a83643a0ea72",
+        "height": 320,
+        "width": 320
+       },
+       {
+        "url": "https://i.scdn.co/image/ab6761610000f178bb08dec9f048a83643a0ea72",
+        "height": 160,
+        "width": 160
+       }
+      ],
+      "name": "LATIN MAFIA",
+      "type": "artist",
+      "uri": "spotify:artist:6XTGKOV9jceQ6f67lnhpbF"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "url": "https://api.spotify.com/v1/search?q=Ella+Langley&type=artist&limit=3",
+  "status": 200,
+  "body": {
+   "artists": {
+    "href": "https://api.spotify.com/v1/search?offset=0&limit=3&query=Ella%20Langley&type=artist&locale=*",
+    "limit": 3,
+    "next": "https://api.spotify.com/v1/search?offset=3&limit=3&query=Ella%20Langley&type=artist&locale=*",
+    "offset": 0,
+    "previous": null,
+    "total": 102,
+    "items": [
+     {
+      "external_urls": {
+       "spotify": "https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8"
+      },
+      "href": "https://api.spotify.com/v1/artists/6BRxQ8cD3eqnrVj6WKDok8",
+      "id": "6BRxQ8cD3eqnrVj6WKDok8",
+      "images": [
+       {
+        "url": "https://i.scdn.co/image/ab6761610000e5ebc4670378a4188c3174ef2ca9",
+        "height": 640,
+        "width": 640
+       },
+       {
+        "url": "https://i.scdn.co/image/ab67616100005174c4670378a4188c3174ef2ca9",
+        "height": 320,
+        "width": 320
+       },
+       {
+        "url": "https://i.scdn.co/image/ab6761610000f178c4670378a4188c3174ef2ca9",
+        "height": 160,
+        "width": 160
+       }
+      ],
+      "name": "Ella Langley",
+      "type": "artist",
+      "uri": "spotify:artist:6BRxQ8cD3eqnrVj6WKDok8"
+     },
+     {
+      "external_urls": {
+       "spotify": "https://open.spotify.com/artist/4NqSdpT3ID49QCCJYSSc1S"
+      },
+      "href": "https://api.spotify.com/v1/artists/4NqSdpT3ID49QCCJYSSc1S",
+      "id": "4NqSdpT3ID49QCCJYSSc1S",
+      "images": [
+       {
+        "url": "https://i.scdn.co/image/ab67616d0000b2733439036cb5e0d77a5ffef65f",
+        "height": 640,
+        "width": 640
+       },
+       {
+        "url": "https://i.scdn.co/image/ab67616d00001e02be90241e76073ff59ed31cca",
+        "height": 300,
+        "width": 300
+       },
+       {
+        "url": "https://i.scdn.co/image/ab67616d00004851be90241e76073ff59ed31cca",
+        "height": 64,
+        "width": 64
+       }
+      ],
+      "name": "Ella Langley",
+      "type": "artist",
+      "uri": "spotify:artist:4NqSdpT3ID49QCCJYSSc1S"
+     },
+     {
+      "external_urls": {
+       "spotify": "https://open.spotify.com/artist/6tPHARSq45lQ8BSALCfkFC"
+      },
+      "href": "https://api.spotify.com/v1/artists/6tPHARSq45lQ8BSALCfkFC",
+      "id": "6tPHARSq45lQ8BSALCfkFC",
+      "images": [
+       {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb6567547c5bac1a70f23678f3",
+        "height": 640,
+        "width": 640
+       },
+       {
+        "url": "https://i.scdn.co/image/ab676161000051746567547c5bac1a70f23678f3",
+        "height": 320,
+        "width": 320
+       },
+       {
+        "url": "https://i.scdn.co/image/ab6761610000f1786567547c5bac1a70f23678f3",
+        "height": 160,
+        "width": 160
+       }
+      ],
+      "name": "Lainey Wilson",
+      "type": "artist",
+      "uri": "spotify:artist:6tPHARSq45lQ8BSALCfkFC"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "url": "https://api.spotify.com/v1/search?q=Coldplay&type=artist&limit=3",
+  "status": 200,
+  "body": {
+   "artists": {
+    "href": "https://api.spotify.com/v1/search?offset=0&limit=3&query=Coldplay&type=artist&locale=*",
+    "limit": 3,
+    "next": "https://api.spotify.com/v1/search?offset=3&limit=3&query=Coldplay&type=artist&locale=*",
+    "offset": 0,
+    "previous": null,
+    "total": 122,
+    "items": [
+     {
+      "external_urls": {
+       "spotify": "https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU"
+      },
+      "href": "https://api.spotify.com/v1/artists/4gzpq5DPGxSnKTe4SA8HAU",
+      "id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "images": [
+       {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb1ba8fc5f5c73e7e9313cc6eb",
+        "height": 640,
+        "width": 640
+       },
+       {
+        "url": "https://i.scdn.co/image/ab676161000051741ba8fc5f5c73e7e9313cc6eb",
+        "height": 320,
+        "width": 320
+       },
+       {
+        "url": "https://i.scdn.co/image/ab6761610000f1781ba8fc5f5c73e7e9313cc6eb",
+        "height": 160,
+        "width": 160
+       }
+      ],
+      "name": "Coldplay",
+      "type": "artist",
+      "uri": "spotify:artist:4gzpq5DPGxSnKTe4SA8HAU"
+     },
+     {
+      "external_urls": {
+       "spotify": "https://open.spotify.com/artist/5iNoOswmcGeQdUHq0Ol2J5"
+      },
+      "href": "https://api.spotify.com/v1/artists/5iNoOswmcGeQdUHq0Ol2J5",
+      "id": "5iNoOswmcGeQdUHq0Ol2J5",
+      "images": [
+       {
+        "url": "https://i.scdn.co/image/ab67616d0000b2730dd57619b4068595f4df1727",
+        "height": 640,
+        "width": 640
+       },
+       {
+        "url": "https://i.scdn.co/image/ab67616d00001e020dd57619b4068595f4df1727",
+        "height": 300,
+        "width": 300
+       },
+       {
+        "url": "https://i.scdn.co/image/ab67616d000048510dd57619b4068595f4df1727",
+        "height": 64,
+        "width": 64
+       }
+      ],
+      "name": "mantenido teu",
+      "type": "artist",
+      "uri": "spotify:artist:5iNoOswmcGeQdUHq0Ol2J5"
+     },
+     {
+      "external_urls": {
+       "spotify": "https://open.spotify.com/artist/14cDx3yNMNO94Ghqo3kVoF"
+      },
+      "href": "https://api.spotify.com/v1/artists/14cDx3yNMNO94Ghqo3kVoF",
+      "id": "14cDx3yNMNO94Ghqo3kVoF",
+      "images": [],
+      "name": "Coldplay & Lele",
+      "type": "artist",
+      "uri": "spotify:artist:14cDx3yNMNO94Ghqo3kVoF"
+     }
+    ]
+   }
+  }
+ }
+]

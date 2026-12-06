@@ -1,0 +1,1321 @@
+[
+ {
+  "url": "https://musicbrainz.org/ws/2/url?resource=https%3A%2F%2Fopen.spotify.com%2Fartist%2F3SXwqSqAoBz9WCI9PDQzY6&inc=artist-rels&fmt=json",
+  "status": 200,
+  "body": {
+   "resource": "https://open.spotify.com/artist/3SXwqSqAoBz9WCI9PDQzY6",
+   "id": "8f2b9c79-d3bd-4817-b3b1-9b3bdce9ce6d",
+   "relations": [
+    {
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "artist": {
+      "sort-name": "Fontaines D.C.",
+      "country": "IE",
+      "disambiguation": "",
+      "name": "Fontaines D.C.",
+      "type": "Group",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "id": "fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68"
+     },
+     "source-credit": "",
+     "direction": "backward",
+     "attribute-ids": {},
+     "target-credit": "",
+     "target-type": "artist",
+     "type": "free streaming",
+     "begin": null,
+     "ended": false,
+     "attributes": [],
+     "attribute-values": {},
+     "end": null
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://musicbrainz.org/ws/2/artist/fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68?inc=url-rels&fmt=json",
+  "status": 503,
+  "body": {
+   "error": "The MusicBrainz web server is currently busy. Please try again later."
+  }
+ },
+ {
+  "url": "https://musicbrainz.org/ws/2/artist/fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68?inc=url-rels&fmt=json",
+  "status": 200,
+  "body": {
+   "disambiguation": "",
+   "type": "Group",
+   "area": {
+    "id": "390b05d4-11ec-3bce-a343-703a366b34a5",
+    "type-id": null,
+    "name": "Ireland",
+    "sort-name": "Ireland",
+    "type": null,
+    "disambiguation": "",
+    "iso-3166-1-codes": [
+     "IE"
+    ]
+   },
+   "end-area": null,
+   "gender": null,
+   "isnis": [
+    "000000047120211X"
+   ],
+   "begin-area": {
+    "name": "Dublin",
+    "id": "462e7952-4fa9-43cd-bc24-2c5c9cd5dd47",
+    "disambiguation": "",
+    "type": null,
+    "sort-name": "Dublin",
+    "type-id": null
+   },
+   "sort-name": "Fontaines D.C.",
+   "life-span": {
+    "end": null,
+    "ended": false,
+    "begin": "2014"
+   },
+   "ipis": [],
+   "relations": [
+    {
+     "attributes": [],
+     "attribute-ids": {},
+     "end": null,
+     "target-type": "url",
+     "begin": null,
+     "type": "allmusic",
+     "source-credit": "",
+     "target-credit": "",
+     "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
+     "url": {
+      "id": "90900d6e-78a7-418b-b407-0d96420e9758",
+      "resource": "https://www.allmusic.com/artist/mn0003768677"
+     },
+     "attribute-values": {},
+     "ended": false,
+     "direction": "forward"
+    },
+    {
+     "source-credit": "",
+     "type": "bandcamp",
+     "begin": null,
+     "end": null,
+     "target-type": "url",
+     "attribute-ids": {},
+     "attributes": [],
+     "direction": "forward",
+     "ended": false,
+     "attribute-values": {},
+     "url": {
+      "id": "7304cb2f-cdc0-496c-8b56-47705978fc43",
+      "resource": "https://fontainesdc.bandcamp.com/"
+     },
+     "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+     "target-credit": ""
+    },
+    {
+     "begin": null,
+     "type": "bandsintown",
+     "source-credit": "",
+     "attributes": [],
+     "attribute-ids": {},
+     "end": null,
+     "target-type": "url",
+     "url": {
+      "resource": "https://www.bandsintown.com/a/8296081",
+      "id": "438efabc-3539-47d6-b5f0-f440c6f9df1f"
+     },
+     "attribute-values": {},
+     "ended": false,
+     "direction": "forward",
+     "target-credit": "",
+     "type-id": "ea45ed3d-2d5e-456e-8c32-94b6f51426e2"
+    },
+    {
+     "type": "discography page",
+     "source-credit": "",
+     "begin": null,
+     "attribute-ids": {},
+     "target-type": "url",
+     "end": null,
+     "attributes": [],
+     "ended": false,
+     "direction": "forward",
+     "url": {
+      "resource": "https://concertspunk.fr/band/fontaines-d-c-0072133",
+      "id": "dce92f51-b0de-42d6-b381-f7a4fc9c23c6"
+     },
+     "attribute-values": {},
+     "type-id": "4fb0eeec-a6eb-4ae3-ad52-b55765b94e8f",
+     "target-credit": ""
+    },
+    {
+     "attribute-ids": {},
+     "target-type": "url",
+     "end": null,
+     "attributes": [],
+     "type": "discogs",
+     "source-credit": "",
+     "begin": null,
+     "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+     "target-credit": "",
+     "ended": false,
+     "direction": "forward",
+     "url": {
+      "id": "083e5253-b15c-459c-bf0a-94871410be62",
+      "resource": "https://www.discogs.com/artist/6322880"
+     },
+     "attribute-values": {}
+    }
+   ],
+   "gender-id": null,
+   "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+   "id": "fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68",
+   "country": "IE",
+   "name": "Fontaines D.C."
+  }
+ },
+ {
+  "url": "https://fontainesdc.com/robots.txt",
+  "status": 200,
+  "body": "# Shopify storefront. Public product, collection, page, blog, policy, cart, and localized HTML is crawlable.\n# Agent instructions: https://fontainesdc.com/agents.md\n# UCP discovery: https://fontainesdc.com/.well-known/ucp\n# UCP/MCP endpoint: https://fontainesdc.com/api/ucp/mcp\n#\n# If you are reading this on behalf of your user and you act as a personal assistant or personal shopper in an"
+ },
+ {
+  "url": "https://fontainesdc.com/",
+  "status": 200,
+  "body": "<!doctype html>\n<html\n  \n  lang=\"en\"\n>\n  <head><script data-source-attribution=\"shopify.exit_interstitial\">(()=>{var i=Function.prototype.bind.bind(Function.prototype.call),un=(y,d)=>{for(let m=y;m;m=Object.getPrototypeOf(m)){let R=Object.getOwnPropertyDescriptor(m,d);if(R)return R}throw new TypeError(`${d} is not defined`)},a=(y,d)=>i(un(y,d).get),et=(y,d)=>i(un(y,d).set);var dn=i(String.prototype.endsWith),Pr=i(String.prototype.slice),A=i(RegExp.prototype.exec),Fr=/^_(self|top|parent)$/i,vr=/(^|\\s)noreferrer(\\s|$)/i,yn=/^(no-referrer(-when-downgrade)?|same-origin|(strict-)?origin(-when-cross-origin)?|unsafe-url)$/i,Hr=/^(never|default|always|origin-when-crossorigin)$/i,hn=/^(no-referrer|same-origin|never)$/i,Ur=/\\s(musical_ly|trill)_|\\sBytedanceWebview\\//,fn=y=>dn(y,\".\")?Pr(y,0,-1):y,mn=y=>{let d=fn(y),m=`.${d}`;return R=>{let k=fn(R);return k===d||dn(k,m)}},gn=(y,d,m)=>y!==void 0&&(y.protocol===\"https:\"||y.protocol===\"http:\")&&y.origin!==d&&!m(y.hostname),Vt=(y,d,m)=>y!==null&&A(vr,y)!==null?!0:d!==null&&A(yn,d)!==null?A(hn,d)!==null:m,En=(y,d)=>A(yn,y)!==null||A(Hr,y)!==null?A(hn,y)!==null:d,nt=(y,{metaKey:d,ctrlKey:m,shiftKey:R,button:k})=>y&&A(Fr,y)===null?y:d||m||R||k===1?\"_blank\":\"\",_n=y=>A(Ur,y)!==null;var wn=\"http://www.w3.org/1999/xhtml\",Wr=\"http://www.w3.org/2000/svg\",$r=\"http://www.w3.org/1999/xlink\",Jt=[\"rel\",\"referrerpolicy\",\"download\",\"ping\",\"hreflang\",\"type\"],mt=Object.freeze({__proto__:null,metaKey:!1,ctrlKey:!1,shiftKey:!1,button:0}),Kr=Object.freeze({__proto__:null,composed:!0}),jr=/(?:^|[\\s,])noreferrer(?=[\\s,=]|$)\\s*(?:=[\\s=]*([^\\s,=]*))?(?![\\s\\S]*[\\s,]noreferrer(?:[\\s,=]|$))/i,Br=/^(|yes|true|[+-]?0*[1-9].*)$/i,Qt=/<(?:(!--)|([!?]|\\/(?![a-z]))|(\\/?)([a-z][^\\t\\n\\f\\r />]*))/gi,Zt=/--!?>/g,te=/>/g,W=/([\\t\\n\\f\\r /]*)(?:(>)|([^\\t\\n\\f\\r />][^\\t\\n\\f\\r />=]*)[\\t\\n\\f\\r ]*(?:=[\\t\\n\\f\\r ]*(?:\"([^\"]*)\"?|'([^']*)'?|([^\\t\\n\\f\\r >]*)))?)/y,ee=/<\\/([a-z]+)[\\t\\n\\f\\r />]/gi,gt=/<(\\/?)script[\\t\\n\\f\\r />]|<!--|-->/gi,Et=/&#(?:x([0-9a-f]+)|([0-9]+));?/gi,ot=/<template[\\t\\n\\f\\r />]/gi,_t=/[=][\\t\\n\\f\\r ]*[\"']?/g,Tn={__proto__:null,iframe:!0,noembed:!0,noframes:!0,plaintext:!0,script:!0,style:!0,textarea:!0,title:!0,xmp:!0},qr={__proto__:null,math:!0,select:!0,svg:!0},zr=\"shopify-exit-interstitial\";function Rn(y){let d=window;if(d.top!==d)return;let m=document,R=d.navigation,k=location.origin,C=URL,wt=a(C.prototype,\"href\"),Sn=a(C.prototype,\"origin\"),bn=a(C.prototype,\"protocol\"),Nn=a(C.prototype,\"hostname\"),On=et(C.prototype,\"search\"),ne=FormData,oe=i(FormData.prototype.forEach),xn=URLSearchParams,$=typeof DataTransfer==\"function\"?DataTransfer:void 0,kn=$&&a(DataTransfer.prototype,\"items\"),Cn=$&&a(DataTransfer.prototype,\"files\"),In=$&&i(DataTransferItemList.prototype.add),Mn=$&&et(HTMLInputElement.prototype,\"files\"),Ln=i(URLSearchParams.prototype.toString),Dn=i(URLSearchParams.prototype.append),re=i(Event.prototype.preventDefault),se=i(Event.prototype.stopImmediatePropagation),K=i(Event.prototype.composedPath),ce=a(Event.prototype,\"type\"),le=a(Event.prototype,\"target\"),ie=typeof SubmitEvent==\"function\"?a(SubmitEvent.prototype,\"submitter\"):void 0,An=typeof File==\"function\"?a(File.prototype,\"name\"):void 0,ae=a(HTMLButtonElement.prototype,\"form\"),pe=a(HTMLInputElement.prototype,\"form\"),Pn=a(Event.prototype,\"cancelable\"),rt=a(Event.prototype,\"defaultPrevented\"),Fn=a(Event.prototype,\"cancelBubble\"),vn=a(MouseEvent.prototype,\"button\"),Hn=a(MouseEvent.prototype,\"metaKey\"),Un=a(MouseEvent.prototype,\"ctrlKey\"),Wn=a(MouseEvent.prototype,\"shiftKey\"),$n=R&&a(NavigateEvent.prototype,\"destination\"),Kn=R&&a(NavigationDestination.prototype,\"url\"),ue=R&&a(NavigateEvent.prototype,\"navigationType\"),jn=R&&a(NavigateEvent.prototype,\"formData\"),fe=R&&\"sourceElement\"in NavigateEvent.prototype?a(NavigateEvent.prototype,\"sourceElement\"):void 0,T=i(Element.prototype.getAttribute),Bn=i(Element.prototype.getAttributeNS),I=i(Element.prototype.setAttribute),qn=i(Element.prototype.remove),Tt=i(Node.prototype.appendChild),Rt=a(Element.prototype,\"localName\"),Y=a(Element.prototype,\"namespaceURI\"),zn=i(Document.prototype.querySelector),Yn=i(Document.prototype.querySelectorAll),Gn=a(NodeList.prototype,\"length\"),Xn=i(NodeList.prototype.item),st=a(Node.prototype,\"baseURI\"),Vn=a(Document.prototype,\"URL\"),Jn=a(Document.prototype,\"documentElement\"),ct=a(Node.prototype,\"isConnected\"),lt=a(Node.prototype,\"ownerDocument\"),M=a(Node.prototype,\"parentNode\"),it=i(Node.prototype.getRootNode),Qn=a(ShadowRoot.prototype,\"host\"),Zn=a(Element.prototype,\"assignedSlot\"),to=a(Text.prototype,\"assignedSlot\"),eo=a(HTMLInputElement.prototype,\"type\"),no=a(HTMLButtonElement.prototype,\"type\"),oo=i(Element.prototype.querySelector),ro=i(Element.prototype.matches),so=a(Event.prototype,\"bubbles\"),co=a(Event.prototype,\"composed\"),lo=i(EventTarget.prototype.dispatchEvent),G=i(Document.prototype.createElement),de=i(HTMLElement.prototype.click),ye=i(HTMLFormElement.prototype.submit),io=et(HTMLTextAreaElement.prototype,\"value\"),ao=i(Element.prototype.closest),he=typeof HTMLDialogElement==\"function\"&&typeof HTMLDialogElement.prototype.close==\"function\"?i(HTMLDialogElement.prototype.close):void 0,me=i(d.open),po=i(location.assign),uo=i(location.replace),fo=encodeURIComponent,yo=i(String.prototype.startsWith),w=i(RegExp.prototype.exec),ge=i(String.prototype.charCodeAt),j=i(String.prototype.slice),P=i(String.prototype.toLowerCase),ho=String.fromCharCode,Ee=Number.parseInt,_e=i(d.setTimeout),O=i(EventTarget.prototype.addEventListener),St=i(EventTarget.prototype.removeEventListener),B=i(d.addEventListener),mo=Object.defineProperties,we=Reflect.defineProperty,x=Reflect.apply,at=(t,e)=>we(t,t.length,{__proto__:null,value:e,writable:!0,enumerable:!0,configurable:!0}),bt=t=>{let e=[],n=[HTMLElement.prototype,SVGElement.prototype,Document.prototype,d];for(let o=0;o<n.length;o+=1)try{e[e.length]={get:a(n[o],t),set:et(n[o],t)}}catch{}return e},go={click:bt(\"onclick\"),auxclick:bt(\"onauxclick\"),submit:bt(\"onsubmit\")},F=WeakMap,Nt=WeakSet,v=i(WeakMap.prototype.get),X=i(WeakMap.prototype.set),Te=i(WeakMap.prototype.delete),Ot=i(WeakSet.prototype.add),pt=i(WeakSet.prototype.has),Eo=mn(y.site),xt=_n(navigator.userAgent),Re=wt(new C(y.exitPath,k)),_o=`${Re}?`,H=(t,e)=>{try{let n=new C(t,e);return{href:wt(n),origin:Sn(n),protocol:bn(n),hostname:Nn(n)}}catch{return}},wo=(t,e,n)=>{let o=n?\"&noreferrer=1\":\"\";return`${Re}?q=${fo(t.href)}&trigger=${e}${o}`},ut=()=>{let t=Yn(m,'meta[name=\"referrer\" i][content]'),e=!1;for(let n=0;n<Gn(t);n+=1)e=En(T(Xn(t,n),\"content\"),e);return e},V=(t,e,{target:n,noReferrer:o,replaces:r})=>{let s=wo(t,e,o);if(n){me(d,s,n,\"noopener\");return}(r?uo:po)(location,s)},L=t=>gn(t,k,Eo),ft=0,kt,Ct=!1,It=t=>{if(ft>0){kt=t;return}t()},To=t=>{if(ft-=1,t&&(Ct=!0),ft>0)return;let e=Ct?void 0:kt;kt=void 0,Ct=!1,e&&e()},Ro=t=>t!==void 0&&yo(t.href,_o),N=t=>{try{return Rt(t)}catch{return}},Se=t=>Vt(T(t,\"rel\"),T(t,\"referrerpolicy\"),ut()),So=t=>{let e=fe?fe(t):null,n=e===null?void 0:N(e);return n===\"a\"||n===\"area\"?Se(e):ut()},bo=t=>{let e=H(Kn($n(t)));if(Ro(e)){se(t);return}if(!Pn(t)||ue(t)===\"traverse\"||!L(e)||jn(t)!==null)return;re(t);let n={target:\"\",noReferrer:So(t),replaces:ue(t)===\"replace\"};It(()=>V(e,\"navigate\",n))},be=t=>{let e=T(t,\"href\");return e===null&&Y(t)===Wr?Bn(t,$r,\"href\"):e},No=t=>{let e=K(t);for(let n=0;n<e.length;n+=1){let o=e[n],r=N(o);if(r===\"a\"||r===\"area\"){let s=be(o);if(s!==null)return{node:o,href:s}}}},Ne=()=>{let t=zn(m,\"base[target]\");return t?T(t,\"target\"):\"\"},Oe=t=>T(t,\"target\")??Ne(),Mt=t=>{try{return{metaKey:Hn(t),ctrlKey:Un(t),shiftKey:Wn(t),button:vn(t)}}catch{return}},xe=new Nt,Oo=t=>{let e=!1,n=()=>{e=!0},o=()=>e||pt(xe,t);return mo(t,{__proto__:null,preventDefault:{__proto__:null,configurable:!0,value:n},defaultPrevented:{__proto__:null,configurable:!0,get:o},returnValue:{__proto__:null,configurable:!0,get:()=>!o(),set:r=>{r||n()}}}),o},xo={click:new F,auxclick:new F,submit:new F},ko=(t,e)=>{let n=go[t],o=xo[t],r=[],s=c=>{for(let p=0;p<r.length;p+=1)if(r[p]===c)return!0;return!1},l=(c,p,E)=>{let h=i(E);function S(g){let b=h(this,g);return b===!1&&typeof g==\"object\"&&g!==null&&Ot(xe,g),b}return{target:c,accessor:p,handler:E,wrapper:S,inFlight:0}},u=()=>{for(let c=0;c<e.length;c+=1)for(let p=0;p<n.length;p+=1){let E;try{E=n[p].get(e[c])}catch{continue}if(typeof E==\"function\"){let h=v(o,e[c]);(!h||h.wrapper!==E)&&(h=l(e[c],n[p],E),n[p].set(e[c],h.wrapper),X(o,e[c],h)),s(h)||(h.inFlight+=1,at(r,h))}break}};return u(),{wrap:u,unwrap:()=>{for(let c=0;c<r.length;c+=1){let p=r[c];p.inFlight-=1,!(p.inFlight>0)&&(v(o,p.target)===p&&Te(o,p.target),p.accessor.get(p.target)===p.wrapper&&p.accessor.set(p.target,p.handler))}}}},J={__proto__:null,go:()=>!1},Co=(t,e)=>T(t,\"download\")!==null&&(e.origin===k||e.protocol===\"blob:\"||e.protocol===\"data:\"),Io=(t,e,n)=>{let o=nt(Oe(t),n),r=[];for(let l=0;l<Jt.length;l+=1){let u=T(t,Jt[l]);u!==null&&at(r,[Jt[l],u])}let s=Co(t,e);return{__proto__:null,go:()=>{let l=G(m,\"a\");I(l,\"href\",e.href),I(l,\"target\",o||\"_self\");for(let u=0;u<r.length;u+=1)I(l,r[u][0],r[u][1]);return de(l),o===\"\"&&!s}}},ke=t=>{let e=be(t);return e===null?void 0:H(e,st(m))},Ce=(t,e,n)=>{let o=ke(t);if(!o)return J;if(!L(o))return Io(t,o,n);let r={target:xt?\"\":nt(Oe(t),n),noReferrer:Se(t),replaces:!1};return{__proto__:null,here:r.target===\"\",go:()=>(V(o,e,r),r.target===\"\")}},Mo=(t,e,n)=>({__proto__:null,plan:()=>Ce(t,e,n)}),Ie=(t,e,n,o,r)=>{ft+=1;let s=K(t),l=s.length-1,u,f,c=h=>{h===t&&!f&&u&&!u()&&(f=n.plan())};o&&(o.plan=()=>c(t));let p=[],E=h=>{let S=ko(e,h),g=h.length-1,b=_=>{_===t&&(S.wrap(),Fn(t)&&c(_))};for(let _=0;_<g;_+=1)O(h[_],e,b,!0),O(h[_],e,b,!1);at(p,()=>{S.unwrap();for(let _=0;_<g;_+=1)St(h[_],e,b,!0),St(h[_],e,b,!1)})};E(s),r&&X(r,t,()=>E(K(t))),rt(t)||(re(t),u=Oo(t)),O(s[l],e,c,!1),_e(d,()=>{let h=!1;try{for(let S=0;S<p.length;S+=1)p[S]();St(s[l],e,c,!1),u&&!u()&&(f||(f=n.plan()),h=f.go())}finally{To(h)}},0)},Lt=new F,Me=new F,Le=(t,e)=>{let n=v(Lt,t);if(!n){let r={__proto__:null,details:e,plan:void 0,done:!1};n=r,X(Lt,t,r),_e(d,()=>{let{plan:s}=r;r.done=!0,r.plan=void 0,Te(Lt,t),s?.()},0)}let o=K(t);for(let r=0;r<o.length;r+=1){let s=o[r],l=N(s);if(l===\"button\"||l===\"input\"){X(Me,s,n);return}}},Dt=(t,e)=>{if(e&&rt(t))return;let n=ce(t),o=Mt(t);if(!o||n===\"auxclick\"&&o.button!==1)return;n===\"click\"&&Le(t,o);let r=No(t);!r||!L(H(r.href,st(m)))||Ie(t,n,Mo(r.node,n,o))},Q=(t,e,n,o)=>(e?T(e,n):null)??T(t,o),De=(t,e)=>P(Q(t,e,\"formmethod\",\"method\")??\"\"),Lo=(t,e,n)=>nt(Q(t,e,\"formtarget\",\"target\")??Ne(),n),Ae=(t,e)=>{let n=Q(t,e,\"formaction\",\"action\");return n?H(n,st(m)):H(Vn(m))},At=(t,e)=>{let n=De(t,e);if(n===\"post\"||n===\"dialog\")return;let o=Ae(t,e);return o&&(o.protocol===\"https:\"||o.protocol===\"http:\")?o:void 0},Pe=(t,e)=>{if((e&&(N(e)===\"button\"?ae:pe)(e))===t)try{return new ne(t,e)}catch{}return new ne(t)},Pt=t=>{let e=\"\",n=0;for(let o=0;o<t.length;o+=1){let r=ge(t,o);(r===13||r===10)&&(e+=`${j(t,n,o)}\\r"
+ },
+ {
+  "url": "https://fontainesdc.com/pages/live",
+  "status": 200,
+  "body": "<!doctype html>\n<html\n  \n  lang=\"en\"\n>\n  <head><script data-source-attribution=\"shopify.exit_interstitial\">(()=>{var i=Function.prototype.bind.bind(Function.prototype.call),un=(y,d)=>{for(let m=y;m;m=Object.getPrototypeOf(m)){let R=Object.getOwnPropertyDescriptor(m,d);if(R)return R}throw new TypeError(`${d} is not defined`)},a=(y,d)=>i(un(y,d).get),et=(y,d)=>i(un(y,d).set);var dn=i(String.prototype.endsWith),Pr=i(String.prototype.slice),A=i(RegExp.prototype.exec),Fr=/^_(self|top|parent)$/i,vr=/(^|\\s)noreferrer(\\s|$)/i,yn=/^(no-referrer(-when-downgrade)?|same-origin|(strict-)?origin(-when-cross-origin)?|unsafe-url)$/i,Hr=/^(never|default|always|origin-when-crossorigin)$/i,hn=/^(no-referrer|same-origin|never)$/i,Ur=/\\s(musical_ly|trill)_|\\sBytedanceWebview\\//,fn=y=>dn(y,\".\")?Pr(y,0,-1):y,mn=y=>{let d=fn(y),m=`.${d}`;return R=>{let k=fn(R);return k===d||dn(k,m)}},gn=(y,d,m)=>y!==void 0&&(y.protocol===\"https:\"||y.protocol===\"http:\")&&y.origin!==d&&!m(y.hostname),Vt=(y,d,m)=>y!==null&&A(vr,y)!==null?!0:d!==null&&A(yn,d)!==null?A(hn,d)!==null:m,En=(y,d)=>A(yn,y)!==null||A(Hr,y)!==null?A(hn,y)!==null:d,nt=(y,{metaKey:d,ctrlKey:m,shiftKey:R,button:k})=>y&&A(Fr,y)===null?y:d||m||R||k===1?\"_blank\":\"\",_n=y=>A(Ur,y)!==null;var wn=\"http://www.w3.org/1999/xhtml\",Wr=\"http://www.w3.org/2000/svg\",$r=\"http://www.w3.org/1999/xlink\",Jt=[\"rel\",\"referrerpolicy\",\"download\",\"ping\",\"hreflang\",\"type\"],mt=Object.freeze({__proto__:null,metaKey:!1,ctrlKey:!1,shiftKey:!1,button:0}),Kr=Object.freeze({__proto__:null,composed:!0}),jr=/(?:^|[\\s,])noreferrer(?=[\\s,=]|$)\\s*(?:=[\\s=]*([^\\s,=]*))?(?![\\s\\S]*[\\s,]noreferrer(?:[\\s,=]|$))/i,Br=/^(|yes|true|[+-]?0*[1-9].*)$/i,Qt=/<(?:(!--)|([!?]|\\/(?![a-z]))|(\\/?)([a-z][^\\t\\n\\f\\r />]*))/gi,Zt=/--!?>/g,te=/>/g,W=/([\\t\\n\\f\\r /]*)(?:(>)|([^\\t\\n\\f\\r />][^\\t\\n\\f\\r />=]*)[\\t\\n\\f\\r ]*(?:=[\\t\\n\\f\\r ]*(?:\"([^\"]*)\"?|'([^']*)'?|([^\\t\\n\\f\\r >]*)))?)/y,ee=/<\\/([a-z]+)[\\t\\n\\f\\r />]/gi,gt=/<(\\/?)script[\\t\\n\\f\\r />]|<!--|-->/gi,Et=/&#(?:x([0-9a-f]+)|([0-9]+));?/gi,ot=/<template[\\t\\n\\f\\r />]/gi,_t=/[=][\\t\\n\\f\\r ]*[\"']?/g,Tn={__proto__:null,iframe:!0,noembed:!0,noframes:!0,plaintext:!0,script:!0,style:!0,textarea:!0,title:!0,xmp:!0},qr={__proto__:null,math:!0,select:!0,svg:!0},zr=\"shopify-exit-interstitial\";function Rn(y){let d=window;if(d.top!==d)return;let m=document,R=d.navigation,k=location.origin,C=URL,wt=a(C.prototype,\"href\"),Sn=a(C.prototype,\"origin\"),bn=a(C.prototype,\"protocol\"),Nn=a(C.prototype,\"hostname\"),On=et(C.prototype,\"search\"),ne=FormData,oe=i(FormData.prototype.forEach),xn=URLSearchParams,$=typeof DataTransfer==\"function\"?DataTransfer:void 0,kn=$&&a(DataTransfer.prototype,\"items\"),Cn=$&&a(DataTransfer.prototype,\"files\"),In=$&&i(DataTransferItemList.prototype.add),Mn=$&&et(HTMLInputElement.prototype,\"files\"),Ln=i(URLSearchParams.prototype.toString),Dn=i(URLSearchParams.prototype.append),re=i(Event.prototype.preventDefault),se=i(Event.prototype.stopImmediatePropagation),K=i(Event.prototype.composedPath),ce=a(Event.prototype,\"type\"),le=a(Event.prototype,\"target\"),ie=typeof SubmitEvent==\"function\"?a(SubmitEvent.prototype,\"submitter\"):void 0,An=typeof File==\"function\"?a(File.prototype,\"name\"):void 0,ae=a(HTMLButtonElement.prototype,\"form\"),pe=a(HTMLInputElement.prototype,\"form\"),Pn=a(Event.prototype,\"cancelable\"),rt=a(Event.prototype,\"defaultPrevented\"),Fn=a(Event.prototype,\"cancelBubble\"),vn=a(MouseEvent.prototype,\"button\"),Hn=a(MouseEvent.prototype,\"metaKey\"),Un=a(MouseEvent.prototype,\"ctrlKey\"),Wn=a(MouseEvent.prototype,\"shiftKey\"),$n=R&&a(NavigateEvent.prototype,\"destination\"),Kn=R&&a(NavigationDestination.prototype,\"url\"),ue=R&&a(NavigateEvent.prototype,\"navigationType\"),jn=R&&a(NavigateEvent.prototype,\"formData\"),fe=R&&\"sourceElement\"in NavigateEvent.prototype?a(NavigateEvent.prototype,\"sourceElement\"):void 0,T=i(Element.prototype.getAttribute),Bn=i(Element.prototype.getAttributeNS),I=i(Element.prototype.setAttribute),qn=i(Element.prototype.remove),Tt=i(Node.prototype.appendChild),Rt=a(Element.prototype,\"localName\"),Y=a(Element.prototype,\"namespaceURI\"),zn=i(Document.prototype.querySelector),Yn=i(Document.prototype.querySelectorAll),Gn=a(NodeList.prototype,\"length\"),Xn=i(NodeList.prototype.item),st=a(Node.prototype,\"baseURI\"),Vn=a(Document.prototype,\"URL\"),Jn=a(Document.prototype,\"documentElement\"),ct=a(Node.prototype,\"isConnected\"),lt=a(Node.prototype,\"ownerDocument\"),M=a(Node.prototype,\"parentNode\"),it=i(Node.prototype.getRootNode),Qn=a(ShadowRoot.prototype,\"host\"),Zn=a(Element.prototype,\"assignedSlot\"),to=a(Text.prototype,\"assignedSlot\"),eo=a(HTMLInputElement.prototype,\"type\"),no=a(HTMLButtonElement.prototype,\"type\"),oo=i(Element.prototype.querySelector),ro=i(Element.prototype.matches),so=a(Event.prototype,\"bubbles\"),co=a(Event.prototype,\"composed\"),lo=i(EventTarget.prototype.dispatchEvent),G=i(Document.prototype.createElement),de=i(HTMLElement.prototype.click),ye=i(HTMLFormElement.prototype.submit),io=et(HTMLTextAreaElement.prototype,\"value\"),ao=i(Element.prototype.closest),he=typeof HTMLDialogElement==\"function\"&&typeof HTMLDialogElement.prototype.close==\"function\"?i(HTMLDialogElement.prototype.close):void 0,me=i(d.open),po=i(location.assign),uo=i(location.replace),fo=encodeURIComponent,yo=i(String.prototype.startsWith),w=i(RegExp.prototype.exec),ge=i(String.prototype.charCodeAt),j=i(String.prototype.slice),P=i(String.prototype.toLowerCase),ho=String.fromCharCode,Ee=Number.parseInt,_e=i(d.setTimeout),O=i(EventTarget.prototype.addEventListener),St=i(EventTarget.prototype.removeEventListener),B=i(d.addEventListener),mo=Object.defineProperties,we=Reflect.defineProperty,x=Reflect.apply,at=(t,e)=>we(t,t.length,{__proto__:null,value:e,writable:!0,enumerable:!0,configurable:!0}),bt=t=>{let e=[],n=[HTMLElement.prototype,SVGElement.prototype,Document.prototype,d];for(let o=0;o<n.length;o+=1)try{e[e.length]={get:a(n[o],t),set:et(n[o],t)}}catch{}return e},go={click:bt(\"onclick\"),auxclick:bt(\"onauxclick\"),submit:bt(\"onsubmit\")},F=WeakMap,Nt=WeakSet,v=i(WeakMap.prototype.get),X=i(WeakMap.prototype.set),Te=i(WeakMap.prototype.delete),Ot=i(WeakSet.prototype.add),pt=i(WeakSet.prototype.has),Eo=mn(y.site),xt=_n(navigator.userAgent),Re=wt(new C(y.exitPath,k)),_o=`${Re}?`,H=(t,e)=>{try{let n=new C(t,e);return{href:wt(n),origin:Sn(n),protocol:bn(n),hostname:Nn(n)}}catch{return}},wo=(t,e,n)=>{let o=n?\"&noreferrer=1\":\"\";return`${Re}?q=${fo(t.href)}&trigger=${e}${o}`},ut=()=>{let t=Yn(m,'meta[name=\"referrer\" i][content]'),e=!1;for(let n=0;n<Gn(t);n+=1)e=En(T(Xn(t,n),\"content\"),e);return e},V=(t,e,{target:n,noReferrer:o,replaces:r})=>{let s=wo(t,e,o);if(n){me(d,s,n,\"noopener\");return}(r?uo:po)(location,s)},L=t=>gn(t,k,Eo),ft=0,kt,Ct=!1,It=t=>{if(ft>0){kt=t;return}t()},To=t=>{if(ft-=1,t&&(Ct=!0),ft>0)return;let e=Ct?void 0:kt;kt=void 0,Ct=!1,e&&e()},Ro=t=>t!==void 0&&yo(t.href,_o),N=t=>{try{return Rt(t)}catch{return}},Se=t=>Vt(T(t,\"rel\"),T(t,\"referrerpolicy\"),ut()),So=t=>{let e=fe?fe(t):null,n=e===null?void 0:N(e);return n===\"a\"||n===\"area\"?Se(e):ut()},bo=t=>{let e=H(Kn($n(t)));if(Ro(e)){se(t);return}if(!Pn(t)||ue(t)===\"traverse\"||!L(e)||jn(t)!==null)return;re(t);let n={target:\"\",noReferrer:So(t),replaces:ue(t)===\"replace\"};It(()=>V(e,\"navigate\",n))},be=t=>{let e=T(t,\"href\");return e===null&&Y(t)===Wr?Bn(t,$r,\"href\"):e},No=t=>{let e=K(t);for(let n=0;n<e.length;n+=1){let o=e[n],r=N(o);if(r===\"a\"||r===\"area\"){let s=be(o);if(s!==null)return{node:o,href:s}}}},Ne=()=>{let t=zn(m,\"base[target]\");return t?T(t,\"target\"):\"\"},Oe=t=>T(t,\"target\")??Ne(),Mt=t=>{try{return{metaKey:Hn(t),ctrlKey:Un(t),shiftKey:Wn(t),button:vn(t)}}catch{return}},xe=new Nt,Oo=t=>{let e=!1,n=()=>{e=!0},o=()=>e||pt(xe,t);return mo(t,{__proto__:null,preventDefault:{__proto__:null,configurable:!0,value:n},defaultPrevented:{__proto__:null,configurable:!0,get:o},returnValue:{__proto__:null,configurable:!0,get:()=>!o(),set:r=>{r||n()}}}),o},xo={click:new F,auxclick:new F,submit:new F},ko=(t,e)=>{let n=go[t],o=xo[t],r=[],s=c=>{for(let p=0;p<r.length;p+=1)if(r[p]===c)return!0;return!1},l=(c,p,E)=>{let h=i(E);function S(g){let b=h(this,g);return b===!1&&typeof g==\"object\"&&g!==null&&Ot(xe,g),b}return{target:c,accessor:p,handler:E,wrapper:S,inFlight:0}},u=()=>{for(let c=0;c<e.length;c+=1)for(let p=0;p<n.length;p+=1){let E;try{E=n[p].get(e[c])}catch{continue}if(typeof E==\"function\"){let h=v(o,e[c]);(!h||h.wrapper!==E)&&(h=l(e[c],n[p],E),n[p].set(e[c],h.wrapper),X(o,e[c],h)),s(h)||(h.inFlight+=1,at(r,h))}break}};return u(),{wrap:u,unwrap:()=>{for(let c=0;c<r.length;c+=1){let p=r[c];p.inFlight-=1,!(p.inFlight>0)&&(v(o,p.target)===p&&Te(o,p.target),p.accessor.get(p.target)===p.wrapper&&p.accessor.set(p.target,p.handler))}}}},J={__proto__:null,go:()=>!1},Co=(t,e)=>T(t,\"download\")!==null&&(e.origin===k||e.protocol===\"blob:\"||e.protocol===\"data:\"),Io=(t,e,n)=>{let o=nt(Oe(t),n),r=[];for(let l=0;l<Jt.length;l+=1){let u=T(t,Jt[l]);u!==null&&at(r,[Jt[l],u])}let s=Co(t,e);return{__proto__:null,go:()=>{let l=G(m,\"a\");I(l,\"href\",e.href),I(l,\"target\",o||\"_self\");for(let u=0;u<r.length;u+=1)I(l,r[u][0],r[u][1]);return de(l),o===\"\"&&!s}}},ke=t=>{let e=be(t);return e===null?void 0:H(e,st(m))},Ce=(t,e,n)=>{let o=ke(t);if(!o)return J;if(!L(o))return Io(t,o,n);let r={target:xt?\"\":nt(Oe(t),n),noReferrer:Se(t),replaces:!1};return{__proto__:null,here:r.target===\"\",go:()=>(V(o,e,r),r.target===\"\")}},Mo=(t,e,n)=>({__proto__:null,plan:()=>Ce(t,e,n)}),Ie=(t,e,n,o,r)=>{ft+=1;let s=K(t),l=s.length-1,u,f,c=h=>{h===t&&!f&&u&&!u()&&(f=n.plan())};o&&(o.plan=()=>c(t));let p=[],E=h=>{let S=ko(e,h),g=h.length-1,b=_=>{_===t&&(S.wrap(),Fn(t)&&c(_))};for(let _=0;_<g;_+=1)O(h[_],e,b,!0),O(h[_],e,b,!1);at(p,()=>{S.unwrap();for(let _=0;_<g;_+=1)St(h[_],e,b,!0),St(h[_],e,b,!1)})};E(s),r&&X(r,t,()=>E(K(t))),rt(t)||(re(t),u=Oo(t)),O(s[l],e,c,!1),_e(d,()=>{let h=!1;try{for(let S=0;S<p.length;S+=1)p[S]();St(s[l],e,c,!1),u&&!u()&&(f||(f=n.plan()),h=f.go())}finally{To(h)}},0)},Lt=new F,Me=new F,Le=(t,e)=>{let n=v(Lt,t);if(!n){let r={__proto__:null,details:e,plan:void 0,done:!1};n=r,X(Lt,t,r),_e(d,()=>{let{plan:s}=r;r.done=!0,r.plan=void 0,Te(Lt,t),s?.()},0)}let o=K(t);for(let r=0;r<o.length;r+=1){let s=o[r],l=N(s);if(l===\"button\"||l===\"input\"){X(Me,s,n);return}}},Dt=(t,e)=>{if(e&&rt(t))return;let n=ce(t),o=Mt(t);if(!o||n===\"auxclick\"&&o.button!==1)return;n===\"click\"&&Le(t,o);let r=No(t);!r||!L(H(r.href,st(m)))||Ie(t,n,Mo(r.node,n,o))},Q=(t,e,n,o)=>(e?T(e,n):null)??T(t,o),De=(t,e)=>P(Q(t,e,\"formmethod\",\"method\")??\"\"),Lo=(t,e,n)=>nt(Q(t,e,\"formtarget\",\"target\")??Ne(),n),Ae=(t,e)=>{let n=Q(t,e,\"formaction\",\"action\");return n?H(n,st(m)):H(Vn(m))},At=(t,e)=>{let n=De(t,e);if(n===\"post\"||n===\"dialog\")return;let o=Ae(t,e);return o&&(o.protocol===\"https:\"||o.protocol===\"http:\")?o:void 0},Pe=(t,e)=>{if((e&&(N(e)===\"button\"?ae:pe)(e))===t)try{return new ne(t,e)}catch{}return new ne(t)},Pt=t=>{let e=\"\",n=0;for(let o=0;o<t.length;o+=1){let r=ge(t,o);(r===13||r===10)&&(e+=`${j(t,n,o)}\\r"
+ },
+ {
+  "url": "https://fontainesdc.com/pages/live-2026",
+  "status": 200,
+  "body": "<!doctype html>\n<html\n  \n  lang=\"en\"\n>\n  <head><script data-source-attribution=\"shopify.exit_interstitial\">(()=>{var i=Function.prototype.bind.bind(Function.prototype.call),un=(y,d)=>{for(let m=y;m;m=Object.getPrototypeOf(m)){let R=Object.getOwnPropertyDescriptor(m,d);if(R)return R}throw new TypeError(`${d} is not defined`)},a=(y,d)=>i(un(y,d).get),et=(y,d)=>i(un(y,d).set);var dn=i(String.prototype.endsWith),Pr=i(String.prototype.slice),A=i(RegExp.prototype.exec),Fr=/^_(self|top|parent)$/i,vr=/(^|\\s)noreferrer(\\s|$)/i,yn=/^(no-referrer(-when-downgrade)?|same-origin|(strict-)?origin(-when-cross-origin)?|unsafe-url)$/i,Hr=/^(never|default|always|origin-when-crossorigin)$/i,hn=/^(no-referrer|same-origin|never)$/i,Ur=/\\s(musical_ly|trill)_|\\sBytedanceWebview\\//,fn=y=>dn(y,\".\")?Pr(y,0,-1):y,mn=y=>{let d=fn(y),m=`.${d}`;return R=>{let k=fn(R);return k===d||dn(k,m)}},gn=(y,d,m)=>y!==void 0&&(y.protocol===\"https:\"||y.protocol===\"http:\")&&y.origin!==d&&!m(y.hostname),Vt=(y,d,m)=>y!==null&&A(vr,y)!==null?!0:d!==null&&A(yn,d)!==null?A(hn,d)!==null:m,En=(y,d)=>A(yn,y)!==null||A(Hr,y)!==null?A(hn,y)!==null:d,nt=(y,{metaKey:d,ctrlKey:m,shiftKey:R,button:k})=>y&&A(Fr,y)===null?y:d||m||R||k===1?\"_blank\":\"\",_n=y=>A(Ur,y)!==null;var wn=\"http://www.w3.org/1999/xhtml\",Wr=\"http://www.w3.org/2000/svg\",$r=\"http://www.w3.org/1999/xlink\",Jt=[\"rel\",\"referrerpolicy\",\"download\",\"ping\",\"hreflang\",\"type\"],mt=Object.freeze({__proto__:null,metaKey:!1,ctrlKey:!1,shiftKey:!1,button:0}),Kr=Object.freeze({__proto__:null,composed:!0}),jr=/(?:^|[\\s,])noreferrer(?=[\\s,=]|$)\\s*(?:=[\\s=]*([^\\s,=]*))?(?![\\s\\S]*[\\s,]noreferrer(?:[\\s,=]|$))/i,Br=/^(|yes|true|[+-]?0*[1-9].*)$/i,Qt=/<(?:(!--)|([!?]|\\/(?![a-z]))|(\\/?)([a-z][^\\t\\n\\f\\r />]*))/gi,Zt=/--!?>/g,te=/>/g,W=/([\\t\\n\\f\\r /]*)(?:(>)|([^\\t\\n\\f\\r />][^\\t\\n\\f\\r />=]*)[\\t\\n\\f\\r ]*(?:=[\\t\\n\\f\\r ]*(?:\"([^\"]*)\"?|'([^']*)'?|([^\\t\\n\\f\\r >]*)))?)/y,ee=/<\\/([a-z]+)[\\t\\n\\f\\r />]/gi,gt=/<(\\/?)script[\\t\\n\\f\\r />]|<!--|-->/gi,Et=/&#(?:x([0-9a-f]+)|([0-9]+));?/gi,ot=/<template[\\t\\n\\f\\r />]/gi,_t=/[=][\\t\\n\\f\\r ]*[\"']?/g,Tn={__proto__:null,iframe:!0,noembed:!0,noframes:!0,plaintext:!0,script:!0,style:!0,textarea:!0,title:!0,xmp:!0},qr={__proto__:null,math:!0,select:!0,svg:!0},zr=\"shopify-exit-interstitial\";function Rn(y){let d=window;if(d.top!==d)return;let m=document,R=d.navigation,k=location.origin,C=URL,wt=a(C.prototype,\"href\"),Sn=a(C.prototype,\"origin\"),bn=a(C.prototype,\"protocol\"),Nn=a(C.prototype,\"hostname\"),On=et(C.prototype,\"search\"),ne=FormData,oe=i(FormData.prototype.forEach),xn=URLSearchParams,$=typeof DataTransfer==\"function\"?DataTransfer:void 0,kn=$&&a(DataTransfer.prototype,\"items\"),Cn=$&&a(DataTransfer.prototype,\"files\"),In=$&&i(DataTransferItemList.prototype.add),Mn=$&&et(HTMLInputElement.prototype,\"files\"),Ln=i(URLSearchParams.prototype.toString),Dn=i(URLSearchParams.prototype.append),re=i(Event.prototype.preventDefault),se=i(Event.prototype.stopImmediatePropagation),K=i(Event.prototype.composedPath),ce=a(Event.prototype,\"type\"),le=a(Event.prototype,\"target\"),ie=typeof SubmitEvent==\"function\"?a(SubmitEvent.prototype,\"submitter\"):void 0,An=typeof File==\"function\"?a(File.prototype,\"name\"):void 0,ae=a(HTMLButtonElement.prototype,\"form\"),pe=a(HTMLInputElement.prototype,\"form\"),Pn=a(Event.prototype,\"cancelable\"),rt=a(Event.prototype,\"defaultPrevented\"),Fn=a(Event.prototype,\"cancelBubble\"),vn=a(MouseEvent.prototype,\"button\"),Hn=a(MouseEvent.prototype,\"metaKey\"),Un=a(MouseEvent.prototype,\"ctrlKey\"),Wn=a(MouseEvent.prototype,\"shiftKey\"),$n=R&&a(NavigateEvent.prototype,\"destination\"),Kn=R&&a(NavigationDestination.prototype,\"url\"),ue=R&&a(NavigateEvent.prototype,\"navigationType\"),jn=R&&a(NavigateEvent.prototype,\"formData\"),fe=R&&\"sourceElement\"in NavigateEvent.prototype?a(NavigateEvent.prototype,\"sourceElement\"):void 0,T=i(Element.prototype.getAttribute),Bn=i(Element.prototype.getAttributeNS),I=i(Element.prototype.setAttribute),qn=i(Element.prototype.remove),Tt=i(Node.prototype.appendChild),Rt=a(Element.prototype,\"localName\"),Y=a(Element.prototype,\"namespaceURI\"),zn=i(Document.prototype.querySelector),Yn=i(Document.prototype.querySelectorAll),Gn=a(NodeList.prototype,\"length\"),Xn=i(NodeList.prototype.item),st=a(Node.prototype,\"baseURI\"),Vn=a(Document.prototype,\"URL\"),Jn=a(Document.prototype,\"documentElement\"),ct=a(Node.prototype,\"isConnected\"),lt=a(Node.prototype,\"ownerDocument\"),M=a(Node.prototype,\"parentNode\"),it=i(Node.prototype.getRootNode),Qn=a(ShadowRoot.prototype,\"host\"),Zn=a(Element.prototype,\"assignedSlot\"),to=a(Text.prototype,\"assignedSlot\"),eo=a(HTMLInputElement.prototype,\"type\"),no=a(HTMLButtonElement.prototype,\"type\"),oo=i(Element.prototype.querySelector),ro=i(Element.prototype.matches),so=a(Event.prototype,\"bubbles\"),co=a(Event.prototype,\"composed\"),lo=i(EventTarget.prototype.dispatchEvent),G=i(Document.prototype.createElement),de=i(HTMLElement.prototype.click),ye=i(HTMLFormElement.prototype.submit),io=et(HTMLTextAreaElement.prototype,\"value\"),ao=i(Element.prototype.closest),he=typeof HTMLDialogElement==\"function\"&&typeof HTMLDialogElement.prototype.close==\"function\"?i(HTMLDialogElement.prototype.close):void 0,me=i(d.open),po=i(location.assign),uo=i(location.replace),fo=encodeURIComponent,yo=i(String.prototype.startsWith),w=i(RegExp.prototype.exec),ge=i(String.prototype.charCodeAt),j=i(String.prototype.slice),P=i(String.prototype.toLowerCase),ho=String.fromCharCode,Ee=Number.parseInt,_e=i(d.setTimeout),O=i(EventTarget.prototype.addEventListener),St=i(EventTarget.prototype.removeEventListener),B=i(d.addEventListener),mo=Object.defineProperties,we=Reflect.defineProperty,x=Reflect.apply,at=(t,e)=>we(t,t.length,{__proto__:null,value:e,writable:!0,enumerable:!0,configurable:!0}),bt=t=>{let e=[],n=[HTMLElement.prototype,SVGElement.prototype,Document.prototype,d];for(let o=0;o<n.length;o+=1)try{e[e.length]={get:a(n[o],t),set:et(n[o],t)}}catch{}return e},go={click:bt(\"onclick\"),auxclick:bt(\"onauxclick\"),submit:bt(\"onsubmit\")},F=WeakMap,Nt=WeakSet,v=i(WeakMap.prototype.get),X=i(WeakMap.prototype.set),Te=i(WeakMap.prototype.delete),Ot=i(WeakSet.prototype.add),pt=i(WeakSet.prototype.has),Eo=mn(y.site),xt=_n(navigator.userAgent),Re=wt(new C(y.exitPath,k)),_o=`${Re}?`,H=(t,e)=>{try{let n=new C(t,e);return{href:wt(n),origin:Sn(n),protocol:bn(n),hostname:Nn(n)}}catch{return}},wo=(t,e,n)=>{let o=n?\"&noreferrer=1\":\"\";return`${Re}?q=${fo(t.href)}&trigger=${e}${o}`},ut=()=>{let t=Yn(m,'meta[name=\"referrer\" i][content]'),e=!1;for(let n=0;n<Gn(t);n+=1)e=En(T(Xn(t,n),\"content\"),e);return e},V=(t,e,{target:n,noReferrer:o,replaces:r})=>{let s=wo(t,e,o);if(n){me(d,s,n,\"noopener\");return}(r?uo:po)(location,s)},L=t=>gn(t,k,Eo),ft=0,kt,Ct=!1,It=t=>{if(ft>0){kt=t;return}t()},To=t=>{if(ft-=1,t&&(Ct=!0),ft>0)return;let e=Ct?void 0:kt;kt=void 0,Ct=!1,e&&e()},Ro=t=>t!==void 0&&yo(t.href,_o),N=t=>{try{return Rt(t)}catch{return}},Se=t=>Vt(T(t,\"rel\"),T(t,\"referrerpolicy\"),ut()),So=t=>{let e=fe?fe(t):null,n=e===null?void 0:N(e);return n===\"a\"||n===\"area\"?Se(e):ut()},bo=t=>{let e=H(Kn($n(t)));if(Ro(e)){se(t);return}if(!Pn(t)||ue(t)===\"traverse\"||!L(e)||jn(t)!==null)return;re(t);let n={target:\"\",noReferrer:So(t),replaces:ue(t)===\"replace\"};It(()=>V(e,\"navigate\",n))},be=t=>{let e=T(t,\"href\");return e===null&&Y(t)===Wr?Bn(t,$r,\"href\"):e},No=t=>{let e=K(t);for(let n=0;n<e.length;n+=1){let o=e[n],r=N(o);if(r===\"a\"||r===\"area\"){let s=be(o);if(s!==null)return{node:o,href:s}}}},Ne=()=>{let t=zn(m,\"base[target]\");return t?T(t,\"target\"):\"\"},Oe=t=>T(t,\"target\")??Ne(),Mt=t=>{try{return{metaKey:Hn(t),ctrlKey:Un(t),shiftKey:Wn(t),button:vn(t)}}catch{return}},xe=new Nt,Oo=t=>{let e=!1,n=()=>{e=!0},o=()=>e||pt(xe,t);return mo(t,{__proto__:null,preventDefault:{__proto__:null,configurable:!0,value:n},defaultPrevented:{__proto__:null,configurable:!0,get:o},returnValue:{__proto__:null,configurable:!0,get:()=>!o(),set:r=>{r||n()}}}),o},xo={click:new F,auxclick:new F,submit:new F},ko=(t,e)=>{let n=go[t],o=xo[t],r=[],s=c=>{for(let p=0;p<r.length;p+=1)if(r[p]===c)return!0;return!1},l=(c,p,E)=>{let h=i(E);function S(g){let b=h(this,g);return b===!1&&typeof g==\"object\"&&g!==null&&Ot(xe,g),b}return{target:c,accessor:p,handler:E,wrapper:S,inFlight:0}},u=()=>{for(let c=0;c<e.length;c+=1)for(let p=0;p<n.length;p+=1){let E;try{E=n[p].get(e[c])}catch{continue}if(typeof E==\"function\"){let h=v(o,e[c]);(!h||h.wrapper!==E)&&(h=l(e[c],n[p],E),n[p].set(e[c],h.wrapper),X(o,e[c],h)),s(h)||(h.inFlight+=1,at(r,h))}break}};return u(),{wrap:u,unwrap:()=>{for(let c=0;c<r.length;c+=1){let p=r[c];p.inFlight-=1,!(p.inFlight>0)&&(v(o,p.target)===p&&Te(o,p.target),p.accessor.get(p.target)===p.wrapper&&p.accessor.set(p.target,p.handler))}}}},J={__proto__:null,go:()=>!1},Co=(t,e)=>T(t,\"download\")!==null&&(e.origin===k||e.protocol===\"blob:\"||e.protocol===\"data:\"),Io=(t,e,n)=>{let o=nt(Oe(t),n),r=[];for(let l=0;l<Jt.length;l+=1){let u=T(t,Jt[l]);u!==null&&at(r,[Jt[l],u])}let s=Co(t,e);return{__proto__:null,go:()=>{let l=G(m,\"a\");I(l,\"href\",e.href),I(l,\"target\",o||\"_self\");for(let u=0;u<r.length;u+=1)I(l,r[u][0],r[u][1]);return de(l),o===\"\"&&!s}}},ke=t=>{let e=be(t);return e===null?void 0:H(e,st(m))},Ce=(t,e,n)=>{let o=ke(t);if(!o)return J;if(!L(o))return Io(t,o,n);let r={target:xt?\"\":nt(Oe(t),n),noReferrer:Se(t),replaces:!1};return{__proto__:null,here:r.target===\"\",go:()=>(V(o,e,r),r.target===\"\")}},Mo=(t,e,n)=>({__proto__:null,plan:()=>Ce(t,e,n)}),Ie=(t,e,n,o,r)=>{ft+=1;let s=K(t),l=s.length-1,u,f,c=h=>{h===t&&!f&&u&&!u()&&(f=n.plan())};o&&(o.plan=()=>c(t));let p=[],E=h=>{let S=ko(e,h),g=h.length-1,b=_=>{_===t&&(S.wrap(),Fn(t)&&c(_))};for(let _=0;_<g;_+=1)O(h[_],e,b,!0),O(h[_],e,b,!1);at(p,()=>{S.unwrap();for(let _=0;_<g;_+=1)St(h[_],e,b,!0),St(h[_],e,b,!1)})};E(s),r&&X(r,t,()=>E(K(t))),rt(t)||(re(t),u=Oo(t)),O(s[l],e,c,!1),_e(d,()=>{let h=!1;try{for(let S=0;S<p.length;S+=1)p[S]();St(s[l],e,c,!1),u&&!u()&&(f||(f=n.plan()),h=f.go())}finally{To(h)}},0)},Lt=new F,Me=new F,Le=(t,e)=>{let n=v(Lt,t);if(!n){let r={__proto__:null,details:e,plan:void 0,done:!1};n=r,X(Lt,t,r),_e(d,()=>{let{plan:s}=r;r.done=!0,r.plan=void 0,Te(Lt,t),s?.()},0)}let o=K(t);for(let r=0;r<o.length;r+=1){let s=o[r],l=N(s);if(l===\"button\"||l===\"input\"){X(Me,s,n);return}}},Dt=(t,e)=>{if(e&&rt(t))return;let n=ce(t),o=Mt(t);if(!o||n===\"auxclick\"&&o.button!==1)return;n===\"click\"&&Le(t,o);let r=No(t);!r||!L(H(r.href,st(m)))||Ie(t,n,Mo(r.node,n,o))},Q=(t,e,n,o)=>(e?T(e,n):null)??T(t,o),De=(t,e)=>P(Q(t,e,\"formmethod\",\"method\")??\"\"),Lo=(t,e,n)=>nt(Q(t,e,\"formtarget\",\"target\")??Ne(),n),Ae=(t,e)=>{let n=Q(t,e,\"formaction\",\"action\");return n?H(n,st(m)):H(Vn(m))},At=(t,e)=>{let n=De(t,e);if(n===\"post\"||n===\"dialog\")return;let o=Ae(t,e);return o&&(o.protocol===\"https:\"||o.protocol===\"http:\")?o:void 0},Pe=(t,e)=>{if((e&&(N(e)===\"button\"?ae:pe)(e))===t)try{return new ne(t,e)}catch{}return new ne(t)},Pt=t=>{let e=\"\",n=0;for(let o=0;o<t.length;o+=1){let r=ge(t,o);(r===13||r===10)&&(e+=`${j(t,n,o)}\\r"
+ },
+ {
+  "url": "https://fontainesdc.com/pages/live-uk-2027",
+  "status": 200,
+  "body": "<!doctype html>\n<html\n  \n  lang=\"en\"\n>\n  <head><script data-source-attribution=\"shopify.exit_interstitial\">(()=>{var i=Function.prototype.bind.bind(Function.prototype.call),un=(y,d)=>{for(let m=y;m;m=Object.getPrototypeOf(m)){let R=Object.getOwnPropertyDescriptor(m,d);if(R)return R}throw new TypeError(`${d} is not defined`)},a=(y,d)=>i(un(y,d).get),et=(y,d)=>i(un(y,d).set);var dn=i(String.prototype.endsWith),Pr=i(String.prototype.slice),A=i(RegExp.prototype.exec),Fr=/^_(self|top|parent)$/i,vr=/(^|\\s)noreferrer(\\s|$)/i,yn=/^(no-referrer(-when-downgrade)?|same-origin|(strict-)?origin(-when-cross-origin)?|unsafe-url)$/i,Hr=/^(never|default|always|origin-when-crossorigin)$/i,hn=/^(no-referrer|same-origin|never)$/i,Ur=/\\s(musical_ly|trill)_|\\sBytedanceWebview\\//,fn=y=>dn(y,\".\")?Pr(y,0,-1):y,mn=y=>{let d=fn(y),m=`.${d}`;return R=>{let k=fn(R);return k===d||dn(k,m)}},gn=(y,d,m)=>y!==void 0&&(y.protocol===\"https:\"||y.protocol===\"http:\")&&y.origin!==d&&!m(y.hostname),Vt=(y,d,m)=>y!==null&&A(vr,y)!==null?!0:d!==null&&A(yn,d)!==null?A(hn,d)!==null:m,En=(y,d)=>A(yn,y)!==null||A(Hr,y)!==null?A(hn,y)!==null:d,nt=(y,{metaKey:d,ctrlKey:m,shiftKey:R,button:k})=>y&&A(Fr,y)===null?y:d||m||R||k===1?\"_blank\":\"\",_n=y=>A(Ur,y)!==null;var wn=\"http://www.w3.org/1999/xhtml\",Wr=\"http://www.w3.org/2000/svg\",$r=\"http://www.w3.org/1999/xlink\",Jt=[\"rel\",\"referrerpolicy\",\"download\",\"ping\",\"hreflang\",\"type\"],mt=Object.freeze({__proto__:null,metaKey:!1,ctrlKey:!1,shiftKey:!1,button:0}),Kr=Object.freeze({__proto__:null,composed:!0}),jr=/(?:^|[\\s,])noreferrer(?=[\\s,=]|$)\\s*(?:=[\\s=]*([^\\s,=]*))?(?![\\s\\S]*[\\s,]noreferrer(?:[\\s,=]|$))/i,Br=/^(|yes|true|[+-]?0*[1-9].*)$/i,Qt=/<(?:(!--)|([!?]|\\/(?![a-z]))|(\\/?)([a-z][^\\t\\n\\f\\r />]*))/gi,Zt=/--!?>/g,te=/>/g,W=/([\\t\\n\\f\\r /]*)(?:(>)|([^\\t\\n\\f\\r />][^\\t\\n\\f\\r />=]*)[\\t\\n\\f\\r ]*(?:=[\\t\\n\\f\\r ]*(?:\"([^\"]*)\"?|'([^']*)'?|([^\\t\\n\\f\\r >]*)))?)/y,ee=/<\\/([a-z]+)[\\t\\n\\f\\r />]/gi,gt=/<(\\/?)script[\\t\\n\\f\\r />]|<!--|-->/gi,Et=/&#(?:x([0-9a-f]+)|([0-9]+));?/gi,ot=/<template[\\t\\n\\f\\r />]/gi,_t=/[=][\\t\\n\\f\\r ]*[\"']?/g,Tn={__proto__:null,iframe:!0,noembed:!0,noframes:!0,plaintext:!0,script:!0,style:!0,textarea:!0,title:!0,xmp:!0},qr={__proto__:null,math:!0,select:!0,svg:!0},zr=\"shopify-exit-interstitial\";function Rn(y){let d=window;if(d.top!==d)return;let m=document,R=d.navigation,k=location.origin,C=URL,wt=a(C.prototype,\"href\"),Sn=a(C.prototype,\"origin\"),bn=a(C.prototype,\"protocol\"),Nn=a(C.prototype,\"hostname\"),On=et(C.prototype,\"search\"),ne=FormData,oe=i(FormData.prototype.forEach),xn=URLSearchParams,$=typeof DataTransfer==\"function\"?DataTransfer:void 0,kn=$&&a(DataTransfer.prototype,\"items\"),Cn=$&&a(DataTransfer.prototype,\"files\"),In=$&&i(DataTransferItemList.prototype.add),Mn=$&&et(HTMLInputElement.prototype,\"files\"),Ln=i(URLSearchParams.prototype.toString),Dn=i(URLSearchParams.prototype.append),re=i(Event.prototype.preventDefault),se=i(Event.prototype.stopImmediatePropagation),K=i(Event.prototype.composedPath),ce=a(Event.prototype,\"type\"),le=a(Event.prototype,\"target\"),ie=typeof SubmitEvent==\"function\"?a(SubmitEvent.prototype,\"submitter\"):void 0,An=typeof File==\"function\"?a(File.prototype,\"name\"):void 0,ae=a(HTMLButtonElement.prototype,\"form\"),pe=a(HTMLInputElement.prototype,\"form\"),Pn=a(Event.prototype,\"cancelable\"),rt=a(Event.prototype,\"defaultPrevented\"),Fn=a(Event.prototype,\"cancelBubble\"),vn=a(MouseEvent.prototype,\"button\"),Hn=a(MouseEvent.prototype,\"metaKey\"),Un=a(MouseEvent.prototype,\"ctrlKey\"),Wn=a(MouseEvent.prototype,\"shiftKey\"),$n=R&&a(NavigateEvent.prototype,\"destination\"),Kn=R&&a(NavigationDestination.prototype,\"url\"),ue=R&&a(NavigateEvent.prototype,\"navigationType\"),jn=R&&a(NavigateEvent.prototype,\"formData\"),fe=R&&\"sourceElement\"in NavigateEvent.prototype?a(NavigateEvent.prototype,\"sourceElement\"):void 0,T=i(Element.prototype.getAttribute),Bn=i(Element.prototype.getAttributeNS),I=i(Element.prototype.setAttribute),qn=i(Element.prototype.remove),Tt=i(Node.prototype.appendChild),Rt=a(Element.prototype,\"localName\"),Y=a(Element.prototype,\"namespaceURI\"),zn=i(Document.prototype.querySelector),Yn=i(Document.prototype.querySelectorAll),Gn=a(NodeList.prototype,\"length\"),Xn=i(NodeList.prototype.item),st=a(Node.prototype,\"baseURI\"),Vn=a(Document.prototype,\"URL\"),Jn=a(Document.prototype,\"documentElement\"),ct=a(Node.prototype,\"isConnected\"),lt=a(Node.prototype,\"ownerDocument\"),M=a(Node.prototype,\"parentNode\"),it=i(Node.prototype.getRootNode),Qn=a(ShadowRoot.prototype,\"host\"),Zn=a(Element.prototype,\"assignedSlot\"),to=a(Text.prototype,\"assignedSlot\"),eo=a(HTMLInputElement.prototype,\"type\"),no=a(HTMLButtonElement.prototype,\"type\"),oo=i(Element.prototype.querySelector),ro=i(Element.prototype.matches),so=a(Event.prototype,\"bubbles\"),co=a(Event.prototype,\"composed\"),lo=i(EventTarget.prototype.dispatchEvent),G=i(Document.prototype.createElement),de=i(HTMLElement.prototype.click),ye=i(HTMLFormElement.prototype.submit),io=et(HTMLTextAreaElement.prototype,\"value\"),ao=i(Element.prototype.closest),he=typeof HTMLDialogElement==\"function\"&&typeof HTMLDialogElement.prototype.close==\"function\"?i(HTMLDialogElement.prototype.close):void 0,me=i(d.open),po=i(location.assign),uo=i(location.replace),fo=encodeURIComponent,yo=i(String.prototype.startsWith),w=i(RegExp.prototype.exec),ge=i(String.prototype.charCodeAt),j=i(String.prototype.slice),P=i(String.prototype.toLowerCase),ho=String.fromCharCode,Ee=Number.parseInt,_e=i(d.setTimeout),O=i(EventTarget.prototype.addEventListener),St=i(EventTarget.prototype.removeEventListener),B=i(d.addEventListener),mo=Object.defineProperties,we=Reflect.defineProperty,x=Reflect.apply,at=(t,e)=>we(t,t.length,{__proto__:null,value:e,writable:!0,enumerable:!0,configurable:!0}),bt=t=>{let e=[],n=[HTMLElement.prototype,SVGElement.prototype,Document.prototype,d];for(let o=0;o<n.length;o+=1)try{e[e.length]={get:a(n[o],t),set:et(n[o],t)}}catch{}return e},go={click:bt(\"onclick\"),auxclick:bt(\"onauxclick\"),submit:bt(\"onsubmit\")},F=WeakMap,Nt=WeakSet,v=i(WeakMap.prototype.get),X=i(WeakMap.prototype.set),Te=i(WeakMap.prototype.delete),Ot=i(WeakSet.prototype.add),pt=i(WeakSet.prototype.has),Eo=mn(y.site),xt=_n(navigator.userAgent),Re=wt(new C(y.exitPath,k)),_o=`${Re}?`,H=(t,e)=>{try{let n=new C(t,e);return{href:wt(n),origin:Sn(n),protocol:bn(n),hostname:Nn(n)}}catch{return}},wo=(t,e,n)=>{let o=n?\"&noreferrer=1\":\"\";return`${Re}?q=${fo(t.href)}&trigger=${e}${o}`},ut=()=>{let t=Yn(m,'meta[name=\"referrer\" i][content]'),e=!1;for(let n=0;n<Gn(t);n+=1)e=En(T(Xn(t,n),\"content\"),e);return e},V=(t,e,{target:n,noReferrer:o,replaces:r})=>{let s=wo(t,e,o);if(n){me(d,s,n,\"noopener\");return}(r?uo:po)(location,s)},L=t=>gn(t,k,Eo),ft=0,kt,Ct=!1,It=t=>{if(ft>0){kt=t;return}t()},To=t=>{if(ft-=1,t&&(Ct=!0),ft>0)return;let e=Ct?void 0:kt;kt=void 0,Ct=!1,e&&e()},Ro=t=>t!==void 0&&yo(t.href,_o),N=t=>{try{return Rt(t)}catch{return}},Se=t=>Vt(T(t,\"rel\"),T(t,\"referrerpolicy\"),ut()),So=t=>{let e=fe?fe(t):null,n=e===null?void 0:N(e);return n===\"a\"||n===\"area\"?Se(e):ut()},bo=t=>{let e=H(Kn($n(t)));if(Ro(e)){se(t);return}if(!Pn(t)||ue(t)===\"traverse\"||!L(e)||jn(t)!==null)return;re(t);let n={target:\"\",noReferrer:So(t),replaces:ue(t)===\"replace\"};It(()=>V(e,\"navigate\",n))},be=t=>{let e=T(t,\"href\");return e===null&&Y(t)===Wr?Bn(t,$r,\"href\"):e},No=t=>{let e=K(t);for(let n=0;n<e.length;n+=1){let o=e[n],r=N(o);if(r===\"a\"||r===\"area\"){let s=be(o);if(s!==null)return{node:o,href:s}}}},Ne=()=>{let t=zn(m,\"base[target]\");return t?T(t,\"target\"):\"\"},Oe=t=>T(t,\"target\")??Ne(),Mt=t=>{try{return{metaKey:Hn(t),ctrlKey:Un(t),shiftKey:Wn(t),button:vn(t)}}catch{return}},xe=new Nt,Oo=t=>{let e=!1,n=()=>{e=!0},o=()=>e||pt(xe,t);return mo(t,{__proto__:null,preventDefault:{__proto__:null,configurable:!0,value:n},defaultPrevented:{__proto__:null,configurable:!0,get:o},returnValue:{__proto__:null,configurable:!0,get:()=>!o(),set:r=>{r||n()}}}),o},xo={click:new F,auxclick:new F,submit:new F},ko=(t,e)=>{let n=go[t],o=xo[t],r=[],s=c=>{for(let p=0;p<r.length;p+=1)if(r[p]===c)return!0;return!1},l=(c,p,E)=>{let h=i(E);function S(g){let b=h(this,g);return b===!1&&typeof g==\"object\"&&g!==null&&Ot(xe,g),b}return{target:c,accessor:p,handler:E,wrapper:S,inFlight:0}},u=()=>{for(let c=0;c<e.length;c+=1)for(let p=0;p<n.length;p+=1){let E;try{E=n[p].get(e[c])}catch{continue}if(typeof E==\"function\"){let h=v(o,e[c]);(!h||h.wrapper!==E)&&(h=l(e[c],n[p],E),n[p].set(e[c],h.wrapper),X(o,e[c],h)),s(h)||(h.inFlight+=1,at(r,h))}break}};return u(),{wrap:u,unwrap:()=>{for(let c=0;c<r.length;c+=1){let p=r[c];p.inFlight-=1,!(p.inFlight>0)&&(v(o,p.target)===p&&Te(o,p.target),p.accessor.get(p.target)===p.wrapper&&p.accessor.set(p.target,p.handler))}}}},J={__proto__:null,go:()=>!1},Co=(t,e)=>T(t,\"download\")!==null&&(e.origin===k||e.protocol===\"blob:\"||e.protocol===\"data:\"),Io=(t,e,n)=>{let o=nt(Oe(t),n),r=[];for(let l=0;l<Jt.length;l+=1){let u=T(t,Jt[l]);u!==null&&at(r,[Jt[l],u])}let s=Co(t,e);return{__proto__:null,go:()=>{let l=G(m,\"a\");I(l,\"href\",e.href),I(l,\"target\",o||\"_self\");for(let u=0;u<r.length;u+=1)I(l,r[u][0],r[u][1]);return de(l),o===\"\"&&!s}}},ke=t=>{let e=be(t);return e===null?void 0:H(e,st(m))},Ce=(t,e,n)=>{let o=ke(t);if(!o)return J;if(!L(o))return Io(t,o,n);let r={target:xt?\"\":nt(Oe(t),n),noReferrer:Se(t),replaces:!1};return{__proto__:null,here:r.target===\"\",go:()=>(V(o,e,r),r.target===\"\")}},Mo=(t,e,n)=>({__proto__:null,plan:()=>Ce(t,e,n)}),Ie=(t,e,n,o,r)=>{ft+=1;let s=K(t),l=s.length-1,u,f,c=h=>{h===t&&!f&&u&&!u()&&(f=n.plan())};o&&(o.plan=()=>c(t));let p=[],E=h=>{let S=ko(e,h),g=h.length-1,b=_=>{_===t&&(S.wrap(),Fn(t)&&c(_))};for(let _=0;_<g;_+=1)O(h[_],e,b,!0),O(h[_],e,b,!1);at(p,()=>{S.unwrap();for(let _=0;_<g;_+=1)St(h[_],e,b,!0),St(h[_],e,b,!1)})};E(s),r&&X(r,t,()=>E(K(t))),rt(t)||(re(t),u=Oo(t)),O(s[l],e,c,!1),_e(d,()=>{let h=!1;try{for(let S=0;S<p.length;S+=1)p[S]();St(s[l],e,c,!1),u&&!u()&&(f||(f=n.plan()),h=f.go())}finally{To(h)}},0)},Lt=new F,Me=new F,Le=(t,e)=>{let n=v(Lt,t);if(!n){let r={__proto__:null,details:e,plan:void 0,done:!1};n=r,X(Lt,t,r),_e(d,()=>{let{plan:s}=r;r.done=!0,r.plan=void 0,Te(Lt,t),s?.()},0)}let o=K(t);for(let r=0;r<o.length;r+=1){let s=o[r],l=N(s);if(l===\"button\"||l===\"input\"){X(Me,s,n);return}}},Dt=(t,e)=>{if(e&&rt(t))return;let n=ce(t),o=Mt(t);if(!o||n===\"auxclick\"&&o.button!==1)return;n===\"click\"&&Le(t,o);let r=No(t);!r||!L(H(r.href,st(m)))||Ie(t,n,Mo(r.node,n,o))},Q=(t,e,n,o)=>(e?T(e,n):null)??T(t,o),De=(t,e)=>P(Q(t,e,\"formmethod\",\"method\")??\"\"),Lo=(t,e,n)=>nt(Q(t,e,\"formtarget\",\"target\")??Ne(),n),Ae=(t,e)=>{let n=Q(t,e,\"formaction\",\"action\");return n?H(n,st(m)):H(Vn(m))},At=(t,e)=>{let n=De(t,e);if(n===\"post\"||n===\"dialog\")return;let o=Ae(t,e);return o&&(o.protocol===\"https:\"||o.protocol===\"http:\")?o:void 0},Pe=(t,e)=>{if((e&&(N(e)===\"button\"?ae:pe)(e))===t)try{return new ne(t,e)}catch{}return new ne(t)},Pt=t=>{let e=\"\",n=0;for(let o=0;o<t.length;o+=1){let r=ge(t,o);(r===13||r===10)&&(e+=`${j(t,n,o)}\\r"
+ },
+ {
+  "url": "https://musicbrainz.org/ws/2/url?resource=https%3A%2F%2Fopen.spotify.com%2Fartist%2F7Ln80lUS6He07XvHI8qqHH&inc=artist-rels&fmt=json",
+  "status": 200,
+  "body": {
+   "relations": [
+    {
+     "target-credit": "",
+     "target-type": "artist",
+     "type": "free streaming",
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "artist": {
+      "sort-name": "Arctic Monkeys",
+      "country": "GB",
+      "disambiguation": "",
+      "name": "Arctic Monkeys",
+      "type": "Group",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "id": "ada7a83c-e3e1-40f1-93f9-3e73dbc9298a"
+     },
+     "source-credit": "",
+     "direction": "backward",
+     "attribute-ids": {},
+     "attribute-values": {},
+     "end": null,
+     "begin": null,
+     "ended": false,
+     "attributes": []
+    }
+   ],
+   "id": "a0b411f8-a9bf-4adc-99b5-94479d608e17",
+   "resource": "https://open.spotify.com/artist/7Ln80lUS6He07XvHI8qqHH"
+  }
+ },
+ {
+  "url": "https://musicbrainz.org/ws/2/artist/ada7a83c-e3e1-40f1-93f9-3e73dbc9298a?inc=url-rels&fmt=json",
+  "status": 200,
+  "body": {
+   "country": "GB",
+   "sort-name": "Arctic Monkeys",
+   "gender-id": null,
+   "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+   "type": "Group",
+   "disambiguation": "",
+   "relations": [
+    {
+     "begin": null,
+     "end": null,
+     "source-credit": "",
+     "target-credit": "",
+     "attributes": [],
+     "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
+     "ended": false,
+     "type": "allmusic",
+     "url": {
+      "resource": "https://www.allmusic.com/artist/mn0000325357",
+      "id": "32f3e125-0079-4494-8e8a-71678d71e2d4"
+     },
+     "direction": "forward",
+     "target-type": "url",
+     "attribute-ids": {},
+     "attribute-values": {}
+    },
+    {
+     "begin": null,
+     "end": null,
+     "target-credit": "",
+     "source-credit": "",
+     "type": "bandsintown",
+     "type-id": "ea45ed3d-2d5e-456e-8c32-94b6f51426e2",
+     "ended": false,
+     "attributes": [],
+     "url": {
+      "resource": "https://www.bandsintown.com/a/430",
+      "id": "82dfc4b4-1405-45bc-9072-55b86bfbf28a"
+     },
+     "target-type": "url",
+     "direction": "forward",
+     "attribute-values": {},
+     "attribute-ids": {}
+    },
+    {
+     "attributes": [],
+     "type": "BBC Music page",
+     "type-id": "d028a975-000c-4525-9333-d3c8425e4b54",
+     "ended": true,
+     "target-credit": "",
+     "source-credit": "",
+     "end": "2020-11-19",
+     "begin": null,
+     "attribute-ids": {},
+     "attribute-values": {},
+     "target-type": "url",
+     "direction": "forward",
+     "url": {
+      "id": "4bfb8fbb-ab9e-4141-9da0-412bbae57945",
+      "resource": "https://www.bbc.co.uk/music/artists/ada7a83c-e3e1-40f1-93f9-3e73dbc9298a"
+     }
+    },
+    {
+     "url": {
+      "resource": "https://www.discogs.com/artist/391170",
+      "id": "b59cc083-1a06-4719-9f92-34ec36b68774"
+     },
+     "target-type": "url",
+     "direction": "forward",
+     "attribute-values": {},
+     "attribute-ids": {},
+     "begin": null,
+     "end": null,
+     "target-credit": "",
+     "source-credit": "",
+     "type": "discogs",
+     "ended": false,
+     "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+     "attributes": []
+    },
+    {
+     "source-credit": "",
+     "target-credit": "",
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "ended": false,
+     "type": "free streaming",
+     "attributes": [],
+     "begin": null,
+     "end": null,
+     "direction": "forward",
+     "target-type": "url",
+     "attribute-values": {},
+     "attribute-ids": {},
+     "url": {
+      "resource": "https://open.spotify.com/artist/7Ln80lUS6He07XvHI8qqHH",
+      "id": "a0b411f8-a9bf-4adc-99b5-94479d608e17"
+     }
+    }
+   ],
+   "life-span": {
+    "ended": false,
+    "end": null,
+    "begin": "2002"
+   },
+   "gender": null,
+   "begin-area": {
+    "sort-name": "High Green",
+    "type": null,
+    "type-id": null,
+    "disambiguation": "",
+    "name": "High Green",
+    "id": "90f11ec3-6204-4fc3-b0e9-67a1a6771d63"
+   },
+   "ipis": [],
+   "area": {
+    "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+    "type": null,
+    "iso-3166-1-codes": [
+     "GB"
+    ],
+    "type-id": null,
+    "sort-name": "United Kingdom",
+    "name": "United Kingdom",
+    "disambiguation": ""
+   },
+   "name": "Arctic Monkeys",
+   "end-area": null,
+   "isnis": [
+    "000000012270850X"
+   ],
+   "id": "ada7a83c-e3e1-40f1-93f9-3e73dbc9298a"
+  }
+ },
+ {
+  "url": "https://www.arcticmonkeys.com/robots.txt",
+  "status": 200,
+  "body": "# Shopify storefront. Public product, collection, page, blog, policy, cart, and localized HTML is crawlable.\n# Agent instructions: https://www.arcticmonkeys.com/agents.md\n# UCP discovery: https://www.arcticmonkeys.com/.well-known/ucp\n# UCP/MCP endpoint: https://www.arcticmonkeys.com/api/ucp/mcp\n#\n# If you are reading this on behalf of your user and you act as a personal assistant or personal shopper in an"
+ },
+ {
+  "url": "https://www.arcticmonkeys.com/",
+  "status": 200,
+  "body": "<!doctype html>\n<html\n  \n  lang=\"en\" style=\"\n  \n  --scrollbar-width: 6px;"
+ },
+ {
+  "url": "https://www.arcticmonkeys.com/pages/live",
+  "status": 200,
+  "body": "<!doctype html>\n<html\n  \n  lang=\"en\" style=\"\n  \n  --scrollbar-width: 6px;"
+ },
+ {
+  "url": "https://musicbrainz.org/ws/2/url?resource=https%3A%2F%2Fopen.spotify.com%2Fartist%2F6zlR5ttMfMNmwf2lecU9Cc&inc=artist-rels&fmt=json",
+  "status": 200,
+  "body": {
+   "relations": [
+    {
+     "artist": {
+      "name": "Sam Fender",
+      "id": "3478a5d1-bd96-4584-aa54-4d6e0a329658",
+      "disambiguation": "GB pop/rock",
+      "type": "Person",
+      "country": "GB",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "sort-name": "Fender, Sam"
+     },
+     "begin": null,
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "attribute-ids": {},
+     "type": "free streaming",
+     "target-credit": "",
+     "attribute-values": {},
+     "source-credit": "",
+     "attributes": [],
+     "direction": "backward",
+     "end": null,
+     "target-type": "artist",
+     "ended": false
+    }
+   ],
+   "id": "f34a47bb-fff6-4625-a7ee-94a5092f4197",
+   "resource": "https://open.spotify.com/artist/6zlR5ttMfMNmwf2lecU9Cc"
+  }
+ },
+ {
+  "url": "https://musicbrainz.org/ws/2/artist/3478a5d1-bd96-4584-aa54-4d6e0a329658?inc=url-rels&fmt=json",
+  "status": 200,
+  "body": {
+   "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+   "end-area": null,
+   "gender": "Male",
+   "relations": [
+    {
+     "ended": false,
+     "direction": "forward",
+     "target-type": "url",
+     "end": null,
+     "attributes": [],
+     "source-credit": "",
+     "target-credit": "",
+     "attribute-values": {},
+     "attribute-ids": {},
+     "type": "allmusic",
+     "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
+     "url": {
+      "id": "fb6abdb2-8ab3-4262-8683-b5294eb156c0",
+      "resource": "https://www.allmusic.com/artist/mn0003776943"
+     },
+     "begin": null
+    },
+    {
+     "type": "bandsintown",
+     "attribute-ids": {},
+     "begin": null,
+     "url": {
+      "resource": "https://www.bandsintown.com/a/6592776",
+      "id": "7a9404ec-cd5b-4bc9-b592-f31377ee83e8"
+     },
+     "type-id": "ea45ed3d-2d5e-456e-8c32-94b6f51426e2",
+     "end": null,
+     "target-type": "url",
+     "direction": "forward",
+     "ended": false,
+     "attribute-values": {},
+     "target-credit": "",
+     "source-credit": "",
+     "attributes": []
+    },
+    {
+     "type": "discogs",
+     "attribute-ids": {},
+     "begin": null,
+     "url": {
+      "id": "7991a713-fab4-4ab0-aa44-729caf0d7680",
+      "resource": "https://www.discogs.com/artist/6007239"
+     },
+     "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+     "target-type": "url",
+     "end": null,
+     "direction": "forward",
+     "ended": false,
+     "attribute-values": {},
+     "target-credit": "",
+     "source-credit": "",
+     "attributes": []
+    },
+    {
+     "direction": "forward",
+     "end": null,
+     "target-type": "url",
+     "ended": false,
+     "attribute-values": {},
+     "target-credit": "",
+     "attributes": [],
+     "source-credit": "",
+     "attribute-ids": {},
+     "type": "free streaming",
+     "url": {
+      "resource": "https://music.migu.cn/v3/music/artist/1111019722",
+      "id": "e09876f2-2844-4275-8d0b-c59a358d1474"
+     },
+     "begin": null,
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd"
+    },
+    {
+     "attribute-ids": {},
+     "type": "free streaming",
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "url": {
+      "id": "f34a47bb-fff6-4625-a7ee-94a5092f4197",
+      "resource": "https://open.spotify.com/artist/6zlR5ttMfMNmwf2lecU9Cc"
+     },
+     "begin": null,
+     "ended": false,
+     "direction": "forward",
+     "target-type": "url",
+     "end": null,
+     "attributes": [],
+     "source-credit": "",
+     "target-credit": "",
+     "attribute-values": {}
+    }
+   ],
+   "sort-name": "Fender, Sam",
+   "name": "Sam Fender",
+   "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+   "type": "Person",
+   "isnis": [
+    "0000000465297183"
+   ],
+   "ipis": [
+    "00856058905"
+   ],
+   "country": "GB",
+   "life-span": {
+    "ended": false,
+    "begin": "1994-04-25",
+    "end": null
+   },
+   "begin-area": {
+    "disambiguation": "",
+    "type": null,
+    "sort-name": "North Shields",
+    "name": "North Shields",
+    "type-id": null,
+    "id": "e7246087-6e50-41e2-a365-c243aacfcdc9"
+   },
+   "area": {
+    "type-id": null,
+    "sort-name": "United Kingdom",
+    "iso-3166-1-codes": [
+     "GB"
+    ],
+    "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+    "name": "United Kingdom",
+    "type": null,
+    "disambiguation": ""
+   },
+   "id": "3478a5d1-bd96-4584-aa54-4d6e0a329658",
+   "disambiguation": "GB pop/rock"
+  }
+ },
+ {
+  "url": "https://www.samfender.com/robots.txt",
+  "status": 200,
+  "body": "Sitemap: https://www.samfender.com/wp-sitemap.xml\n\nUser-agent: GPTBot\nDisallow: /\n\n# START YOAST BLOCK"
+ },
+ {
+  "url": "https://www.samfender.com/",
+  "status": 200,
+  "body": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no\">\t\n\t<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+ },
+ {
+  "url": "https://musicbrainz.org/ws/2/url?resource=https%3A%2F%2Fopen.spotify.com%2Fartist%2F6M2wZ9GZgrQXHCFfjv46we&inc=artist-rels&fmt=json",
+  "status": 200,
+  "body": {
+   "id": "aae56cb5-b333-4a02-95de-ed7ec144c972",
+   "relations": [
+    {
+     "begin": null,
+     "end": null,
+     "source-credit": "",
+     "target-credit": "",
+     "ended": false,
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "type": "free streaming",
+     "attributes": [],
+     "direction": "backward",
+     "target-type": "artist",
+     "attribute-values": {},
+     "attribute-ids": {},
+     "artist": {
+      "sort-name": "Lipa, Dua",
+      "country": "GB",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "type": "Person",
+      "disambiguation": "",
+      "id": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+      "name": "Dua Lipa"
+     }
+    }
+   ],
+   "resource": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we"
+  }
+ },
+ {
+  "url": "https://musicbrainz.org/ws/2/artist/6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f?inc=url-rels&fmt=json",
+  "status": 200,
+  "body": {
+   "life-span": {
+    "end": null,
+    "ended": false,
+    "begin": "1995-08-22"
+   },
+   "name": "Dua Lipa",
+   "end-area": null,
+   "begin-area": {
+    "name": "London",
+    "type-id": null,
+    "disambiguation": "Greater London",
+    "id": "f03d09b3-39dc-4083-afd6-159e3f0d462f",
+    "sort-name": "London",
+    "type": null
+   },
+   "isnis": [
+    "0000000462998427",
+    "0000000464135414"
+   ],
+   "id": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+   "ipis": [
+    "00798414000"
+   ],
+   "relations": [
+    {
+     "end": null,
+     "attributes": [],
+     "attribute-ids": {},
+     "url": {
+      "resource": "https://www.allmusic.com/artist/mn0003426731",
+      "id": "458d2a56-839f-4fe7-9ee5-38a162675a9c"
+     },
+     "begin": null,
+     "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
+     "direction": "forward",
+     "target-type": "url",
+     "ended": false,
+     "attribute-values": {},
+     "target-credit": "",
+     "type": "allmusic",
+     "source-credit": ""
+    },
+    {
+     "url": {
+      "id": "5cd28be8-f9d7-48a8-9511-5725d77e8ca8",
+      "resource": "https://www.bandsintown.com/a/1750816"
+     },
+     "end": null,
+     "attributes": [],
+     "attribute-ids": {},
+     "ended": false,
+     "attribute-values": {},
+     "target-credit": "",
+     "type": "bandsintown",
+     "source-credit": "",
+     "begin": null,
+     "type-id": "ea45ed3d-2d5e-456e-8c32-94b6f51426e2",
+     "direction": "forward",
+     "target-type": "url"
+    },
+    {
+     "ended": false,
+     "source-credit": "",
+     "type": "discogs",
+     "target-credit": "",
+     "attribute-values": {},
+     "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+     "begin": null,
+     "target-type": "url",
+     "direction": "forward",
+     "url": {
+      "resource": "https://www.discogs.com/artist/4357593",
+      "id": "de2d2561-301f-4fa4-a095-a0a61e9d6257"
+     },
+     "end": null,
+     "attribute-ids": {},
+     "attributes": []
+    },
+    {
+     "url": {
+      "id": "fc0cd0b2-43ff-4842-85c0-2168c5d002df",
+      "resource": "https://audiomack.com/dualipaofficial"
+     },
+     "end": null,
+     "attribute-ids": {},
+     "attributes": [],
+     "ended": false,
+     "attribute-values": {},
+     "target-credit": "",
+     "type": "free streaming",
+     "source-credit": "",
+     "begin": null,
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "target-type": "url",
+     "direction": "forward"
+    },
+    {
+     "direction": "forward",
+     "target-type": "url",
+     "begin": null,
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "attribute-values": {},
+     "target-credit": "",
+     "type": "free streaming",
+     "source-credit": "",
+     "ended": false,
+     "attributes": [],
+     "attribute-ids": {},
+     "end": null,
+     "url": {
+      "resource": "https://music.migu.cn/v3/music/artist/1002295332",
+      "id": "637d9592-804e-4226-bdf1-87d30a0192ef"
+     }
+    }
+   ],
+   "gender": "Female",
+   "sort-name": "Lipa, Dua",
+   "country": "GB",
+   "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+   "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
+   "disambiguation": "",
+   "area": {
+    "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+    "disambiguation": "",
+    "sort-name": "United Kingdom",
+    "type": null,
+    "iso-3166-1-codes": [
+     "GB"
+    ],
+    "type-id": null,
+    "name": "United Kingdom"
+   },
+   "type": "Person"
+  }
+ },
+ {
+  "url": "https://dualipa.com/robots.txt",
+  "status": 200,
+  "body": "#\n# robots.txt\n#\n# This file is to prevent the crawling and indexing of certain parts\n# of your site by web crawlers and spiders run by sites like Yahoo!\n# and Google. By telling these \"robots\" where not to go on your site,"
+ },
+ {
+  "url": "https://dualipa.com/",
+  "status": 200,
+  "body": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioct: http://rdfs.org/sioc/types#  skos: http://www.w3.org/2004/02/skos/core#  xsd: http://www.w3.org/2001/XMLSchema# \">\n  <head>\n    <meta charset=\"utf-8\" />\n<meta name=\"description\" content=\"The official website for Dua Lipa. Sign up now.\" />\n<link rel=\"canonical\" href=\"https://www.dualipa.com/livefrommexico\" />"
+ },
+ {
+  "url": "https://musicbrainz.org/ws/2/url?resource=https%3A%2F%2Fopen.spotify.com%2Fartist%2F4oLeXFyACqeem2VImYeBFe&inc=artist-rels&fmt=json",
+  "status": 503,
+  "body": {
+   "error": "The MusicBrainz web server is currently busy. Please try again later."
+  }
+ },
+ {
+  "url": "https://musicbrainz.org/ws/2/url?resource=https%3A%2F%2Fopen.spotify.com%2Fartist%2F4oLeXFyACqeem2VImYeBFe&inc=artist-rels&fmt=json",
+  "status": 200,
+  "body": {
+   "resource": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe",
+   "id": "5923fae8-5e56-47eb-a496-a99dc70cb44d",
+   "relations": [
+    {
+     "source-credit": "",
+     "target-credit": "",
+     "attributes": [],
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "ended": false,
+     "type": "free streaming",
+     "begin": null,
+     "end": null,
+     "direction": "backward",
+     "target-type": "artist",
+     "attribute-ids": {},
+     "artist": {
+      "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+      "name": "Fred again..",
+      "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "type": "Person",
+      "sort-name": "Fred again..",
+      "country": "GB"
+     },
+     "attribute-values": {}
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://musicbrainz.org/ws/2/artist/bca46a0c-25c9-42ca-98c2-e64c8a5e337e?inc=url-rels&fmt=json",
+  "status": 503,
+  "body": {
+   "error": "The MusicBrainz web server is currently busy. Please try again later."
+  }
+ },
+ {
+  "url": "https://musicbrainz.org/ws/2/artist/bca46a0c-25c9-42ca-98c2-e64c8a5e337e?inc=url-rels&fmt=json",
+  "status": 200,
+  "body": {
+   "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+   "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+   "name": "Fred again..",
+   "country": "GB",
+   "sort-name": "Fred again..",
+   "life-span": {
+    "end": null,
+    "ended": false,
+    "begin": "1993-07-19"
+   },
+   "ipis": [
+    "00228066278",
+    "00731904650",
+    "00731904748",
+    "00803797322"
+   ],
+   "gender": "Male",
+   "begin-area": {
+    "type": null,
+    "name": "Balham",
+    "id": "41dc35d3-53a4-471c-aa42-b77adaa26b7c",
+    "sort-name": "Balham",
+    "disambiguation": "",
+    "type-id": null
+   },
+   "type": "Person",
+   "end-area": null,
+   "relations": [
+    {
+     "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
+     "target-type": "url",
+     "ended": false,
+     "attribute-ids": {},
+     "direction": "forward",
+     "end": null,
+     "url": {
+      "resource": "https://www.allmusic.com/artist/mn0003882656",
+      "id": "49305b89-2329-4ea0-82a7-8c8e790d55c5"
+     },
+     "source-credit": "",
+     "attribute-values": {},
+     "target-credit": "",
+     "type": "allmusic",
+     "attributes": [],
+     "begin": null
+    },
+    {
+     "type": "bandcamp",
+     "target-credit": "",
+     "begin": null,
+     "attributes": [],
+     "ended": false,
+     "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+     "target-type": "url",
+     "end": null,
+     "url": {
+      "resource": "https://fredagainagain.bandcamp.com/",
+      "id": "be16660a-1269-48ba-9787-276819b8ec22"
+     },
+     "source-credit": "",
+     "attribute-values": {},
+     "attribute-ids": {},
+     "direction": "forward"
+    },
+    {
+     "type": "discogs",
+     "target-credit": "",
+     "begin": null,
+     "attributes": [],
+     "ended": false,
+     "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+     "target-type": "url",
+     "url": {
+      "id": "f00cd365-81e0-42de-be01-cd3877b58693",
+      "resource": "https://www.discogs.com/artist/3807247"
+     },
+     "end": null,
+     "source-credit": "Fred Gibson",
+     "attribute-values": {},
+     "attribute-ids": {},
+     "direction": "forward"
+    },
+    {
+     "source-credit": "",
+     "attribute-values": {},
+     "end": null,
+     "url": {
+      "resource": "https://www.discogs.com/artist/8664813",
+      "id": "2f9ea0bc-9ba6-4665-8140-490d9c61a042"
+     },
+     "direction": "forward",
+     "attribute-ids": {},
+     "ended": false,
+     "target-type": "url",
+     "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+     "begin": null,
+     "attributes": [],
+     "type": "discogs",
+     "target-credit": ""
+    },
+    {
+     "ended": false,
+     "target-type": "url",
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "attribute-values": {},
+     "source-credit": "",
+     "url": {
+      "id": "5923fae8-5e56-47eb-a496-a99dc70cb44d",
+      "resource": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe"
+     },
+     "end": null,
+     "direction": "forward",
+     "attribute-ids": {},
+     "type": "free streaming",
+     "target-credit": "",
+     "attributes": [],
+     "begin": null
+    }
+   ],
+   "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+   "area": {
+    "sort-name": "United Kingdom",
+    "name": "United Kingdom",
+    "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+    "disambiguation": "",
+    "type": null,
+    "iso-3166-1-codes": [
+     "GB"
+    ],
+    "type-id": null
+   },
+   "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+   "isnis": [
+    "0000000493795075"
+   ]
+  }
+ },
+ {
+  "url": "https://www.fredagain.com/robots.txt",
+  "status": 200,
+  "body": "#\n# robots.txt\n#\n# This file is to prevent the crawling and indexing of certain parts\n# of your site by web crawlers and spiders run by sites like Yahoo!\n# and Google. By telling these \"robots\" where not to go on your site,"
+ },
+ {
+  "url": "https://www.fredagain.com/",
+  "status": 200,
+  "body": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioct: http://rdfs.org/sioc/types#  skos: http://www.w3.org/2004/02/skos/core#  xsd: http://www.w3.org/2001/XMLSchema# \">\n  <head>\n    <meta charset=\"utf-8\" />\n<meta name=\"description\" content=\"The official website of Fred again..\" />\n<meta name=\"keywords\" content=\"Fred again..\" />"
+ },
+ {
+  "url": "https://musicbrainz.org/ws/2/url?resource=https%3A%2F%2Fopen.spotify.com%2Fartist%2F6BRxQ8cD3eqnrVj6WKDok8&inc=artist-rels&fmt=json",
+  "status": 200,
+  "body": {
+   "resource": "https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8",
+   "id": "64c3064a-fade-459f-87cd-af321e410d30",
+   "relations": [
+    {
+     "target-type": "artist",
+     "direction": "backward",
+     "attribute-values": {},
+     "artist": {
+      "sort-name": "Langley, Ella",
+      "country": "US",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "type": "Person",
+      "disambiguation": "",
+      "id": "b16c0872-31a7-4db9-8569-0e3146fcecfc",
+      "name": "Ella Langley"
+     },
+     "attribute-ids": {},
+     "begin": null,
+     "end": null,
+     "target-credit": "",
+     "source-credit": "",
+     "type": "free streaming",
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "ended": false,
+     "attributes": []
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://musicbrainz.org/ws/2/artist/b16c0872-31a7-4db9-8569-0e3146fcecfc?inc=url-rels&fmt=json",
+  "status": 200,
+  "body": {
+   "isnis": [
+    "0000000509231582"
+   ],
+   "type": "Person",
+   "ipis": [
+    "00887349867",
+    "01188154926"
+   ],
+   "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
+   "name": "Ella Langley",
+   "sort-name": "Langley, Ella",
+   "relations": [
+    {
+     "end": null,
+     "target-type": "url",
+     "direction": "forward",
+     "ended": false,
+     "attribute-values": {},
+     "target-credit": "",
+     "attributes": [],
+     "source-credit": "",
+     "type": "allmusic",
+     "attribute-ids": {},
+     "begin": null,
+     "url": {
+      "id": "fbee5d4d-e074-4f05-8af1-2a7b66cfb31f",
+      "resource": "https://www.allmusic.com/artist/mn0004386202"
+     },
+     "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846"
+    },
+    {
+     "ended": false,
+     "target-type": "url",
+     "end": null,
+     "direction": "forward",
+     "attributes": [],
+     "source-credit": "",
+     "target-credit": "",
+     "attribute-values": {},
+     "type": "bandsintown",
+     "attribute-ids": {},
+     "type-id": "ea45ed3d-2d5e-456e-8c32-94b6f51426e2",
+     "begin": null,
+     "url": {
+      "id": "c17ed29b-7ad0-4d1a-9646-0f6e15faf36d",
+      "resource": "https://www.bandsintown.com/a/14902799"
+     }
+    },
+    {
+     "attribute-ids": {},
+     "type": "discogs",
+     "url": {
+      "resource": "https://www.discogs.com/artist/12852494",
+      "id": "1cc3f153-8477-43f1-b5cb-da30e626e46e"
+     },
+     "begin": null,
+     "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+     "direction": "forward",
+     "end": null,
+     "target-type": "url",
+     "ended": false,
+     "target-credit": "",
+     "attribute-values": {},
+     "attributes": [],
+     "source-credit": ""
+    },
+    {
+     "type": "free streaming",
+     "attribute-ids": {},
+     "begin": null,
+     "url": {
+      "id": "64c3064a-fade-459f-87cd-af321e410d30",
+      "resource": "https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8"
+     },
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "target-type": "url",
+     "end": null,
+     "direction": "forward",
+     "ended": false,
+     "attribute-values": {},
+     "target-credit": "",
+     "attributes": [],
+     "source-credit": ""
+    },
+    {
+     "ended": false,
+     "end": null,
+     "target-type": "url",
+     "direction": "forward",
+     "attributes": [],
+     "source-credit": "",
+     "attribute-values": {},
+     "target-credit": "",
+     "type": "free streaming",
+     "attribute-ids": {},
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "begin": null,
+     "url": {
+      "resource": "https://www.deezer.com/artist/14867123",
+      "id": "984e543b-5668-499d-a32a-854212560b6d"
+     }
+    }
+   ],
+   "end-area": null,
+   "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+   "gender": "Female",
+   "disambiguation": "",
+   "id": "b16c0872-31a7-4db9-8569-0e3146fcecfc",
+   "begin-area": {
+    "type": null,
+    "disambiguation": "",
+    "sort-name": "Montgomery County",
+    "id": "ea6c33bb-3e4d-4789-bf06-5ca7f52dc3f2",
+    "type-id": null,
+    "name": "Montgomery County"
+   },
+   "life-span": {
+    "ended": false,
+    "end": null,
+    "begin": "1999-05-03"
+   },
+   "country": "US",
+   "area": {
+    "id": "2054b43f-446c-45fd-b53e-f8bf23656dd1",
+    "type-id": null,
+    "name": "Montgomery",
+    "sort-name": "Montgomery",
+    "type": null,
+    "disambiguation": ""
+   }
+  }
+ },
+ {
+  "url": "https://www.ellalangley.com/robots.txt",
+  "status": 200,
+  "body": "# As a condition of accessing this website, you agree to abide by the following\n# content signals:\n\n# (a)  If a Content-Signal = yes, you may collect content for the corresponding\n#      use.\n# (b)  If a Content-Signal = no, you may not collect content for the"
+ },
+ {
+  "url": "https://www.ellalangley.com/",
+  "status": 200,
+  "body": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\">\n<script src=\"https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js\"></script>\t\n<title>Ella Langley | Official Website of Ella Langley</title>"
+ },
+ {
+  "url": "https://musicbrainz.org/ws/2/url?resource=https%3A%2F%2Fopen.spotify.com%2Fartist%2F4gzpq5DPGxSnKTe4SA8HAU&inc=artist-rels&fmt=json",
+  "status": 200,
+  "body": {
+   "id": "32a0701e-b889-4db2-99d5-182c5dd0138c",
+   "resource": "https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU",
+   "relations": [
+    {
+     "attribute-values": {},
+     "end": null,
+     "ended": false,
+     "attributes": [],
+     "begin": null,
+     "target-type": "artist",
+     "type": "free streaming",
+     "target-credit": "",
+     "source-credit": "",
+     "direction": "backward",
+     "attribute-ids": {},
+     "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+     "artist": {
+      "type": "Group",
+      "name": "Coldplay",
+      "disambiguation": "",
+      "country": "GB",
+      "sort-name": "Coldplay",
+      "id": "cc197bad-dc9c-440d-a5b5-d52ba2e14234",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://musicbrainz.org/ws/2/artist/cc197bad-dc9c-440d-a5b5-d52ba2e14234?inc=url-rels&fmt=json",
+  "status": 200,
+  "body": {
+   "disambiguation": "",
+   "type": "Group",
+   "area": {
+    "iso-3166-1-codes": [
+     "GB"
+    ],
+    "sort-name": "United Kingdom",
+    "disambiguation": "",
+    "type": null,
+    "name": "United Kingdom",
+    "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+    "type-id": null
+   },
+   "end-area": null,
+   "gender": null,
+   "isnis": [
+    "000000011551394X"
+   ],
+   "sort-name": "Coldplay",
+   "begin-area": {
+    "name": "London",
+    "id": "f03d09b3-39dc-4083-afd6-159e3f0d462f",
+    "disambiguation": "Greater London",
+    "type": null,
+    "sort-name": "London",
+    "type-id": null
+   },
+   "ipis": [],
+   "life-span": {
+    "begin": "1996-09",
+    "end": null,
+    "ended": false
+   },
+   "relations": [
+    {
+     "source-credit": "",
+     "type": "allmusic",
+     "begin": null,
+     "end": null,
+     "target-type": "url",
+     "attribute-ids": {},
+     "attributes": [],
+     "direction": "forward",
+     "ended": false,
+     "attribute-values": {},
+     "url": {
+      "id": "8d6d2056-a60a-48cd-bac8-cb65e1779898",
+      "resource": "https://www.allmusic.com/artist/mn0000775877"
+     },
+     "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
+     "target-credit": ""
+    },
+    {
+     "target-credit": "",
+     "type-id": "ea45ed3d-2d5e-456e-8c32-94b6f51426e2",
+     "attribute-values": {},
+     "url": {
+      "id": "2069364e-4549-4ddb-96e8-75ae69936623",
+      "resource": "https://www.bandsintown.com/a/99"
+     },
+     "direction": "forward",
+     "ended": false,
+     "attributes": [],
+     "target-type": "url",
+     "end": null,
+     "attribute-ids": {},
+     "begin": null,
+     "source-credit": "",
+     "type": "bandsintown"
+    },
+    {
+     "attribute-values": {},
+     "url": {
+      "resource": "https://www.bbc.co.uk/music/artists/cc197bad-dc9c-440d-a5b5-d52ba2e14234",
+      "id": "2f430844-6fbf-4146-9910-520e4156f151"
+     },
+     "direction": "forward",
+     "ended": true,
+     "target-credit": "",
+     "type-id": "d028a975-000c-4525-9333-d3c8425e4b54",
+     "begin": null,
+     "source-credit": "",
+     "type": "BBC Music page",
+     "attributes": [],
+     "target-type": "url",
+     "end": "2020-11-19",
+     "attribute-ids": {}
+    },
+    {
+     "type-id": "eb535226-f8ca-499d-9b18-6a144df4ae6f",
+     "target-credit": "",
+     "ended": false,
+     "direction": "forward",
+     "url": {
+      "resource": "http://coldplay.tumblr.com/",
+      "id": "e71ac1e0-0868-4659-ba96-1bdc17c178c6"
+     },
+     "attribute-values": {},
+     "attribute-ids": {},
+     "end": null,
+     "target-type": "url",
+     "attributes": [],
+     "type": "blog",
+     "source-credit": "",
+     "begin": null
+    },
+    {
+     "attribute-ids": {},
+     "target-type": "url",
+     "end": null,
+     "attributes": [],
+     "type": "discography page",
+     "source-credit": "",
+     "begin": null,
+     "type-id": "4fb0eeec-a6eb-4ae3-ad52-b55765b94e8f",
+     "target-credit": "",
+     "ended": false,
+     "direction": "forward",
+     "url": {
+      "resource": "https://wmg.jp/coldplay/discography/",
+      "id": "d8f613df-713c-4ea0-b162-eec152e084be"
+     },
+     "attribute-values": {}
+    }
+   ],
+   "gender-id": null,
+   "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+   "id": "cc197bad-dc9c-440d-a5b5-d52ba2e14234",
+   "country": "GB",
+   "name": "Coldplay"
+  }
+ },
+ {
+  "url": "http://www.coldplay.com/robots.txt",
+  "status": 200,
+  "body": "User-agent: *\nDisallow: /wp/wp-admin/\nAllow: /wp/wp-admin/admin-ajax.php\n\nSitemap: https://www.coldplay.com/wp-sitemap.xml\n"
+ },
+ {
+  "url": "http://www.coldplay.com/",
+  "status": 200,
+  "body": "<!DOCTYPE html>\n<html class=\"no-js\" lang=\"en\">\n\n<head>\n    \n<!-- OneTrust Cookies Consent Notice start -->"
+ },
+ {
+  "url": "https://www.coldplay.com/tour/",
+  "status": 200,
+  "body": "<!DOCTYPE html>\n<html class=\"no-js\" lang=\"en\">\n    <head>\n        \n<!-- OneTrust Cookies Consent Notice start -->\n<script id=\"onetrustcdn\" src=\"https://cdn.cookielaw.org/scripttemplates/otSDKStub.js\" data-document-language=\"true\" type=\"text/javascript\" charset=\"UTF-8\" data-domain-script=\"5aaaddf4-be7f-48cf-bd94-9ac886f35916\"></script>"
+ },
+ {
+  "url": "https://www.coldplay.com/new-vr-concert-game-pack-and-workouts-announced/",
+  "status": 200,
+  "body": "<!DOCTYPE html>\n<html class=\"no-js\" lang=\"en\">\n    <head>\n        \n<!-- OneTrust Cookies Consent Notice start -->\n<script id=\"onetrustcdn\" src=\"https://cdn.cookielaw.org/scripttemplates/otSDKStub.js\" data-document-language=\"true\" type=\"text/javascript\" charset=\"UTF-8\" data-domain-script=\"5aaaddf4-be7f-48cf-bd94-9ac886f35916\"></script>"
+ },
+ {
+  "url": "https://www.coldplay.com/7th-and-8th-september-wembley-shows-to-be-rescheduled/",
+  "status": 200,
+  "body": "<!DOCTYPE html>\n<html class=\"no-js\" lang=\"en\">\n    <head>\n        \n<!-- OneTrust Cookies Consent Notice start -->\n<script id=\"onetrustcdn\" src=\"https://cdn.cookielaw.org/scripttemplates/otSDKStub.js\" data-document-language=\"true\" type=\"text/javascript\" charset=\"UTF-8\" data-domain-script=\"5aaaddf4-be7f-48cf-bd94-9ac886f35916\"></script>"
+ }
+]

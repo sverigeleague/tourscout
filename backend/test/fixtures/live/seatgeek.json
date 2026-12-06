@@ -1,0 +1,4731 @@
+[
+ {
+  "url": "https://api.seatgeek.com/2/performers?client_id=REDACTED&q=Fontaines+D.C.&per_page=5",
+  "status": 200,
+  "body": {
+   "performers": [
+    {
+     "type": "band",
+     "name": "Fontaines D.C.",
+     "id": 663776,
+     "divisions": null,
+     "links": [],
+     "has_upcoming_events": true,
+     "primary": true,
+     "stats": {
+      "event_count": 25
+     },
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "url": "https://seatgeek.com/fontaines-d-c-tickets",
+     "score": 0.62,
+     "slug": "fontaines-d-c",
+     "home_venue_id": null,
+     "short_name": "Fontaines D.C.",
+     "num_upcoming_events": 25,
+     "colors": null,
+     "genres": [
+      {
+       "id": 457,
+       "name": "Alternative",
+       "slug": "alternative",
+       "primary": true
+      }
+     ],
+     "popularity": 48558,
+     "hidden": false,
+     "location": null,
+     "relative_url": "/fontaines-d-c-tickets",
+     "is_event": false,
+     "ada_dominant_image_color": "#3c4348",
+     "domain_information": []
+    }
+   ],
+   "meta": {
+    "geolocation": null,
+    "total": 1,
+    "took": 0,
+    "page": 1,
+    "per_page": 5
+   }
+  }
+ },
+ {
+  "url": "https://api.seatgeek.com/2/events?client_id=REDACTED&performers.id=663776&per_page=100&page=1&sort=datetime_local.asc",
+  "status": 200,
+  "body": {
+   "events": [
+    {
+     "access_method": null,
+     "announce_date": "2026-10-07T00:00:00",
+     "announcements": {},
+     "conditional": false,
+     "contingent": false,
+     "created_at": "2026-10-07T19:15:54",
+     "date_tbd": false,
+     "datetime_local": "2027-04-22T20:00:00",
+     "datetime_tbd": false,
+     "datetime_utc": "2027-04-23T00:00:00",
+     "tbd_datetime_range_start_utc": null,
+     "tbd_datetime_range_end_utc": null,
+     "description": "",
+     "onsale": null,
+     "enddatetime_utc": "2027-04-23T01:30:00",
+     "sales_end_datetime_utc": "2027-04-23T01:30:00",
+     "expected_experience_end": "2027-04-23T01:30:00",
+     "event_promotion": null,
+     "game_number": 0,
+     "home_game_number": 0,
+     "id": 18658875,
+     "integrated": {
+      "provider_name": "TICKETMASTER",
+      "provider_id": "01006535BB7D169E"
+     },
+     "is_open": false,
+     "is_visible": true,
+     "is_visible_override": "VISIBLE",
+     "links": [
+      {
+       "id": "5119731",
+       "url": "",
+       "provider": "rapidseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "7664776",
+       "url": "",
+       "provider": "vividseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "01006535BB7D169E",
+       "url": "",
+       "provider": "ticketmaster",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      }
+     ],
+     "main_event_id": null,
+     "performers": [
+      {
+       "type": "band",
+       "name": "Fontaines D.C.",
+       "id": 663776,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "primary": true,
+       "stats": {
+        "event_count": 25
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/fontaines-d-c-tickets",
+       "score": 0.62,
+       "slug": "fontaines-d-c",
+       "home_venue_id": null,
+       "short_name": "Fontaines D.C.",
+       "num_upcoming_events": 25,
+       "colors": null,
+       "genres": [
+        {
+         "id": 457,
+         "name": "Alternative",
+         "slug": "alternative",
+         "primary": true
+        }
+       ],
+       "popularity": 48558,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/fontaines-d-c-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#3c4348"
+      },
+      {
+       "type": "band",
+       "name": "Westside Cowboy",
+       "id": 1993285,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "stats": {
+        "event_count": 20
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/westside-cowboy-tickets",
+       "score": 0.61,
+       "slug": "westside-cowboy",
+       "home_venue_id": null,
+       "short_name": "Westside Cowboy",
+       "num_upcoming_events": 20,
+       "colors": null,
+       "popularity": 33269,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/westside-cowboy-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#71242f"
+      }
+     ],
+     "performer_order": [
+      {
+       "id": 663776,
+       "ordinal": 0
+      },
+      {
+       "id": 1993285,
+       "ordinal": 1
+      }
+     ],
+     "playoffs": null,
+     "popularity": 0.7719453471,
+     "relative_url": "/fontaines-d-c-tickets/boston-massachusetts-mgm-music-hall-at-fenway-2027-04-22-8-pm/concert/18658875",
+     "score": 0.6171687285,
+     "season_stage": null,
+     "short_title": "Fontaines D.C. with Westside Cowboy",
+     "stats": {},
+     "status": "normal",
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "ticketmaster": "01006535BB7D169E",
+     "tdc_pv_id": 0,
+     "tdc_pvo_id": 0,
+     "time_tbd": false,
+     "title": "Fontaines D.C. with Westside Cowboy",
+     "url": "https://seatgeek.com/fontaines-d-c-tickets/boston-massachusetts-mgm-music-hall-at-fenway-2027-04-22-8-pm/concert/18658875",
+     "venue": {
+      "id": 520094,
+      "name": "MGM Music Hall at Fenway",
+      "name_v2": "MGM Music Hall at Fenway",
+      "postal_code": "02215",
+      "timezone": "America/New_York",
+      "score": 0.78,
+      "popularity": 48707,
+      "address": "4 Lansdowne Street",
+      "country": "US",
+      "city": "Boston",
+      "state": "MA",
+      "slug": "mgm-music-hall-at-fenway",
+      "metro_code": 506,
+      "capacity": 0,
+      "hidden": false,
+      "links": [],
+      "passes": [
+       {
+        "pass_type": "PARKING",
+        "name": "MGM Music Hall at Fenway Parking",
+        "url": "https://seatgeek.com/venues/mgm-music-hall-at-fenway/parking",
+        "relative_url": "/venues/mgm-music-hall-at-fenway/parking",
+        "stats": {
+         "event_count": 49
+        }
+       }
+      ],
+      "extended_address": "Boston, MA 02215",
+      "display_location": "Boston, MA",
+      "access_method": null,
+      "location": {
+       "lat": 42.3469,
+       "lon": -71.0946
+      },
+      "has_upcoming_events": true,
+      "num_upcoming_events": 49,
+      "url": "https://seatgeek.com/venues/mgm-music-hall-at-fenway/tickets",
+      "relative_url": "/venues/mgm-music-hall-at-fenway/tickets",
+      "marquee_city": null,
+      "sg_market_area": 6
+     },
+     "visible_at": "2026-11-26T07:03:47Z",
+     "visible_until_utc": "2027-04-23T01:30:00",
+     "open_domain_id": "",
+     "open_id": "",
+     "event_group_ids": [
+      9348
+     ],
+     "type": "concert",
+     "themes": [],
+     "domain_information": []
+    },
+    {
+     "access_method": null,
+     "announce_date": "2026-10-02T00:00:00",
+     "announcements": {},
+     "conditional": false,
+     "contingent": false,
+     "created_at": "2026-10-02T19:30:09",
+     "date_tbd": false,
+     "datetime_local": "2027-04-23T20:00:00",
+     "datetime_tbd": false,
+     "datetime_utc": "2027-04-24T00:00:00",
+     "tbd_datetime_range_start_utc": null,
+     "tbd_datetime_range_end_utc": null,
+     "description": "",
+     "onsale": null,
+     "enddatetime_utc": "2027-04-24T01:30:00",
+     "sales_end_datetime_utc": "2027-04-24T01:30:00",
+     "expected_experience_end": "2027-04-24T01:30:00",
+     "event_promotion": null,
+     "game_number": 0,
+     "home_game_number": 0,
+     "id": 18642818,
+     "integrated": {
+      "provider_name": "TICKETMASTER",
+      "provider_id": "01006535BB8316A8"
+     },
+     "is_open": false,
+     "is_visible": true,
+     "is_visible_override": "VISIBLE",
+     "links": [
+      {
+       "id": "5100403",
+       "url": "",
+       "provider": "rapidseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "7645388",
+       "url": "",
+       "provider": "vividseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "01006535BB8316A8",
+       "url": "",
+       "provider": "ticketmaster",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      }
+     ],
+     "main_event_id": null,
+     "performers": [
+      {
+       "type": "band",
+       "name": "Fontaines D.C.",
+       "id": 663776,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "primary": true,
+       "stats": {
+        "event_count": 25
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/fontaines-d-c-tickets",
+       "score": 0.62,
+       "slug": "fontaines-d-c",
+       "home_venue_id": null,
+       "short_name": "Fontaines D.C.",
+       "num_upcoming_events": 25,
+       "colors": null,
+       "genres": [
+        {
+         "id": 457,
+         "name": "Alternative",
+         "slug": "alternative",
+         "primary": true
+        }
+       ],
+       "popularity": 48558,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/fontaines-d-c-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#3c4348"
+      },
+      {
+       "type": "band",
+       "name": "Westside Cowboy",
+       "id": 1993285,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "stats": {
+        "event_count": 20
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/westside-cowboy-tickets",
+       "score": 0.61,
+       "slug": "westside-cowboy",
+       "home_venue_id": null,
+       "short_name": "Westside Cowboy",
+       "num_upcoming_events": 20,
+       "colors": null,
+       "popularity": 33269,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/westside-cowboy-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#71242f"
+      }
+     ],
+     "performer_order": [
+      {
+       "id": 663776,
+       "ordinal": 0
+      },
+      {
+       "id": 1993285,
+       "ordinal": 1
+      }
+     ],
+     "playoffs": null,
+     "popularity": 0.7813801309,
+     "relative_url": "/fontaines-d-c-tickets/boston-massachusetts-mgm-music-hall-at-fenway-2027-04-23-8-pm/concert/18642818",
+     "score": 0.6251737661,
+     "season_stage": null,
+     "short_title": "Fontaines D.C. with Westside Cowboy",
+     "stats": {},
+     "status": "normal",
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "ticketmaster": "01006535BB8316A8",
+     "tdc_pv_id": 0,
+     "tdc_pvo_id": 0,
+     "time_tbd": false,
+     "title": "Fontaines D.C. with Westside Cowboy",
+     "url": "https://seatgeek.com/fontaines-d-c-tickets/boston-massachusetts-mgm-music-hall-at-fenway-2027-04-23-8-pm/concert/18642818",
+     "venue": {
+      "id": 520094,
+      "name": "MGM Music Hall at Fenway",
+      "name_v2": "MGM Music Hall at Fenway",
+      "postal_code": "02215",
+      "timezone": "America/New_York",
+      "score": 0.78,
+      "popularity": 48707,
+      "address": "4 Lansdowne Street",
+      "country": "US",
+      "city": "Boston",
+      "state": "MA",
+      "slug": "mgm-music-hall-at-fenway",
+      "metro_code": 506,
+      "capacity": 0,
+      "hidden": false,
+      "links": [],
+      "passes": [
+       {
+        "pass_type": "PARKING",
+        "name": "MGM Music Hall at Fenway Parking",
+        "url": "https://seatgeek.com/venues/mgm-music-hall-at-fenway/parking",
+        "relative_url": "/venues/mgm-music-hall-at-fenway/parking",
+        "stats": {
+         "event_count": 49
+        }
+       }
+      ],
+      "extended_address": "Boston, MA 02215",
+      "display_location": "Boston, MA",
+      "access_method": null,
+      "location": {
+       "lat": 42.3469,
+       "lon": -71.0946
+      },
+      "has_upcoming_events": true,
+      "num_upcoming_events": 49,
+      "url": "https://seatgeek.com/venues/mgm-music-hall-at-fenway/tickets",
+      "relative_url": "/venues/mgm-music-hall-at-fenway/tickets",
+      "marquee_city": null,
+      "sg_market_area": 6
+     },
+     "visible_at": "2026-11-26T07:03:47Z",
+     "visible_until_utc": "2027-04-24T01:30:00",
+     "open_domain_id": "",
+     "open_id": "",
+     "event_group_ids": [
+      9348
+     ],
+     "type": "concert",
+     "themes": [],
+     "domain_information": []
+    },
+    {
+     "access_method": null,
+     "announce_date": "2026-10-02T00:00:00",
+     "announcements": {},
+     "conditional": false,
+     "contingent": false,
+     "created_at": "2026-10-02T19:30:09",
+     "date_tbd": false,
+     "datetime_local": "2027-04-24T19:00:00",
+     "datetime_tbd": false,
+     "datetime_utc": "2027-04-24T23:00:00",
+     "tbd_datetime_range_start_utc": null,
+     "tbd_datetime_range_end_utc": null,
+     "description": "",
+     "onsale": null,
+     "enddatetime_utc": "2027-04-25T00:30:00",
+     "sales_end_datetime_utc": "2027-04-25T00:30:00",
+     "expected_experience_end": "2027-04-25T00:30:00",
+     "event_promotion": null,
+     "game_number": 0,
+     "home_game_number": 0,
+     "id": 18642821,
+     "integrated": {
+      "provider_name": "TICKETMASTER",
+      "provider_id": "0200653CE1FB18A5"
+     },
+     "is_open": false,
+     "is_visible": true,
+     "is_visible_override": "VISIBLE",
+     "links": [
+      {
+       "id": "5100368",
+       "url": "",
+       "provider": "rapidseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "7645353",
+       "url": "",
+       "provider": "vividseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "0200653CE1FB18A5",
+       "url": "",
+       "provider": "ticketmaster",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      }
+     ],
+     "main_event_id": null,
+     "performers": [
+      {
+       "type": "band",
+       "name": "Fontaines D.C.",
+       "id": 663776,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "primary": true,
+       "stats": {
+        "event_count": 25
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/fontaines-d-c-tickets",
+       "score": 0.62,
+       "slug": "fontaines-d-c",
+       "home_venue_id": null,
+       "short_name": "Fontaines D.C.",
+       "num_upcoming_events": 25,
+       "colors": null,
+       "genres": [
+        {
+         "id": 457,
+         "name": "Alternative",
+         "slug": "alternative",
+         "primary": true
+        }
+       ],
+       "popularity": 48558,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/fontaines-d-c-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#3c4348"
+      },
+      {
+       "type": "band",
+       "name": "Westside Cowboy",
+       "id": 1993285,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "stats": {
+        "event_count": 20
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/westside-cowboy-tickets",
+       "score": 0.61,
+       "slug": "westside-cowboy",
+       "home_venue_id": null,
+       "short_name": "Westside Cowboy",
+       "num_upcoming_events": 20,
+       "colors": null,
+       "popularity": 33269,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/westside-cowboy-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#71242f"
+      }
+     ],
+     "performer_order": [
+      {
+       "id": 663776,
+       "ordinal": 0
+      },
+      {
+       "id": 1993285,
+       "ordinal": 1
+      }
+     ],
+     "playoffs": null,
+     "popularity": 0.7816900112,
+     "relative_url": "/fontaines-d-c-tickets/philadelphia-pennsylvania-skyline-stage-at-the-mann-2027-04-24-7-pm/concert/18642821",
+     "score": 0.6283868303,
+     "season_stage": null,
+     "short_title": "Fontaines D.C. with Westside Cowboy",
+     "stats": {},
+     "status": "normal",
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "ticketmaster": "0200653CE1FB18A5",
+     "tdc_pv_id": 0,
+     "tdc_pvo_id": 0,
+     "time_tbd": false,
+     "title": "Fontaines D.C. with Westside Cowboy",
+     "url": "https://seatgeek.com/fontaines-d-c-tickets/philadelphia-pennsylvania-skyline-stage-at-the-mann-2027-04-24-7-pm/concert/18642821",
+     "venue": {
+      "id": 519999,
+      "name": "Skyline Stage at the Mann",
+      "name_v2": "Skyline Stage at the Mann",
+      "postal_code": "19131",
+      "timezone": "America/New_York",
+      "score": 0.65,
+      "popularity": 4308,
+      "address": "5201 Parkside Avenue",
+      "country": "US",
+      "city": "Philadelphia",
+      "state": "PA",
+      "slug": "skyline-stage-at-the-mann",
+      "metro_code": 504,
+      "capacity": 0,
+      "hidden": false,
+      "links": [],
+      "passes": [
+       {
+        "pass_type": "PARKING",
+        "name": "Skyline Stage at the Mann Parking",
+        "url": "https://seatgeek.com/venues/skyline-stage-at-the-mann/parking",
+        "relative_url": "/venues/skyline-stage-at-the-mann/parking",
+        "stats": {
+         "event_count": 3
+        }
+       }
+      ],
+      "extended_address": "Philadelphia, PA 19131",
+      "display_location": "Philadelphia, PA",
+      "access_method": null,
+      "location": {
+       "lat": 39.9851,
+       "lon": -75.2225
+      },
+      "has_upcoming_events": true,
+      "num_upcoming_events": 3,
+      "url": "https://seatgeek.com/venues/skyline-stage-at-the-mann/tickets",
+      "relative_url": "/venues/skyline-stage-at-the-mann/tickets",
+      "marquee_city": null,
+      "sg_market_area": 8
+     },
+     "visible_at": "2026-11-26T07:03:53Z",
+     "visible_until_utc": "2027-04-25T00:30:00",
+     "open_domain_id": "",
+     "open_id": "",
+     "event_group_ids": [
+      9348
+     ],
+     "type": "concert",
+     "themes": [],
+     "domain_information": []
+    },
+    {
+     "access_method": null,
+     "announce_date": "2026-10-02T00:00:00",
+     "announcements": {},
+     "conditional": false,
+     "contingent": false,
+     "created_at": "2026-10-02T19:30:09",
+     "date_tbd": false,
+     "datetime_local": "2027-04-27T20:00:00",
+     "datetime_tbd": false,
+     "datetime_utc": "2027-04-28T00:00:00",
+     "tbd_datetime_range_start_utc": null,
+     "tbd_datetime_range_end_utc": null,
+     "description": "",
+     "onsale": null,
+     "enddatetime_utc": "2027-04-28T01:30:00",
+     "sales_end_datetime_utc": "2027-04-28T01:30:00",
+     "expected_experience_end": "2027-04-28T01:30:00",
+     "event_promotion": null,
+     "game_number": 0,
+     "home_game_number": 0,
+     "id": 18642819,
+     "integrated": {
+      "provider_name": "TICKETMASTER",
+      "provider_id": "0800653CE7F57F4D"
+     },
+     "is_open": false,
+     "is_visible": true,
+     "is_visible_override": "VISIBLE",
+     "links": [
+      {
+       "id": "162260877",
+       "url": "",
+       "provider": "stubhub",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "5100405",
+       "url": "",
+       "provider": "rapidseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "7645390",
+       "url": "",
+       "provider": "vividseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "0800653CE7F57F4D",
+       "url": "",
+       "provider": "ticketmaster",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      }
+     ],
+     "main_event_id": null,
+     "performers": [
+      {
+       "type": "band",
+       "name": "Fontaines D.C.",
+       "id": 663776,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "primary": true,
+       "stats": {
+        "event_count": 25
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/fontaines-d-c-tickets",
+       "score": 0.62,
+       "slug": "fontaines-d-c",
+       "home_venue_id": null,
+       "short_name": "Fontaines D.C.",
+       "num_upcoming_events": 25,
+       "colors": null,
+       "genres": [
+        {
+         "id": 457,
+         "name": "Alternative",
+         "slug": "alternative",
+         "primary": true
+        }
+       ],
+       "popularity": 48558,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/fontaines-d-c-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#3c4348"
+      },
+      {
+       "type": "band",
+       "name": "Westside Cowboy",
+       "id": 1993285,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "stats": {
+        "event_count": 20
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/westside-cowboy-tickets",
+       "score": 0.61,
+       "slug": "westside-cowboy",
+       "home_venue_id": null,
+       "short_name": "Westside Cowboy",
+       "num_upcoming_events": 20,
+       "colors": null,
+       "popularity": 33269,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/westside-cowboy-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#71242f"
+      }
+     ],
+     "performer_order": [
+      {
+       "id": 663776,
+       "ordinal": 0
+      },
+      {
+       "id": 1993285,
+       "ordinal": 1
+      }
+     ],
+     "playoffs": null,
+     "popularity": 0.7652560722,
+     "relative_url": "/fontaines-d-c-tickets/detroit-michigan-fox-theatre-detroit-2027-04-27-8-pm/concert/18642819",
+     "score": 0.5843672843,
+     "season_stage": null,
+     "short_title": "Fontaines D.C. with Westside Cowboy",
+     "stats": {},
+     "status": "normal",
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "ticketmaster": "0800653CE7F57F4D",
+     "tdc_pv_id": 0,
+     "tdc_pvo_id": 0,
+     "time_tbd": false,
+     "title": "Fontaines D.C. with Westside Cowboy",
+     "url": "https://seatgeek.com/fontaines-d-c-tickets/detroit-michigan-fox-theatre-detroit-2027-04-27-8-pm/concert/18642819",
+     "venue": {
+      "id": 1195,
+      "name": "Fox Theatre Detroit",
+      "name_v2": "Fox Theatre Detroit",
+      "postal_code": "48201",
+      "timezone": "America/Detroit",
+      "score": 0.73,
+      "popularity": 27927,
+      "address": "2211 Woodward Ave",
+      "country": "US",
+      "city": "Detroit",
+      "state": "MI",
+      "slug": "fox-theatre-detroit",
+      "metro_code": 505,
+      "capacity": 0,
+      "hidden": false,
+      "links": [],
+      "passes": [
+       {
+        "pass_type": "PARKING",
+        "name": "Fox Theatre Detroit Parking",
+        "url": "https://seatgeek.com/venues/fox-theatre-detroit/parking",
+        "relative_url": "/venues/fox-theatre-detroit/parking",
+        "stats": {
+         "event_count": 70
+        }
+       }
+      ],
+      "extended_address": "Detroit, MI 48201",
+      "display_location": "Detroit, MI",
+      "access_method": null,
+      "location": {
+       "lat": 42.3387,
+       "lon": -83.0524
+      },
+      "has_upcoming_events": true,
+      "num_upcoming_events": 69,
+      "url": "https://seatgeek.com/venues/fox-theatre-detroit/tickets",
+      "relative_url": "/venues/fox-theatre-detroit/tickets",
+      "marquee_city": null,
+      "sg_market_area": 14
+     },
+     "visible_at": "2026-11-26T06:04:38Z",
+     "visible_until_utc": "2027-04-28T01:30:00",
+     "open_domain_id": "",
+     "open_id": "",
+     "event_group_ids": [
+      9348
+     ],
+     "type": "concert",
+     "themes": [],
+     "domain_information": []
+    },
+    {
+     "access_method": null,
+     "announce_date": "2026-10-02T00:00:00",
+     "announcements": {},
+     "conditional": false,
+     "contingent": false,
+     "created_at": "2026-10-02T19:30:09",
+     "date_tbd": false,
+     "datetime_local": "2027-04-28T19:00:00",
+     "datetime_tbd": false,
+     "datetime_utc": "2027-04-29T00:00:00",
+     "tbd_datetime_range_start_utc": null,
+     "tbd_datetime_range_end_utc": null,
+     "description": "",
+     "onsale": null,
+     "enddatetime_utc": "2027-04-29T01:30:00",
+     "sales_end_datetime_utc": "2027-04-29T01:30:00",
+     "expected_experience_end": "2027-04-29T01:30:00",
+     "event_promotion": null,
+     "game_number": 0,
+     "home_game_number": 0,
+     "id": 18642820,
+     "integrated": {
+      "provider_name": "TICKETMASTER",
+      "provider_id": "0400654194E26A91"
+     },
+     "is_open": false,
+     "is_visible": true,
+     "is_visible_override": "VISIBLE",
+     "links": [
+      {
+       "id": "162259562",
+       "url": "",
+       "provider": "stubhub",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "5100407",
+       "url": "",
+       "provider": "rapidseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "0400654194E26A91",
+       "url": "",
+       "provider": "ticketmaster",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      }
+     ],
+     "main_event_id": null,
+     "performers": [
+      {
+       "type": "band",
+       "name": "Fontaines D.C.",
+       "id": 663776,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "primary": true,
+       "stats": {
+        "event_count": 25
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/fontaines-d-c-tickets",
+       "score": 0.62,
+       "slug": "fontaines-d-c",
+       "home_venue_id": null,
+       "short_name": "Fontaines D.C.",
+       "num_upcoming_events": 25,
+       "colors": null,
+       "genres": [
+        {
+         "id": 457,
+         "name": "Alternative",
+         "slug": "alternative",
+         "primary": true
+        }
+       ],
+       "popularity": 48558,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/fontaines-d-c-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#3c4348"
+      },
+      {
+       "type": "band",
+       "name": "Westside Cowboy",
+       "id": 1993285,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "stats": {
+        "event_count": 20
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/westside-cowboy-tickets",
+       "score": 0.61,
+       "slug": "westside-cowboy",
+       "home_venue_id": null,
+       "short_name": "Westside Cowboy",
+       "num_upcoming_events": 20,
+       "colors": null,
+       "popularity": 33269,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/westside-cowboy-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#71242f"
+      }
+     ],
+     "performer_order": [
+      {
+       "id": 663776,
+       "ordinal": 0
+      },
+      {
+       "id": 1993285,
+       "ordinal": 1
+      }
+     ],
+     "playoffs": null,
+     "popularity": 0.7867991451,
+     "relative_url": "/fontaines-d-c-tickets/chicago-illinois-the-salt-shed-outdoors-2027-04-28-7-pm/concert/18642820",
+     "score": 0.6406213544,
+     "season_stage": null,
+     "short_title": "Fontaines D.C. with Westside Cowboy",
+     "stats": {},
+     "status": "normal",
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "ticketmaster": "0400654194E26A91",
+     "tdc_pv_id": 0,
+     "tdc_pvo_id": 0,
+     "time_tbd": false,
+     "title": "Fontaines D.C. with Westside Cowboy",
+     "url": "https://seatgeek.com/fontaines-d-c-tickets/chicago-illinois-the-salt-shed-outdoors-2027-04-28-7-pm/concert/18642820",
+     "venue": {
+      "id": 522346,
+      "name": "The Salt Shed - Outdoors",
+      "name_v2": "The Salt Shed - Outdoors",
+      "postal_code": "60642",
+      "timezone": "America/Chicago",
+      "score": 0.73,
+      "popularity": 8608,
+      "address": "1357 N Elston Ave",
+      "country": "US",
+      "city": "Chicago",
+      "state": "IL",
+      "slug": "the-salt-shed-outdoors",
+      "metro_code": 602,
+      "capacity": 0,
+      "hidden": false,
+      "links": [],
+      "passes": [
+       {
+        "pass_type": "PARKING",
+        "name": "The Salt Shed - Outdoors Parking",
+        "url": "https://seatgeek.com/venues/the-salt-shed-outdoors/parking",
+        "relative_url": "/venues/the-salt-shed-outdoors/parking",
+        "stats": {
+         "event_count": 8
+        }
+       }
+      ],
+      "extended_address": "Chicago, IL 60642",
+      "display_location": "Chicago, IL",
+      "access_method": null,
+      "location": {
+       "lat": 41.9065,
+       "lon": -87.6594
+      },
+      "has_upcoming_events": true,
+      "num_upcoming_events": 11,
+      "url": "https://seatgeek.com/venues/the-salt-shed-outdoors/tickets",
+      "relative_url": "/venues/the-salt-shed-outdoors/tickets",
+      "marquee_city": null,
+      "sg_market_area": 4
+     },
+     "visible_at": "2026-11-26T07:05:37Z",
+     "visible_until_utc": "2027-04-29T01:30:00",
+     "open_domain_id": "",
+     "open_id": "",
+     "event_group_ids": [
+      9348
+     ],
+     "type": "concert",
+     "themes": [],
+     "domain_information": []
+    }
+   ],
+   "meta": {
+    "geolocation": null,
+    "total": 25,
+    "took": 0,
+    "page": 1,
+    "per_page": 100
+   }
+  }
+ },
+ {
+  "url": "https://api.seatgeek.com/2/performers?client_id=REDACTED&q=Arctic+Monkeys&per_page=5",
+  "status": 200,
+  "body": {
+   "performers": [
+    {
+     "type": "band",
+     "name": "Arctic Monkeys",
+     "id": 217,
+     "divisions": null,
+     "links": [],
+     "has_upcoming_events": false,
+     "primary": true,
+     "stats": {
+      "event_count": 0
+     },
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "url": "https://seatgeek.com/arctic-monkeys-tickets",
+     "score": 0,
+     "slug": "arctic-monkeys",
+     "home_venue_id": null,
+     "short_name": "Arctic Monkeys",
+     "num_upcoming_events": 0,
+     "colors": null,
+     "genres": [
+      {
+       "id": 458,
+       "name": "Indie",
+       "slug": "indie",
+       "primary": true
+      },
+      {
+       "id": 452,
+       "name": "Pop",
+       "slug": "pop",
+       "primary": false
+      },
+      {
+       "id": 456,
+       "name": "Rock",
+       "slug": "rock",
+       "primary": false
+      },
+      {
+       "id": 457,
+       "name": "Alternative",
+       "slug": "alternative",
+       "primary": false
+      }
+     ],
+     "popularity": 0,
+     "hidden": false,
+     "location": null,
+     "relative_url": "/arctic-monkeys-tickets",
+     "is_event": false,
+     "ada_dominant_image_color": "#0d100f",
+     "domain_information": []
+    }
+   ],
+   "meta": {
+    "geolocation": null,
+    "total": 1,
+    "took": 0,
+    "page": 1,
+    "per_page": 5
+   }
+  }
+ },
+ {
+  "url": "https://api.seatgeek.com/2/events?client_id=REDACTED&performers.id=217&per_page=100&page=1&sort=datetime_local.asc",
+  "status": 200,
+  "body": {
+   "events": [],
+   "meta": {
+    "geolocation": null,
+    "total": 0,
+    "took": 0,
+    "page": 1,
+    "per_page": 100
+   }
+  }
+ },
+ {
+  "url": "https://api.seatgeek.com/2/performers?client_id=REDACTED&q=Sam+Fender&per_page=5",
+  "status": 200,
+  "body": {
+   "performers": [
+    {
+     "type": "band",
+     "name": "Sam Fender",
+     "id": 700907,
+     "divisions": null,
+     "links": [],
+     "has_upcoming_events": true,
+     "primary": true,
+     "stats": {
+      "event_count": 11
+     },
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "url": "https://seatgeek.com/sam-fender-tickets",
+     "score": 0.58,
+     "slug": "sam-fender",
+     "home_venue_id": null,
+     "short_name": "Sam Fender",
+     "num_upcoming_events": 11,
+     "colors": null,
+     "popularity": 9231,
+     "hidden": false,
+     "location": null,
+     "relative_url": "/sam-fender-tickets",
+     "is_event": false,
+     "ada_dominant_image_color": "#363d46",
+     "domain_information": []
+    }
+   ],
+   "meta": {
+    "geolocation": null,
+    "total": 1,
+    "took": 0,
+    "page": 1,
+    "per_page": 5
+   }
+  }
+ },
+ {
+  "url": "https://api.seatgeek.com/2/events?client_id=REDACTED&performers.id=700907&per_page=100&page=1&sort=datetime_local.asc",
+  "status": 200,
+  "body": {
+   "events": [
+    {
+     "access_method": null,
+     "announce_date": "2026-11-19T00:00:00",
+     "announcements": {},
+     "conditional": false,
+     "contingent": false,
+     "created_at": "2026-11-19T12:43:17",
+     "date_tbd": false,
+     "datetime_local": "2026-12-13T19:30:00",
+     "datetime_tbd": false,
+     "datetime_utc": "2026-12-14T02:30:00",
+     "tbd_datetime_range_start_utc": null,
+     "tbd_datetime_range_end_utc": null,
+     "description": "",
+     "onsale": null,
+     "enddatetime_utc": "2026-12-14T04:00:00",
+     "sales_end_datetime_utc": "2026-12-14T04:00:00",
+     "expected_experience_end": "2026-12-14T04:00:00",
+     "event_promotion": null,
+     "game_number": 0,
+     "home_game_number": 0,
+     "id": 18805764,
+     "integrated": null,
+     "is_open": false,
+     "is_visible": true,
+     "is_visible_override": "UNSET",
+     "links": [
+      {
+       "id": "162414387",
+       "url": "",
+       "provider": "stubhub",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "5337332",
+       "url": "",
+       "provider": "rapidseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "7883078",
+       "url": "",
+       "provider": "vividseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      }
+     ],
+     "main_event_id": null,
+     "performers": [
+      {
+       "type": "band",
+       "name": "Sam Fender",
+       "id": 700907,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "primary": true,
+       "stats": {
+        "event_count": 11
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/sam-fender-tickets",
+       "score": 0.58,
+       "slug": "sam-fender",
+       "home_venue_id": null,
+       "short_name": "Sam Fender",
+       "num_upcoming_events": 11,
+       "colors": null,
+       "popularity": 9231,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/sam-fender-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#363d46"
+      }
+     ],
+     "performer_order": [
+      {
+       "id": 700907,
+       "ordinal": 0
+      }
+     ],
+     "playoffs": null,
+     "popularity": 0.6671245739,
+     "relative_url": "/sam-fender-tickets/santa-fe-new-mexico-santa-fe-convention-center-2026-12-13-7-30-pm/concert/18805764",
+     "score": 0.4320284444,
+     "season_stage": null,
+     "short_title": "Sam Fender",
+     "stats": {},
+     "status": "normal",
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "ticketmaster": null,
+     "tdc_pv_id": 0,
+     "tdc_pvo_id": 0,
+     "time_tbd": false,
+     "title": "Sam Fender",
+     "url": "https://seatgeek.com/sam-fender-tickets/santa-fe-new-mexico-santa-fe-convention-center-2026-12-13-7-30-pm/concert/18805764",
+     "venue": {
+      "id": 4281,
+      "name": "Santa Fe Convention Center",
+      "name_v2": "Santa Fe Convention Center",
+      "postal_code": "87501",
+      "timezone": "America/Denver",
+      "score": 0.35,
+      "popularity": 459,
+      "address": "201 W. Marcy",
+      "country": "US",
+      "city": "Santa Fe",
+      "state": "NM",
+      "slug": "santa-fe-convention-center",
+      "metro_code": 790,
+      "capacity": 0,
+      "hidden": false,
+      "links": [],
+      "passes": [],
+      "extended_address": "Santa Fe, NM 87501",
+      "display_location": "Santa Fe, NM",
+      "access_method": null,
+      "location": {
+       "lat": 35.6901,
+       "lon": -105.94
+      },
+      "has_upcoming_events": true,
+      "num_upcoming_events": 2,
+      "url": "https://seatgeek.com/venues/santa-fe-convention-center/tickets",
+      "relative_url": "/venues/santa-fe-convention-center/tickets",
+      "marquee_city": null,
+      "sg_market_area": 42
+     },
+     "visible_at": "2026-11-26T06:28:32Z",
+     "visible_until_utc": "2026-12-14T04:00:00",
+     "open_domain_id": "",
+     "open_id": "",
+     "event_group_ids": [],
+     "type": "concert",
+     "themes": [],
+     "domain_information": []
+    },
+    {
+     "access_method": null,
+     "announce_date": "2026-11-12T00:00:00",
+     "announcements": {},
+     "conditional": false,
+     "contingent": false,
+     "created_at": "2026-11-12T17:23:46",
+     "date_tbd": false,
+     "datetime_local": "2027-04-20T20:00:00",
+     "datetime_tbd": false,
+     "datetime_utc": "2027-04-21T00:00:00",
+     "tbd_datetime_range_start_utc": null,
+     "tbd_datetime_range_end_utc": null,
+     "description": "",
+     "onsale": null,
+     "enddatetime_utc": "2027-04-21T01:30:00",
+     "sales_end_datetime_utc": "2027-04-21T01:30:00",
+     "expected_experience_end": "2027-04-21T01:30:00",
+     "event_promotion": null,
+     "game_number": 0,
+     "home_game_number": 0,
+     "id": 18760793,
+     "integrated": {
+      "provider_name": "TICKETMASTER",
+      "provider_id": "0100656601C51D70"
+     },
+     "is_open": false,
+     "is_visible": true,
+     "is_visible_override": "VISIBLE",
+     "links": [
+      {
+       "id": "162577565",
+       "url": "",
+       "provider": "stubhub",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "5317569",
+       "url": "",
+       "provider": "rapidseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "7863244",
+       "url": "",
+       "provider": "vividseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "0100656601C51D70",
+       "url": "",
+       "provider": "ticketmaster",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      }
+     ],
+     "main_event_id": null,
+     "performers": [
+      {
+       "type": "band",
+       "name": "Sam Fender",
+       "id": 700907,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "primary": true,
+       "stats": {
+        "event_count": 11
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/sam-fender-tickets",
+       "score": 0.58,
+       "slug": "sam-fender",
+       "home_venue_id": null,
+       "short_name": "Sam Fender",
+       "num_upcoming_events": 11,
+       "colors": null,
+       "popularity": 9231,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/sam-fender-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#363d46"
+      }
+     ],
+     "performer_order": [
+      {
+       "id": 700907,
+       "ordinal": 0
+      }
+     ],
+     "playoffs": null,
+     "popularity": 0.7543812099,
+     "relative_url": "/sam-fender-tickets/boston-massachusetts-mgm-music-hall-at-fenway-2027-04-20-8-pm/concert/18760793",
+     "score": 0.5757467586,
+     "season_stage": null,
+     "short_title": "Sam Fender",
+     "stats": {},
+     "status": "normal",
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "ticketmaster": "0100656601C51D70",
+     "tdc_pv_id": 0,
+     "tdc_pvo_id": 0,
+     "time_tbd": false,
+     "title": "Sam Fender",
+     "url": "https://seatgeek.com/sam-fender-tickets/boston-massachusetts-mgm-music-hall-at-fenway-2027-04-20-8-pm/concert/18760793",
+     "venue": {
+      "id": 520094,
+      "name": "MGM Music Hall at Fenway",
+      "name_v2": "MGM Music Hall at Fenway",
+      "postal_code": "02215",
+      "timezone": "America/New_York",
+      "score": 0.78,
+      "popularity": 48707,
+      "address": "4 Lansdowne Street",
+      "country": "US",
+      "city": "Boston",
+      "state": "MA",
+      "slug": "mgm-music-hall-at-fenway",
+      "metro_code": 506,
+      "capacity": 0,
+      "hidden": false,
+      "links": [],
+      "passes": [
+       {
+        "pass_type": "PARKING",
+        "name": "MGM Music Hall at Fenway Parking",
+        "url": "https://seatgeek.com/venues/mgm-music-hall-at-fenway/parking",
+        "relative_url": "/venues/mgm-music-hall-at-fenway/parking",
+        "stats": {
+         "event_count": 49
+        }
+       }
+      ],
+      "extended_address": "Boston, MA 02215",
+      "display_location": "Boston, MA",
+      "access_method": null,
+      "location": {
+       "lat": 42.3469,
+       "lon": -71.0946
+      },
+      "has_upcoming_events": true,
+      "num_upcoming_events": 49,
+      "url": "https://seatgeek.com/venues/mgm-music-hall-at-fenway/tickets",
+      "relative_url": "/venues/mgm-music-hall-at-fenway/tickets",
+      "marquee_city": null,
+      "sg_market_area": 6
+     },
+     "visible_at": "2026-11-26T07:03:47Z",
+     "visible_until_utc": "2027-04-21T01:30:00",
+     "open_domain_id": "",
+     "open_id": "",
+     "event_group_ids": [
+      11761
+     ],
+     "type": "concert",
+     "themes": [],
+     "domain_information": []
+    },
+    {
+     "access_method": null,
+     "announce_date": "2026-11-19T00:00:00",
+     "announcements": {},
+     "conditional": false,
+     "contingent": false,
+     "created_at": "2026-11-21T12:17:05",
+     "date_tbd": false,
+     "datetime_local": "2027-04-21T20:00:00",
+     "datetime_tbd": false,
+     "datetime_utc": "2027-04-22T00:00:00",
+     "tbd_datetime_range_start_utc": null,
+     "tbd_datetime_range_end_utc": null,
+     "description": "",
+     "onsale": null,
+     "enddatetime_utc": "2027-04-22T01:30:00",
+     "sales_end_datetime_utc": "2027-04-22T01:30:00",
+     "expected_experience_end": "2027-04-22T01:30:00",
+     "event_promotion": null,
+     "game_number": 0,
+     "home_game_number": 0,
+     "id": 18858223,
+     "integrated": null,
+     "is_open": false,
+     "is_visible": true,
+     "is_visible_override": "UNSET",
+     "links": [
+      {
+       "id": "5342589",
+       "url": "",
+       "provider": "rapidseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "7888289",
+       "url": "",
+       "provider": "vividseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      }
+     ],
+     "main_event_id": null,
+     "performers": [
+      {
+       "type": "band",
+       "name": "Sam Fender",
+       "id": 700907,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "primary": true,
+       "stats": {
+        "event_count": 11
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/sam-fender-tickets",
+       "score": 0.58,
+       "slug": "sam-fender",
+       "home_venue_id": null,
+       "short_name": "Sam Fender",
+       "num_upcoming_events": 11,
+       "colors": null,
+       "popularity": 9231,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/sam-fender-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#363d46"
+      }
+     ],
+     "performer_order": [
+      {
+       "id": 700907,
+       "ordinal": 0
+      }
+     ],
+     "playoffs": null,
+     "popularity": 0.6526316707,
+     "relative_url": "/sam-fender-tickets/boston-massachusetts-mgm-music-hall-at-fenway-2027-04-21-8-pm/concert/18858223",
+     "score": 0.3366124868,
+     "season_stage": null,
+     "short_title": "Sam Fender",
+     "stats": {},
+     "status": "normal",
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "ticketmaster": null,
+     "tdc_pv_id": 0,
+     "tdc_pvo_id": 0,
+     "time_tbd": false,
+     "title": "Sam Fender",
+     "url": "https://seatgeek.com/sam-fender-tickets/boston-massachusetts-mgm-music-hall-at-fenway-2027-04-21-8-pm/concert/18858223",
+     "venue": {
+      "id": 520094,
+      "name": "MGM Music Hall at Fenway",
+      "name_v2": "MGM Music Hall at Fenway",
+      "postal_code": "02215",
+      "timezone": "America/New_York",
+      "score": 0.78,
+      "popularity": 48707,
+      "address": "4 Lansdowne Street",
+      "country": "US",
+      "city": "Boston",
+      "state": "MA",
+      "slug": "mgm-music-hall-at-fenway",
+      "metro_code": 506,
+      "capacity": 0,
+      "hidden": false,
+      "links": [],
+      "passes": [
+       {
+        "pass_type": "PARKING",
+        "name": "MGM Music Hall at Fenway Parking",
+        "url": "https://seatgeek.com/venues/mgm-music-hall-at-fenway/parking",
+        "relative_url": "/venues/mgm-music-hall-at-fenway/parking",
+        "stats": {
+         "event_count": 49
+        }
+       }
+      ],
+      "extended_address": "Boston, MA 02215",
+      "display_location": "Boston, MA",
+      "access_method": null,
+      "location": {
+       "lat": 42.3469,
+       "lon": -71.0946
+      },
+      "has_upcoming_events": true,
+      "num_upcoming_events": 49,
+      "url": "https://seatgeek.com/venues/mgm-music-hall-at-fenway/tickets",
+      "relative_url": "/venues/mgm-music-hall-at-fenway/tickets",
+      "marquee_city": null,
+      "sg_market_area": 6
+     },
+     "visible_at": "2026-11-26T07:03:47Z",
+     "visible_until_utc": "2027-04-22T01:30:00",
+     "open_domain_id": "",
+     "open_id": "",
+     "event_group_ids": [],
+     "type": "concert",
+     "themes": [],
+     "domain_information": []
+    },
+    {
+     "access_method": null,
+     "announce_date": "2026-11-12T00:00:00",
+     "announcements": {},
+     "conditional": false,
+     "contingent": false,
+     "created_at": "2026-11-12T17:23:47",
+     "date_tbd": false,
+     "datetime_local": "2027-04-22T20:00:00",
+     "datetime_tbd": false,
+     "datetime_utc": "2027-04-23T00:00:00",
+     "tbd_datetime_range_start_utc": null,
+     "tbd_datetime_range_end_utc": null,
+     "description": "",
+     "onsale": null,
+     "enddatetime_utc": "2027-04-23T01:30:00",
+     "sales_end_datetime_utc": "2027-04-23T01:30:00",
+     "expected_experience_end": "2027-04-23T01:30:00",
+     "event_promotion": null,
+     "game_number": 0,
+     "home_game_number": 0,
+     "id": 18760794,
+     "integrated": null,
+     "is_open": false,
+     "is_visible": true,
+     "is_visible_override": "VISIBLE",
+     "links": [
+      {
+       "id": "161648506",
+       "url": "",
+       "provider": "stubhub",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "5317571",
+       "url": "",
+       "provider": "rapidseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "7863246",
+       "url": "",
+       "provider": "vividseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "3C0064D2BEC318D9",
+       "url": "",
+       "provider": "ticketmaster",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      }
+     ],
+     "main_event_id": null,
+     "performers": [
+      {
+       "type": "band",
+       "name": "Sam Fender",
+       "id": 700907,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "primary": true,
+       "stats": {
+        "event_count": 11
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/sam-fender-tickets",
+       "score": 0.58,
+       "slug": "sam-fender",
+       "home_venue_id": null,
+       "short_name": "Sam Fender",
+       "num_upcoming_events": 11,
+       "colors": null,
+       "popularity": 9231,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/sam-fender-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#363d46"
+      }
+     ],
+     "performer_order": [
+      {
+       "id": 700907,
+       "ordinal": 0
+      }
+     ],
+     "playoffs": null,
+     "popularity": 0.7134906505,
+     "relative_url": "/sam-fender-tickets/new-york-new-york-radio-city-music-hall-2027-04-22-8-pm/concert/18760794",
+     "score": 0.479395705,
+     "season_stage": null,
+     "short_title": "Sam Fender",
+     "stats": {},
+     "status": "normal",
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "ticketmaster": null,
+     "tdc_pv_id": 0,
+     "tdc_pvo_id": 0,
+     "time_tbd": false,
+     "title": "Sam Fender",
+     "url": "https://seatgeek.com/sam-fender-tickets/new-york-new-york-radio-city-music-hall-2027-04-22-8-pm/concert/18760794",
+     "venue": {
+      "id": 4348,
+      "name": "Radio City Music Hall",
+      "name_v2": "Radio City Music Hall",
+      "postal_code": "10020",
+      "timezone": "America/New_York",
+      "score": 0.81,
+      "popularity": 383213,
+      "address": "1260 6th Avenue",
+      "country": "US",
+      "city": "New York",
+      "state": "NY",
+      "slug": "radio-city-music-hall",
+      "metro_code": 501,
+      "capacity": 6015,
+      "hidden": false,
+      "links": [],
+      "passes": [
+       {
+        "pass_type": "PARKING",
+        "name": "Radio City Music Hall Parking",
+        "url": "https://seatgeek.com/venues/radio-city-music-hall/parking",
+        "relative_url": "/venues/radio-city-music-hall/parking",
+        "stats": {
+         "event_count": 190
+        }
+       }
+      ],
+      "extended_address": "New York, NY 10020",
+      "display_location": "New York, NY",
+      "access_method": null,
+      "location": {
+       "lat": 40.75995,
+       "lon": -73.98015
+      },
+      "has_upcoming_events": true,
+      "num_upcoming_events": 161,
+      "url": "https://seatgeek.com/venues/radio-city-music-hall/tickets",
+      "relative_url": "/venues/radio-city-music-hall/tickets",
+      "marquee_city": null,
+      "sg_market_area": 2
+     },
+     "visible_at": "2026-11-26T06:07:57Z",
+     "visible_until_utc": "2027-04-23T01:30:00",
+     "open_domain_id": "",
+     "open_id": "",
+     "event_group_ids": [
+      11761
+     ],
+     "type": "concert",
+     "themes": [],
+     "domain_information": []
+    },
+    {
+     "access_method": null,
+     "announce_date": "2026-11-12T00:00:00",
+     "announcements": {},
+     "conditional": false,
+     "contingent": false,
+     "created_at": "2026-11-12T17:23:50",
+     "date_tbd": false,
+     "datetime_local": "2027-04-24T20:00:00",
+     "datetime_tbd": false,
+     "datetime_utc": "2027-04-25T00:00:00",
+     "tbd_datetime_range_start_utc": null,
+     "tbd_datetime_range_end_utc": null,
+     "description": "",
+     "onsale": null,
+     "enddatetime_utc": "2027-04-25T01:30:00",
+     "sales_end_datetime_utc": "2027-04-25T01:30:00",
+     "expected_experience_end": "2027-04-25T01:30:00",
+     "event_promotion": null,
+     "game_number": 0,
+     "home_game_number": 0,
+     "id": 18760801,
+     "integrated": {
+      "provider_name": "TICKETMASTER",
+      "provider_id": "1000656ACA76BE29"
+     },
+     "is_open": false,
+     "is_visible": true,
+     "is_visible_override": "VISIBLE",
+     "links": [
+      {
+       "id": "5317573",
+       "url": "",
+       "provider": "rapidseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "7863248",
+       "url": "",
+       "provider": "vividseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "1000656ACA76BE29",
+       "url": "",
+       "provider": "ticketmaster",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      }
+     ],
+     "main_event_id": null,
+     "performers": [
+      {
+       "type": "band",
+       "name": "Sam Fender",
+       "id": 700907,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "primary": true,
+       "stats": {
+        "event_count": 11
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/sam-fender-tickets",
+       "score": 0.58,
+       "slug": "sam-fender",
+       "home_venue_id": null,
+       "short_name": "Sam Fender",
+       "num_upcoming_events": 11,
+       "colors": null,
+       "popularity": 9231,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/sam-fender-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#363d46"
+      }
+     ],
+     "performer_order": [
+      {
+       "id": 700907,
+       "ordinal": 0
+      }
+     ],
+     "playoffs": null,
+     "popularity": 0.7241423728,
+     "relative_url": "/sam-fender-tickets/toronto-canada-scotiabank-arena-2027-04-24-8-pm/concert/18760801",
+     "score": 0.5044860685,
+     "season_stage": null,
+     "short_title": "Sam Fender",
+     "stats": {},
+     "status": "normal",
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "ticketmaster": "1000656ACA76BE29",
+     "tdc_pv_id": 0,
+     "tdc_pvo_id": 0,
+     "time_tbd": false,
+     "title": "Sam Fender",
+     "url": "https://seatgeek.com/sam-fender-tickets/toronto-canada-scotiabank-arena-2027-04-24-8-pm/concert/18760801",
+     "venue": {
+      "id": 91,
+      "name": "Scotiabank Arena",
+      "name_v2": "Scotiabank Arena",
+      "postal_code": "M5J 2X2",
+      "timezone": "America/Toronto",
+      "score": 0.83,
+      "popularity": 291045,
+      "address": "40 Bay Street",
+      "country": "Canada",
+      "city": "Toronto",
+      "state": "ON",
+      "slug": "scotiabank-arena",
+      "metro_code": 0,
+      "capacity": 19800,
+      "hidden": false,
+      "links": [],
+      "passes": [
+       {
+        "pass_type": "PARKING",
+        "name": "Scotiabank Arena Parking",
+        "url": "https://seatgeek.com/venues/scotiabank-arena/parking",
+        "relative_url": "/venues/scotiabank-arena/parking",
+        "stats": {
+         "event_count": 89
+        }
+       }
+      ],
+      "extended_address": "Toronto, Canada",
+      "display_location": "Toronto, Canada",
+      "access_method": null,
+      "location": {
+       "lat": 43.6435,
+       "lon": -79.3791
+      },
+      "has_upcoming_events": true,
+      "num_upcoming_events": 87,
+      "url": "https://seatgeek.com/venues/scotiabank-arena/tickets",
+      "relative_url": "/venues/scotiabank-arena/tickets",
+      "marquee_city": null,
+      "sg_market_area": null
+     },
+     "visible_at": "2026-11-26T05:52:11Z",
+     "visible_until_utc": "2027-04-25T01:30:00",
+     "open_domain_id": "",
+     "open_id": "",
+     "event_group_ids": [
+      11761
+     ],
+     "type": "concert",
+     "themes": [],
+     "domain_information": []
+    }
+   ],
+   "meta": {
+    "geolocation": null,
+    "total": 11,
+    "took": 0,
+    "page": 1,
+    "per_page": 100
+   }
+  }
+ },
+ {
+  "url": "https://api.seatgeek.com/2/performers?client_id=REDACTED&q=Dua+Lipa&per_page=5",
+  "status": 200,
+  "body": {
+   "performers": [
+    {
+     "type": "band",
+     "name": "Dua Lipa",
+     "id": 383362,
+     "divisions": null,
+     "links": [],
+     "has_upcoming_events": true,
+     "primary": true,
+     "stats": {
+      "event_count": 2
+     },
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "url": "https://seatgeek.com/dua-lipa-tickets",
+     "score": 0.69,
+     "slug": "dua-lipa",
+     "home_venue_id": null,
+     "short_name": "Dua Lipa",
+     "num_upcoming_events": 2,
+     "colors": null,
+     "genres": [
+      {
+       "id": 452,
+       "name": "Pop",
+       "slug": "pop",
+       "primary": true
+      }
+     ],
+     "popularity": 11109,
+     "hidden": false,
+     "location": null,
+     "relative_url": "/dua-lipa-tickets",
+     "is_event": false,
+     "ada_dominant_image_color": "#d8b4ae",
+     "domain_information": []
+    }
+   ],
+   "meta": {
+    "geolocation": null,
+    "total": 1,
+    "took": 0,
+    "page": 1,
+    "per_page": 5
+   }
+  }
+ },
+ {
+  "url": "https://api.seatgeek.com/2/events?client_id=REDACTED&performers.id=383362&per_page=100&page=1&sort=datetime_local.asc",
+  "status": 200,
+  "body": {
+   "events": [
+    {
+     "access_method": null,
+     "announce_date": "2026-04-21T00:00:00",
+     "announcements": {},
+     "conditional": false,
+     "contingent": false,
+     "created_at": "2026-04-21T02:18:05",
+     "date_tbd": false,
+     "datetime_local": "2027-04-09T03:30:00",
+     "datetime_tbd": false,
+     "datetime_utc": "2027-04-09T10:30:00",
+     "tbd_datetime_range_start_utc": null,
+     "tbd_datetime_range_end_utc": null,
+     "description": "",
+     "onsale": null,
+     "enddatetime_utc": "2027-04-12T00:00:00",
+     "sales_end_datetime_utc": null,
+     "expected_experience_end": null,
+     "event_promotion": null,
+     "game_number": 0,
+     "home_game_number": 0,
+     "id": 18192417,
+     "integrated": null,
+     "is_open": false,
+     "is_visible": true,
+     "is_visible_override": "VISIBLE",
+     "links": [
+      {
+       "id": "160940930",
+       "url": "",
+       "provider": "stubhub",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "4385126",
+       "url": "",
+       "provider": "rapidseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "6925778",
+       "url": "",
+       "provider": "vividseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      }
+     ],
+     "main_event_id": null,
+     "performers": [
+      {
+       "type": "music_festival",
+       "name": "Coachella",
+       "id": 4283,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "primary": true,
+       "stats": {
+        "event_count": 2
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        },
+        {
+         "id": 2010000,
+         "name": "music_festival",
+         "parent_id": 2000000,
+         "seo_event_type": "music-festival",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/coachella-tickets",
+       "score": 0.67,
+       "slug": "coachella",
+       "home_venue_id": null,
+       "short_name": "Coachella",
+       "num_upcoming_events": 2,
+       "colors": null,
+       "popularity": 12021,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/coachella-tickets",
+       "is_event": true,
+       "ada_dominant_image_color": "#40301e"
+      },
+      {
+       "type": "band",
+       "name": "Tiesto",
+       "id": 622,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "stats": {
+        "event_count": 4
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/tiesto-tickets",
+       "score": 0.61,
+       "slug": "tiesto",
+       "home_venue_id": null,
+       "short_name": "Tiesto",
+       "num_upcoming_events": 4,
+       "colors": null,
+       "genres": [
+        {
+         "id": 477,
+         "name": "Electronic",
+         "slug": "electronic",
+         "primary": false
+        },
+        {
+         "id": 976,
+         "name": "Techno",
+         "slug": "techno",
+         "primary": true
+        }
+       ],
+       "popularity": 11175,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/tiesto-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#674760"
+      },
+      {
+       "type": "band",
+       "name": "Dua Lipa",
+       "id": 383362,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "stats": {
+        "event_count": 2
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/dua-lipa-tickets",
+       "score": 0.69,
+       "slug": "dua-lipa",
+       "home_venue_id": null,
+       "short_name": "Dua Lipa",
+       "num_upcoming_events": 2,
+       "colors": null,
+       "genres": [
+        {
+         "id": 452,
+         "name": "Pop",
+         "slug": "pop",
+         "primary": true
+        }
+       ],
+       "popularity": 11109,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/dua-lipa-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#d8b4ae"
+      },
+      {
+       "type": "band",
+       "name": "Tame Impala",
+       "id": 6284,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "stats": {
+        "event_count": 5
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/tame-impala-tickets",
+       "score": 0.73,
+       "slug": "tame-impala",
+       "home_venue_id": null,
+       "short_name": "Tame Impala",
+       "num_upcoming_events": 5,
+       "colors": null,
+       "genres": [
+        {
+         "id": 452,
+         "name": "Pop",
+         "slug": "pop",
+         "primary": false
+        },
+        {
+         "id": 456,
+         "name": "Rock",
+         "slug": "rock",
+         "primary": false
+        },
+        {
+         "id": 457,
+         "name": "Alternative",
+         "slug": "alternative",
+         "primary": true
+        }
+       ],
+       "popularity": 36802,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/tame-impala-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#c8c9c9"
+      },
+      {
+       "type": "band",
+       "name": "SZA",
+       "id": 143881,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "stats": {
+        "event_count": 2
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/sza-tickets",
+       "score": 0.81,
+       "slug": "sza",
+       "home_venue_id": null,
+       "short_name": "SZA",
+       "num_upcoming_events": 2,
+       "colors": null,
+       "genres": [
+        {
+         "id": 487,
+         "name": "Rnb",
+         "slug": "rnb",
+         "primary": true
+        },
+        {
+         "id": 466,
+         "name": "Soul",
+         "slug": "soul",
+         "primary": false
+        }
+       ],
+       "popularity": 11109,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/sza-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#0f0709"
+      }
+     ],
+     "performer_order": [
+      {
+       "id": 4283,
+       "ordinal": 0
+      },
+      {
+       "id": 622,
+       "ordinal": 1
+      },
+      {
+       "id": 383362,
+       "ordinal": 2
+      },
+      {
+       "id": 6284,
+       "ordinal": 3
+      },
+      {
+       "id": 143881,
+       "ordinal": 4
+      }
+     ],
+     "playoffs": null,
+     "popularity": 0.7934411974,
+     "relative_url": "/coachella-tickets/indio-california-empire-polo-club-2027-04-09-3-30-am/music-festival/18192417",
+     "score": 0.6686087874,
+     "season_stage": null,
+     "short_title": "Coachella Music Festival - Weekend 1 Pass",
+     "stats": {},
+     "status": "normal",
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      },
+      {
+       "id": 2010000,
+       "name": "music_festival",
+       "parent_id": 2000000,
+       "seo_event_type": "music-festival",
+       "rank": 0
+      }
+     ],
+     "ticketmaster": null,
+     "tdc_pv_id": 0,
+     "tdc_pvo_id": 0,
+     "time_tbd": true,
+     "title": "Coachella Music Festival - Weekend 1 Pass - with Dua Lipa, Tame Impala, SZA and more",
+     "url": "https://seatgeek.com/coachella-tickets/indio-california-empire-polo-club-2027-04-09-3-30-am/music-festival/18192417",
+     "venue": {
+      "id": 1745,
+      "name": "Empire Polo Club",
+      "name_v2": "Empire Polo Club",
+      "postal_code": "92201",
+      "timezone": "America/Los_Angeles",
+      "score": 0.75,
+      "popularity": 14534,
+      "address": "81800 Avenue 51",
+      "country": "US",
+      "city": "Indio",
+      "state": "CA",
+      "slug": "empire-polo-club",
+      "metro_code": 804,
+      "capacity": 0,
+      "hidden": false,
+      "links": [],
+      "passes": [
+       {
+        "pass_type": "PARKING",
+        "name": "Empire Polo Club Parking",
+        "url": "https://seatgeek.com/venues/empire-polo-club/parking",
+        "relative_url": "/venues/empire-polo-club/parking",
+        "stats": {
+         "event_count": 5
+        }
+       }
+      ],
+      "extended_address": "Indio, CA 92201",
+      "display_location": "Indio, CA",
+      "access_method": null,
+      "location": {
+       "lat": 33.6773,
+       "lon": -116.237
+      },
+      "has_upcoming_events": true,
+      "num_upcoming_events": 4,
+      "url": "https://seatgeek.com/venues/empire-polo-club/tickets",
+      "relative_url": "/venues/empire-polo-club/tickets",
+      "marquee_city": null,
+      "sg_market_area": 1
+     },
+     "visible_at": "2026-12-03T05:36:06Z",
+     "visible_until_utc": "2027-04-12T00:00:00",
+     "open_domain_id": "",
+     "open_id": "",
+     "event_group_ids": [],
+     "type": "music_festival",
+     "themes": [],
+     "domain_information": []
+    },
+    {
+     "access_method": null,
+     "announce_date": "2026-04-21T00:00:00",
+     "announcements": {},
+     "conditional": false,
+     "contingent": false,
+     "created_at": "2026-04-21T02:18:26",
+     "date_tbd": false,
+     "datetime_local": "2027-04-16T03:30:00",
+     "datetime_tbd": false,
+     "datetime_utc": "2027-04-16T10:30:00",
+     "tbd_datetime_range_start_utc": null,
+     "tbd_datetime_range_end_utc": null,
+     "description": "",
+     "onsale": null,
+     "enddatetime_utc": "2027-04-19T00:00:00",
+     "sales_end_datetime_utc": null,
+     "expected_experience_end": null,
+     "event_promotion": null,
+     "game_number": 0,
+     "home_game_number": 0,
+     "id": 18192419,
+     "integrated": null,
+     "is_open": false,
+     "is_visible": true,
+     "is_visible_override": "VISIBLE",
+     "links": [
+      {
+       "id": "160940954",
+       "url": "",
+       "provider": "stubhub",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "4385128",
+       "url": "",
+       "provider": "rapidseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "6925780",
+       "url": "",
+       "provider": "vividseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      }
+     ],
+     "main_event_id": null,
+     "performers": [
+      {
+       "type": "music_festival",
+       "name": "Coachella",
+       "id": 4283,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "primary": true,
+       "stats": {
+        "event_count": 2
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        },
+        {
+         "id": 2010000,
+         "name": "music_festival",
+         "parent_id": 2000000,
+         "seo_event_type": "music-festival",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/coachella-tickets",
+       "score": 0.67,
+       "slug": "coachella",
+       "home_venue_id": null,
+       "short_name": "Coachella",
+       "num_upcoming_events": 2,
+       "colors": null,
+       "popularity": 12021,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/coachella-tickets",
+       "is_event": true,
+       "ada_dominant_image_color": "#40301e"
+      },
+      {
+       "type": "band",
+       "name": "Tiesto",
+       "id": 622,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "stats": {
+        "event_count": 4
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/tiesto-tickets",
+       "score": 0.61,
+       "slug": "tiesto",
+       "home_venue_id": null,
+       "short_name": "Tiesto",
+       "num_upcoming_events": 4,
+       "colors": null,
+       "genres": [
+        {
+         "id": 477,
+         "name": "Electronic",
+         "slug": "electronic",
+         "primary": false
+        },
+        {
+         "id": 976,
+         "name": "Techno",
+         "slug": "techno",
+         "primary": true
+        }
+       ],
+       "popularity": 11175,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/tiesto-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#674760"
+      },
+      {
+       "type": "band",
+       "name": "Daddy Yankee",
+       "id": 529,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "stats": {
+        "event_count": 2
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/daddy-yankee-tickets",
+       "score": 0.69,
+       "slug": "daddy-yankee",
+       "home_venue_id": null,
+       "short_name": "Daddy Yankee",
+       "num_upcoming_events": 2,
+       "colors": null,
+       "genres": [
+        {
+         "id": 491,
+         "name": "Hip-hop",
+         "slug": "hip-hop",
+         "primary": true
+        },
+        {
+         "id": 504,
+         "name": "Latin",
+         "slug": "latin",
+         "primary": false
+        },
+        {
+         "id": 469,
+         "name": "Reggae",
+         "slug": "reggae",
+         "primary": false
+        }
+       ],
+       "popularity": 11109,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/daddy-yankee-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#232c36"
+      },
+      {
+       "type": "band",
+       "name": "Madonna",
+       "id": 1173,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "stats": {
+        "event_count": 2
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/madonna-tickets",
+       "score": 0.69,
+       "slug": "madonna",
+       "home_venue_id": null,
+       "short_name": "Madonna",
+       "num_upcoming_events": 2,
+       "colors": null,
+       "genres": [
+        {
+         "id": 452,
+         "name": "Pop",
+         "slug": "pop",
+         "primary": true
+        }
+       ],
+       "popularity": 11109,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/madonna-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#d99755"
+      },
+      {
+       "type": "band",
+       "name": "Social Distortion",
+       "id": 1647,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "stats": {
+        "event_count": 6
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/social-distortion-tickets",
+       "score": 0.6,
+       "slug": "social-distortion",
+       "home_venue_id": null,
+       "short_name": "Social Distortion",
+       "num_upcoming_events": 6,
+       "colors": null,
+       "genres": [
+        {
+         "id": 452,
+         "name": "Pop",
+         "slug": "pop",
+         "primary": true
+        },
+        {
+         "id": 456,
+         "name": "Rock",
+         "slug": "rock",
+         "primary": false
+        },
+        {
+         "id": 457,
+         "name": "Alternative",
+         "slug": "alternative",
+         "primary": false
+        },
+        {
+         "id": 461,
+         "name": "Punk",
+         "slug": "punk",
+         "primary": false
+        }
+       ],
+       "popularity": 11109,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/social-distortion-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#cbbba6"
+      }
+     ],
+     "performer_order": [
+      {
+       "id": 4283,
+       "ordinal": 0
+      },
+      {
+       "id": 622,
+       "ordinal": 1
+      },
+      {
+       "id": 529,
+       "ordinal": 2
+      },
+      {
+       "id": 1173,
+       "ordinal": 3
+      },
+      {
+       "id": 1647,
+       "ordinal": 4
+      }
+     ],
+     "playoffs": null,
+     "popularity": 0.7809546136,
+     "relative_url": "/coachella-tickets/indio-california-empire-polo-club-2027-04-16-3-30-am/music-festival/18192419",
+     "score": 0.6381127359,
+     "season_stage": null,
+     "short_title": "Coachella Music Festival - Weekend 2 Pass",
+     "stats": {},
+     "status": "normal",
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      },
+      {
+       "id": 2010000,
+       "name": "music_festival",
+       "parent_id": 2000000,
+       "seo_event_type": "music-festival",
+       "rank": 0
+      }
+     ],
+     "ticketmaster": null,
+     "tdc_pv_id": 0,
+     "tdc_pvo_id": 0,
+     "time_tbd": true,
+     "title": "Coachella Music Festival - Weekend 2 Pass - with Dua Lipa, Tame Impala, SZA and more",
+     "url": "https://seatgeek.com/coachella-tickets/indio-california-empire-polo-club-2027-04-16-3-30-am/music-festival/18192419",
+     "venue": {
+      "id": 1745,
+      "name": "Empire Polo Club",
+      "name_v2": "Empire Polo Club",
+      "postal_code": "92201",
+      "timezone": "America/Los_Angeles",
+      "score": 0.75,
+      "popularity": 14534,
+      "address": "81800 Avenue 51",
+      "country": "US",
+      "city": "Indio",
+      "state": "CA",
+      "slug": "empire-polo-club",
+      "metro_code": 804,
+      "capacity": 0,
+      "hidden": false,
+      "links": [],
+      "passes": [
+       {
+        "pass_type": "PARKING",
+        "name": "Empire Polo Club Parking",
+        "url": "https://seatgeek.com/venues/empire-polo-club/parking",
+        "relative_url": "/venues/empire-polo-club/parking",
+        "stats": {
+         "event_count": 5
+        }
+       }
+      ],
+      "extended_address": "Indio, CA 92201",
+      "display_location": "Indio, CA",
+      "access_method": null,
+      "location": {
+       "lat": 33.6773,
+       "lon": -116.237
+      },
+      "has_upcoming_events": true,
+      "num_upcoming_events": 4,
+      "url": "https://seatgeek.com/venues/empire-polo-club/tickets",
+      "relative_url": "/venues/empire-polo-club/tickets",
+      "marquee_city": null,
+      "sg_market_area": 1
+     },
+     "visible_at": "2026-12-03T05:36:06Z",
+     "visible_until_utc": "2027-04-19T00:00:00",
+     "open_domain_id": "",
+     "open_id": "",
+     "event_group_ids": [],
+     "type": "music_festival",
+     "themes": [],
+     "domain_information": []
+    }
+   ],
+   "meta": {
+    "geolocation": null,
+    "total": 2,
+    "took": 0,
+    "page": 1,
+    "per_page": 100
+   }
+  }
+ },
+ {
+  "url": "https://api.seatgeek.com/2/performers?client_id=REDACTED&q=Fred+again..&per_page=5",
+  "status": 200,
+  "body": {
+   "performers": [
+    {
+     "type": "band",
+     "name": "Fred Again..",
+     "id": 794385,
+     "divisions": null,
+     "links": [],
+     "has_upcoming_events": false,
+     "primary": true,
+     "stats": {
+      "event_count": 0
+     },
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "url": "https://seatgeek.com/fred-again-tickets",
+     "score": 0.66,
+     "slug": "fred-again",
+     "home_venue_id": null,
+     "short_name": "Fred Again..",
+     "num_upcoming_events": 0,
+     "colors": null,
+     "genres": [
+      {
+       "id": 477,
+       "name": "Electronic",
+       "slug": "electronic",
+       "primary": true
+      }
+     ],
+     "popularity": 0,
+     "hidden": false,
+     "location": null,
+     "relative_url": "/fred-again-tickets",
+     "is_event": false,
+     "ada_dominant_image_color": "#1f0404",
+     "domain_information": []
+    }
+   ],
+   "meta": {
+    "geolocation": null,
+    "total": 1,
+    "took": 0,
+    "page": 1,
+    "per_page": 5
+   }
+  }
+ },
+ {
+  "url": "https://api.seatgeek.com/2/events?client_id=REDACTED&performers.id=794385&per_page=100&page=1&sort=datetime_local.asc",
+  "status": 200,
+  "body": {
+   "events": [],
+   "meta": {
+    "geolocation": null,
+    "total": 0,
+    "took": 0,
+    "page": 1,
+    "per_page": 100
+   }
+  }
+ },
+ {
+  "url": "https://api.seatgeek.com/2/performers?client_id=REDACTED&q=Ella+Langley&per_page=5",
+  "status": 200,
+  "body": {
+   "performers": [
+    {
+     "type": "band",
+     "name": "Ella Langley",
+     "id": 795429,
+     "divisions": null,
+     "links": [],
+     "has_upcoming_events": true,
+     "primary": true,
+     "stats": {
+      "event_count": 32
+     },
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "url": "https://seatgeek.com/ella-langley-tickets",
+     "score": 0.75,
+     "slug": "ella-langley",
+     "home_venue_id": null,
+     "short_name": "Ella Langley",
+     "num_upcoming_events": 32,
+     "colors": null,
+     "genres": [
+      {
+       "id": 450,
+       "name": "Country",
+       "slug": "country",
+       "primary": true
+      }
+     ],
+     "popularity": 322723,
+     "hidden": false,
+     "location": null,
+     "relative_url": "/ella-langley-tickets",
+     "is_event": false,
+     "ada_dominant_image_color": "#111829",
+     "domain_information": []
+    }
+   ],
+   "meta": {
+    "geolocation": null,
+    "total": 1,
+    "took": 0,
+    "page": 1,
+    "per_page": 5
+   }
+  }
+ },
+ {
+  "url": "https://api.seatgeek.com/2/events?client_id=REDACTED&performers.id=795429&per_page=100&page=1&sort=datetime_local.asc",
+  "status": 200,
+  "body": {
+   "events": [
+    {
+     "access_method": null,
+     "announce_date": "2026-12-03T00:00:00",
+     "announcements": {},
+     "conditional": false,
+     "contingent": false,
+     "created_at": "2026-12-03T15:03:41",
+     "date_tbd": false,
+     "datetime_local": "2027-03-05T19:00:00",
+     "datetime_tbd": false,
+     "datetime_utc": "2027-03-06T01:00:00",
+     "tbd_datetime_range_start_utc": null,
+     "tbd_datetime_range_end_utc": null,
+     "description": "",
+     "onsale": null,
+     "enddatetime_utc": "2027-03-06T02:30:00",
+     "sales_end_datetime_utc": "2027-03-06T02:30:00",
+     "expected_experience_end": "2027-03-06T02:30:00",
+     "event_promotion": null,
+     "game_number": 0,
+     "home_game_number": 0,
+     "id": 19012387,
+     "integrated": {
+      "provider_name": "TICKETMASTER",
+      "provider_id": "0C006581BDB94F10"
+     },
+     "is_open": false,
+     "is_visible": true,
+     "is_visible_override": "UNSET",
+     "links": [
+      {
+       "id": "5427233",
+       "url": "",
+       "provider": "rapidseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "7973529",
+       "url": "",
+       "provider": "vividseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "0C006581BDB94F10",
+       "url": "",
+       "provider": "ticketmaster",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      }
+     ],
+     "main_event_id": null,
+     "performers": [
+      {
+       "type": "band",
+       "name": "Ella Langley",
+       "id": 795429,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "primary": true,
+       "stats": {
+        "event_count": 32
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/ella-langley-tickets",
+       "score": 0.75,
+       "slug": "ella-langley",
+       "home_venue_id": null,
+       "short_name": "Ella Langley",
+       "num_upcoming_events": 32,
+       "colors": null,
+       "genres": [
+        {
+         "id": 450,
+         "name": "Country",
+         "slug": "country",
+         "primary": true
+        }
+       ],
+       "popularity": 322723,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/ella-langley-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#111829"
+      },
+      {
+       "type": "band",
+       "name": "Mike Ryan",
+       "id": 276910,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "stats": {
+        "event_count": 3
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/mike-ryan-tickets",
+       "score": 0.61,
+       "slug": "mike-ryan",
+       "home_venue_id": null,
+       "short_name": "Mike Ryan",
+       "num_upcoming_events": 3,
+       "colors": null,
+       "genres": [
+        {
+         "id": 450,
+         "name": "Country",
+         "slug": "country",
+         "primary": true
+        },
+        {
+         "id": 467,
+         "name": "Folk",
+         "slug": "folk",
+         "primary": false
+        }
+       ],
+       "popularity": 18892,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/mike-ryan-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#040405"
+      },
+      {
+       "type": "band",
+       "name": "Taylor Hunnicutt",
+       "id": 629164,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "stats": {
+        "event_count": 5
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/taylor-hunnicutt-tickets",
+       "score": 0.67,
+       "slug": "taylor-hunnicutt",
+       "home_venue_id": null,
+       "short_name": "Taylor Hunnicutt",
+       "num_upcoming_events": 5,
+       "colors": null,
+       "popularity": 52915,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/taylor-hunnicutt-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#7d8bc9"
+      }
+     ],
+     "performer_order": [
+      {
+       "id": 795429,
+       "ordinal": 0
+      },
+      {
+       "id": 276910,
+       "ordinal": 1
+      },
+      {
+       "id": 629164,
+       "ordinal": 2
+      }
+     ],
+     "playoffs": null,
+     "popularity": 0.0798303154,
+     "relative_url": "/ella-langley-tickets/dallas-texas-american-airlines-center-2027-03-05-7-pm/concert/19012387",
+     "score": 0.7455866748,
+     "season_stage": null,
+     "short_title": "Ella Langley with Mike Ryan and Taylor Hunnicutt",
+     "stats": {},
+     "status": "normal",
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "ticketmaster": "0C006581BDB94F10",
+     "tdc_pv_id": 0,
+     "tdc_pvo_id": 0,
+     "time_tbd": false,
+     "title": "Ella Langley with Mike Ryan and Taylor Hunnicutt",
+     "url": "https://seatgeek.com/ella-langley-tickets/dallas-texas-american-airlines-center-2027-03-05-7-pm/concert/19012387",
+     "venue": {
+      "id": 117,
+      "name": "American Airlines Center",
+      "name_v2": "American Airlines Center",
+      "postal_code": "75219",
+      "timezone": "America/Chicago",
+      "score": 0.89,
+      "popularity": 690986,
+      "address": "2500 Victory Avenue",
+      "country": "US",
+      "city": "Dallas",
+      "state": "TX",
+      "slug": "american-airlines-center",
+      "metro_code": 623,
+      "capacity": 0,
+      "hidden": false,
+      "links": [],
+      "passes": [
+       {
+        "pass_type": "PARKING",
+        "name": "American Airlines Center Parking",
+        "url": "https://seatgeek.com/venues/american-airlines-center/parking",
+        "relative_url": "/venues/american-airlines-center/parking",
+        "stats": {
+         "event_count": 71
+        }
+       }
+      ],
+      "extended_address": "Dallas, TX 75219",
+      "display_location": "Dallas, TX",
+      "access_method": null,
+      "location": {
+       "lat": 32.7904,
+       "lon": -96.8103
+      },
+      "has_upcoming_events": true,
+      "num_upcoming_events": 71,
+      "url": "https://seatgeek.com/venues/american-airlines-center/tickets",
+      "relative_url": "/venues/american-airlines-center/tickets",
+      "marquee_city": null,
+      "sg_market_area": 3
+     },
+     "visible_at": "2026-12-05T05:12:15Z",
+     "visible_until_utc": "2027-03-06T02:30:00",
+     "open_domain_id": "",
+     "open_id": "",
+     "event_group_ids": [],
+     "type": "concert",
+     "themes": [],
+     "domain_information": []
+    },
+    {
+     "access_method": null,
+     "announce_date": "2026-12-03T00:00:00",
+     "announcements": {},
+     "conditional": false,
+     "contingent": false,
+     "created_at": "2026-12-03T15:03:44",
+     "date_tbd": false,
+     "datetime_local": "2027-03-06T19:00:00",
+     "datetime_tbd": false,
+     "datetime_utc": "2027-03-07T01:00:00",
+     "tbd_datetime_range_start_utc": null,
+     "tbd_datetime_range_end_utc": null,
+     "description": "",
+     "onsale": null,
+     "enddatetime_utc": "2027-03-07T02:30:00",
+     "sales_end_datetime_utc": "2027-03-07T02:30:00",
+     "expected_experience_end": "2027-03-07T02:30:00",
+     "event_promotion": null,
+     "game_number": 0,
+     "home_game_number": 0,
+     "id": 19012391,
+     "integrated": {
+      "provider_name": "TICKETMASTER",
+      "provider_id": "0C006581BDAB4F04"
+     },
+     "is_open": false,
+     "is_visible": true,
+     "is_visible_override": "UNSET",
+     "links": [
+      {
+       "id": "5427235",
+       "url": "",
+       "provider": "rapidseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "7973531",
+       "url": "",
+       "provider": "vividseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "0C006581BDAB4F04",
+       "url": "",
+       "provider": "ticketmaster",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      }
+     ],
+     "main_event_id": null,
+     "performers": [
+      {
+       "type": "band",
+       "name": "Ella Langley",
+       "id": 795429,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "primary": true,
+       "stats": {
+        "event_count": 32
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/ella-langley-tickets",
+       "score": 0.75,
+       "slug": "ella-langley",
+       "home_venue_id": null,
+       "short_name": "Ella Langley",
+       "num_upcoming_events": 32,
+       "colors": null,
+       "genres": [
+        {
+         "id": 450,
+         "name": "Country",
+         "slug": "country",
+         "primary": true
+        }
+       ],
+       "popularity": 322723,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/ella-langley-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#111829"
+      },
+      {
+       "type": "band",
+       "name": "Wade Bowen",
+       "id": 1990,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "stats": {
+        "event_count": 16
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/wade-bowen-tickets",
+       "score": 0.57,
+       "slug": "wade-bowen",
+       "home_venue_id": null,
+       "short_name": "Wade Bowen",
+       "num_upcoming_events": 16,
+       "colors": null,
+       "genres": [
+        {
+         "id": 450,
+         "name": "Country",
+         "slug": "country",
+         "primary": false
+        },
+        {
+         "id": 467,
+         "name": "Folk",
+         "slug": "folk",
+         "primary": true
+        }
+       ],
+       "popularity": 19087,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/wade-bowen-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#0e1207"
+      },
+      {
+       "type": "band",
+       "name": "Kassi Ashton",
+       "id": 746669,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "stats": {
+        "event_count": 6
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/kassi-ashton-tickets",
+       "score": 0.67,
+       "slug": "kassi-ashton",
+       "home_venue_id": null,
+       "short_name": "Kassi Ashton",
+       "num_upcoming_events": 6,
+       "colors": null,
+       "popularity": 86226,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/kassi-ashton-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#0d0c0f"
+      }
+     ],
+     "performer_order": [
+      {
+       "id": 795429,
+       "ordinal": 0
+      },
+      {
+       "id": 1990,
+       "ordinal": 1
+      },
+      {
+       "id": 746669,
+       "ordinal": 2
+      }
+     ],
+     "playoffs": null,
+     "popularity": 0.0811590377,
+     "relative_url": "/ella-langley-tickets/dallas-texas-american-airlines-center-2027-03-06-7-pm/concert/19012391",
+     "score": 0.7485496691,
+     "season_stage": null,
+     "short_title": "Ella Langley with Wade Bowen and Kassi Ashton",
+     "stats": {},
+     "status": "normal",
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "ticketmaster": "0C006581BDAB4F04",
+     "tdc_pv_id": 0,
+     "tdc_pvo_id": 0,
+     "time_tbd": false,
+     "title": "Ella Langley with Wade Bowen and Kassi Ashton",
+     "url": "https://seatgeek.com/ella-langley-tickets/dallas-texas-american-airlines-center-2027-03-06-7-pm/concert/19012391",
+     "venue": {
+      "id": 117,
+      "name": "American Airlines Center",
+      "name_v2": "American Airlines Center",
+      "postal_code": "75219",
+      "timezone": "America/Chicago",
+      "score": 0.89,
+      "popularity": 690986,
+      "address": "2500 Victory Avenue",
+      "country": "US",
+      "city": "Dallas",
+      "state": "TX",
+      "slug": "american-airlines-center",
+      "metro_code": 623,
+      "capacity": 0,
+      "hidden": false,
+      "links": [],
+      "passes": [
+       {
+        "pass_type": "PARKING",
+        "name": "American Airlines Center Parking",
+        "url": "https://seatgeek.com/venues/american-airlines-center/parking",
+        "relative_url": "/venues/american-airlines-center/parking",
+        "stats": {
+         "event_count": 71
+        }
+       }
+      ],
+      "extended_address": "Dallas, TX 75219",
+      "display_location": "Dallas, TX",
+      "access_method": null,
+      "location": {
+       "lat": 32.7904,
+       "lon": -96.8103
+      },
+      "has_upcoming_events": true,
+      "num_upcoming_events": 71,
+      "url": "https://seatgeek.com/venues/american-airlines-center/tickets",
+      "relative_url": "/venues/american-airlines-center/tickets",
+      "marquee_city": null,
+      "sg_market_area": 3
+     },
+     "visible_at": "2026-12-05T05:12:15Z",
+     "visible_until_utc": "2027-03-07T02:30:00",
+     "open_domain_id": "",
+     "open_id": "",
+     "event_group_ids": [],
+     "type": "concert",
+     "themes": [],
+     "domain_information": []
+    },
+    {
+     "access_method": null,
+     "announce_date": "2026-12-03T00:00:00",
+     "announcements": {},
+     "conditional": false,
+     "contingent": false,
+     "created_at": "2026-12-03T15:03:44",
+     "date_tbd": false,
+     "datetime_local": "2027-03-11T19:00:00",
+     "datetime_tbd": false,
+     "datetime_utc": "2027-03-12T02:00:00",
+     "tbd_datetime_range_start_utc": null,
+     "tbd_datetime_range_end_utc": null,
+     "description": "",
+     "onsale": null,
+     "enddatetime_utc": "2027-03-12T03:30:00",
+     "sales_end_datetime_utc": "2027-03-12T03:30:00",
+     "expected_experience_end": "2027-03-12T03:30:00",
+     "event_promotion": null,
+     "game_number": 0,
+     "home_game_number": 0,
+     "id": 19012392,
+     "integrated": {
+      "provider_name": "TICKETMASTER",
+      "provider_id": "19006582BB2F5993"
+     },
+     "is_open": false,
+     "is_visible": true,
+     "is_visible_override": "UNSET",
+     "links": [
+      {
+       "id": "5427237",
+       "url": "",
+       "provider": "rapidseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "7973533",
+       "url": "",
+       "provider": "vividseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "19006582BB2F5993",
+       "url": "",
+       "provider": "ticketmaster",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      }
+     ],
+     "main_event_id": null,
+     "performers": [
+      {
+       "type": "band",
+       "name": "Ella Langley",
+       "id": 795429,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "primary": true,
+       "stats": {
+        "event_count": 32
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/ella-langley-tickets",
+       "score": 0.75,
+       "slug": "ella-langley",
+       "home_venue_id": null,
+       "short_name": "Ella Langley",
+       "num_upcoming_events": 32,
+       "colors": null,
+       "genres": [
+        {
+         "id": 450,
+         "name": "Country",
+         "slug": "country",
+         "primary": true
+        }
+       ],
+       "popularity": 322723,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/ella-langley-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#111829"
+      },
+      {
+       "type": "band",
+       "name": "Flatland Cavalry",
+       "id": 383263,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "stats": {
+        "event_count": 18
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/flatland-cavalry-tickets",
+       "score": 0.64,
+       "slug": "flatland-cavalry",
+       "home_venue_id": null,
+       "short_name": "Flatland Cavalry",
+       "num_upcoming_events": 18,
+       "colors": null,
+       "genres": [
+        {
+         "id": 450,
+         "name": "Country",
+         "slug": "country",
+         "primary": true
+        },
+        {
+         "id": 467,
+         "name": "Folk",
+         "slug": "folk",
+         "primary": false
+        }
+       ],
+       "popularity": 138932,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/flatland-cavalry-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#43392c"
+      },
+      {
+       "type": "band",
+       "name": "Kassi Ashton",
+       "id": 746669,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "stats": {
+        "event_count": 6
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/kassi-ashton-tickets",
+       "score": 0.67,
+       "slug": "kassi-ashton",
+       "home_venue_id": null,
+       "short_name": "Kassi Ashton",
+       "num_upcoming_events": 6,
+       "colors": null,
+       "popularity": 86226,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/kassi-ashton-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#0d0c0f"
+      }
+     ],
+     "performer_order": [
+      {
+       "id": 795429,
+       "ordinal": 0
+      },
+      {
+       "id": 383263,
+       "ordinal": 1
+      },
+      {
+       "id": 746669,
+       "ordinal": 2
+      }
+     ],
+     "playoffs": null,
+     "popularity": 0.0678339595,
+     "relative_url": "/ella-langley-tickets/phoenix-arizona-mortgage-matchup-center-2027-03-11-7-pm/concert/19012392",
+     "score": 0.717407098,
+     "season_stage": null,
+     "short_title": "Ella Langley with Flatland Cavalry and Kassi Ashton",
+     "stats": {},
+     "status": "normal",
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "ticketmaster": "19006582BB2F5993",
+     "tdc_pv_id": 0,
+     "tdc_pvo_id": 0,
+     "time_tbd": false,
+     "title": "Ella Langley with Flatland Cavalry and Kassi Ashton",
+     "url": "https://seatgeek.com/ella-langley-tickets/phoenix-arizona-mortgage-matchup-center-2027-03-11-7-pm/concert/19012392",
+     "venue": {
+      "id": 130,
+      "name": "Mortgage Matchup Center",
+      "name_v2": "Mortgage Matchup Center",
+      "postal_code": "85004",
+      "timezone": "America/Phoenix",
+      "score": 0.87,
+      "popularity": 397359,
+      "address": "201 East Jefferson Street",
+      "country": "US",
+      "city": "Phoenix",
+      "state": "AZ",
+      "slug": "mortgage-matchup-center",
+      "metro_code": 753,
+      "capacity": 18422,
+      "hidden": false,
+      "links": [],
+      "passes": [
+       {
+        "pass_type": "PARKING",
+        "name": "Mortgage Matchup Center Parking",
+        "url": "https://seatgeek.com/venues/mortgage-matchup-center/parking",
+        "relative_url": "/venues/mortgage-matchup-center/parking",
+        "stats": {
+         "event_count": 62
+        }
+       }
+      ],
+      "extended_address": "Phoenix, AZ 85004",
+      "display_location": "Phoenix, AZ",
+      "access_method": null,
+      "location": {
+       "lat": 33.4458,
+       "lon": -112.071
+      },
+      "has_upcoming_events": true,
+      "num_upcoming_events": 63,
+      "url": "https://seatgeek.com/venues/mortgage-matchup-center/tickets",
+      "relative_url": "/venues/mortgage-matchup-center/tickets",
+      "marquee_city": null,
+      "sg_market_area": 18
+     },
+     "visible_at": "2026-12-05T05:12:14Z",
+     "visible_until_utc": "2027-03-12T03:30:00",
+     "open_domain_id": "",
+     "open_id": "",
+     "event_group_ids": [],
+     "type": "concert",
+     "themes": [],
+     "domain_information": []
+    },
+    {
+     "access_method": null,
+     "announce_date": "2026-12-03T00:00:00",
+     "announcements": {},
+     "conditional": false,
+     "contingent": false,
+     "created_at": "2026-12-03T15:03:41",
+     "date_tbd": false,
+     "datetime_local": "2027-03-12T19:00:00",
+     "datetime_tbd": false,
+     "datetime_utc": "2027-03-13T03:00:00",
+     "tbd_datetime_range_start_utc": null,
+     "tbd_datetime_range_end_utc": null,
+     "description": "",
+     "onsale": null,
+     "enddatetime_utc": "2027-03-13T04:30:00",
+     "sales_end_datetime_utc": "2027-03-13T04:30:00",
+     "expected_experience_end": "2027-03-13T04:30:00",
+     "event_promotion": null,
+     "game_number": 0,
+     "home_game_number": 0,
+     "id": 19012388,
+     "integrated": null,
+     "is_open": false,
+     "is_visible": true,
+     "is_visible_override": "VISIBLE",
+     "links": [
+      {
+       "id": "5427312",
+       "url": "",
+       "provider": "rapidseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "7973608",
+       "url": "",
+       "provider": "vividseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      }
+     ],
+     "main_event_id": null,
+     "performers": [
+      {
+       "type": "band",
+       "name": "Ella Langley",
+       "id": 795429,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "primary": true,
+       "stats": {
+        "event_count": 32
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/ella-langley-tickets",
+       "score": 0.75,
+       "slug": "ella-langley",
+       "home_venue_id": null,
+       "short_name": "Ella Langley",
+       "num_upcoming_events": 32,
+       "colors": null,
+       "genres": [
+        {
+         "id": 450,
+         "name": "Country",
+         "slug": "country",
+         "primary": true
+        }
+       ],
+       "popularity": 322723,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/ella-langley-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#111829"
+      },
+      {
+       "type": "band",
+       "name": "Flatland Cavalry",
+       "id": 383263,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "stats": {
+        "event_count": 18
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/flatland-cavalry-tickets",
+       "score": 0.64,
+       "slug": "flatland-cavalry",
+       "home_venue_id": null,
+       "short_name": "Flatland Cavalry",
+       "num_upcoming_events": 18,
+       "colors": null,
+       "genres": [
+        {
+         "id": 450,
+         "name": "Country",
+         "slug": "country",
+         "primary": true
+        },
+        {
+         "id": 467,
+         "name": "Folk",
+         "slug": "folk",
+         "primary": false
+        }
+       ],
+       "popularity": 138932,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/flatland-cavalry-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#43392c"
+      },
+      {
+       "type": "band",
+       "name": "Kassi Ashton",
+       "id": 746669,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "stats": {
+        "event_count": 6
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/kassi-ashton-tickets",
+       "score": 0.67,
+       "slug": "kassi-ashton",
+       "home_venue_id": null,
+       "short_name": "Kassi Ashton",
+       "num_upcoming_events": 6,
+       "colors": null,
+       "popularity": 86226,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/kassi-ashton-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#0d0c0f"
+      }
+     ],
+     "performer_order": [
+      {
+       "id": 795429,
+       "ordinal": 0
+      },
+      {
+       "id": 383263,
+       "ordinal": 1
+      },
+      {
+       "id": 746669,
+       "ordinal": 2
+      }
+     ],
+     "playoffs": null,
+     "popularity": 0.0738790757,
+     "relative_url": "/ella-langley-tickets/las-vegas-nevada-t-mobile-arena-2027-03-12-7-pm/concert/19012388",
+     "score": 0.7325444445,
+     "season_stage": null,
+     "short_title": "Ella Langley with Flatland Cavalry and Kassi Ashton",
+     "stats": {},
+     "status": "normal",
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "ticketmaster": null,
+     "tdc_pv_id": 0,
+     "tdc_pvo_id": 0,
+     "time_tbd": false,
+     "title": "Ella Langley with Flatland Cavalry and Kassi Ashton",
+     "url": "https://seatgeek.com/ella-langley-tickets/las-vegas-nevada-t-mobile-arena-2027-03-12-7-pm/concert/19012388",
+     "venue": {
+      "id": 161601,
+      "name": "T-Mobile Arena",
+      "name_v2": "T-Mobile Arena",
+      "postal_code": "89158",
+      "timezone": "America/Los_Angeles",
+      "score": 0.87,
+      "popularity": 715241,
+      "address": "3780 Las Vegas Boulevard",
+      "country": "US",
+      "city": "Las Vegas",
+      "state": "NV",
+      "slug": "t-mobile-arena",
+      "metro_code": 839,
+      "capacity": 18000,
+      "hidden": false,
+      "links": [],
+      "passes": [
+       {
+        "pass_type": "PARKING",
+        "name": "T-Mobile Arena Parking",
+        "url": "https://seatgeek.com/venues/t-mobile-arena/parking",
+        "relative_url": "/venues/t-mobile-arena/parking",
+        "stats": {
+         "event_count": 60
+        }
+       }
+      ],
+      "extended_address": "Las Vegas, NV 89158",
+      "display_location": "Las Vegas, NV",
+      "access_method": null,
+      "location": {
+       "lat": 36.1029,
+       "lon": -115.178
+      },
+      "has_upcoming_events": true,
+      "num_upcoming_events": 68,
+      "url": "https://seatgeek.com/venues/t-mobile-arena/tickets",
+      "relative_url": "/venues/t-mobile-arena/tickets",
+      "marquee_city": null,
+      "sg_market_area": 37
+     },
+     "visible_at": "2026-12-05T05:25:47Z",
+     "visible_until_utc": "2027-03-13T04:30:00",
+     "open_domain_id": "",
+     "open_id": "",
+     "event_group_ids": [],
+     "type": "concert",
+     "themes": [],
+     "domain_information": []
+    },
+    {
+     "access_method": null,
+     "announce_date": "2026-12-03T00:00:00",
+     "announcements": {},
+     "conditional": false,
+     "contingent": false,
+     "created_at": "2026-12-03T15:03:41",
+     "date_tbd": false,
+     "datetime_local": "2027-03-13T19:00:00",
+     "datetime_tbd": false,
+     "datetime_utc": "2027-03-14T03:00:00",
+     "tbd_datetime_range_start_utc": null,
+     "tbd_datetime_range_end_utc": null,
+     "description": "",
+     "onsale": null,
+     "enddatetime_utc": "2027-03-14T04:30:00",
+     "sales_end_datetime_utc": "2027-03-14T04:30:00",
+     "expected_experience_end": "2027-03-14T04:30:00",
+     "event_promotion": null,
+     "game_number": 0,
+     "home_game_number": 0,
+     "id": 19012389,
+     "integrated": {
+      "provider_name": "AXS",
+      "provider_id": "1725708"
+     },
+     "is_open": false,
+     "is_visible": true,
+     "is_visible_override": "UNSET",
+     "links": [
+      {
+       "id": "5427314",
+       "url": "",
+       "provider": "rapidseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      },
+      {
+       "id": "7973610",
+       "url": "",
+       "provider": "vividseats",
+       "primary": false,
+       "display_name": "",
+       "logos": {},
+       "sales": [],
+       "link_type": "ID"
+      }
+     ],
+     "main_event_id": null,
+     "performers": [
+      {
+       "type": "band",
+       "name": "Ella Langley",
+       "id": 795429,
+       "divisions": null,
+       "links": [],
+       "has_upcoming_events": true,
+       "primary": true,
+       "stats": {
+        "event_count": 32
+       },
+       "taxonomies": [
+        {
+         "id": 2000000,
+         "name": "concert",
+         "parent_id": null,
+         "seo_event_type": "concert",
+         "rank": 0
+        }
+       ],
+       "url": "https://seatgeek.com/ella-langley-tickets",
+       "score": 0.75,
+       "slug": "ella-langley",
+       "home_venue_id": null,
+       "short_name": "Ella Langley",
+       "num_upcoming_events": 32,
+       "colors": null,
+       "genres": [
+        {
+         "id": 450,
+         "name": "Country",
+         "slug": "country",
+         "primary": true
+        }
+       ],
+       "popularity": 322723,
+       "hidden": false,
+       "location": null,
+       "relative_url": "/ella-langley-tickets",
+       "is_event": false,
+       "ada_dominant_image_color": "#111829"
+      }
+     ],
+     "performer_order": [
+      {
+       "id": 795429,
+       "ordinal": 0
+      }
+     ],
+     "playoffs": null,
+     "popularity": 0.0724278326,
+     "relative_url": "/ella-langley-tickets/san-diego-california-pechanga-arena-san-diego-2027-03-13-7-pm/concert/19012389",
+     "score": 0.7301654173,
+     "season_stage": null,
+     "short_title": "Ella Langley with Flatland Cavalry and Kassi Ashton",
+     "stats": {},
+     "status": "normal",
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "ticketmaster": null,
+     "tdc_pv_id": 0,
+     "tdc_pvo_id": 0,
+     "time_tbd": false,
+     "title": "Ella Langley with Flatland Cavalry and Kassi Ashton",
+     "url": "https://seatgeek.com/ella-langley-tickets/san-diego-california-pechanga-arena-san-diego-2027-03-13-7-pm/concert/19012389",
+     "venue": {
+      "id": 4317,
+      "name": "Pechanga Arena San Diego",
+      "name_v2": "Pechanga Arena San Diego",
+      "postal_code": "92110",
+      "timezone": "America/Los_Angeles",
+      "score": 0.76,
+      "popularity": 23524,
+      "address": "3500 Sports Arena Blvd.",
+      "country": "US",
+      "city": "San Diego",
+      "state": "CA",
+      "slug": "pechanga-arena-san-diego",
+      "metro_code": 825,
+      "capacity": 14500,
+      "hidden": false,
+      "links": [],
+      "passes": [
+       {
+        "pass_type": "PARKING",
+        "name": "Pechanga Arena San Diego Parking",
+        "url": "https://seatgeek.com/venues/pechanga-arena-san-diego/parking",
+        "relative_url": "/venues/pechanga-arena-san-diego/parking",
+        "stats": {
+         "event_count": 41
+        }
+       }
+      ],
+      "extended_address": "San Diego, CA 92110",
+      "display_location": "San Diego, CA",
+      "access_method": null,
+      "location": {
+       "lat": 32.7553,
+       "lon": -117.212
+      },
+      "has_upcoming_events": true,
+      "num_upcoming_events": 42,
+      "url": "https://seatgeek.com/venues/pechanga-arena-san-diego/tickets",
+      "relative_url": "/venues/pechanga-arena-san-diego/tickets",
+      "marquee_city": null,
+      "sg_market_area": 23
+     },
+     "visible_at": "2026-12-04T06:34:03Z",
+     "visible_until_utc": "2027-03-14T04:30:00",
+     "open_domain_id": "",
+     "open_id": "",
+     "event_group_ids": [],
+     "type": "concert",
+     "themes": [],
+     "domain_information": []
+    }
+   ],
+   "meta": {
+    "geolocation": null,
+    "total": 32,
+    "took": 0,
+    "page": 1,
+    "per_page": 100
+   }
+  }
+ },
+ {
+  "url": "https://api.seatgeek.com/2/performers?client_id=REDACTED&q=Coldplay&per_page=5",
+  "status": 200,
+  "body": {
+   "performers": [
+    {
+     "type": "band",
+     "name": "Coldplayers",
+     "id": 451721,
+     "divisions": null,
+     "links": [],
+     "has_upcoming_events": false,
+     "primary": true,
+     "stats": {
+      "event_count": 0
+     },
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "url": "https://seatgeek.com/coldplayers-tickets",
+     "score": 0,
+     "slug": "coldplayers",
+     "home_venue_id": null,
+     "short_name": "Coldplayers",
+     "num_upcoming_events": 0,
+     "colors": null,
+     "popularity": 0,
+     "hidden": false,
+     "location": null,
+     "relative_url": "/coldplayers-tickets",
+     "is_event": false,
+     "ada_dominant_image_color": null,
+     "domain_information": []
+    },
+    {
+     "type": "band",
+     "name": "Coldplayed",
+     "id": 338822,
+     "divisions": null,
+     "links": [],
+     "has_upcoming_events": false,
+     "primary": true,
+     "stats": {
+      "event_count": 0
+     },
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "url": "https://seatgeek.com/coldplayed-tickets",
+     "score": 0,
+     "slug": "coldplayed",
+     "home_venue_id": null,
+     "short_name": "Coldplayed",
+     "num_upcoming_events": 0,
+     "colors": null,
+     "popularity": 0,
+     "hidden": false,
+     "location": null,
+     "relative_url": "/coldplayed-tickets",
+     "is_event": false,
+     "ada_dominant_image_color": null,
+     "domain_information": []
+    },
+    {
+     "type": "band",
+     "name": "The Amazing Coldplayer",
+     "id": 732153,
+     "divisions": null,
+     "links": [],
+     "has_upcoming_events": false,
+     "primary": true,
+     "stats": {
+      "event_count": 0
+     },
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "url": "https://seatgeek.com/the-amazing-coldplayer-tickets",
+     "score": 0,
+     "slug": "the-amazing-coldplayer",
+     "home_venue_id": null,
+     "short_name": "The Amazing Coldplayer",
+     "num_upcoming_events": 0,
+     "colors": null,
+     "popularity": 0,
+     "hidden": false,
+     "location": null,
+     "relative_url": "/the-amazing-coldplayer-tickets",
+     "is_event": false,
+     "ada_dominant_image_color": null,
+     "domain_information": []
+    },
+    {
+     "type": "band",
+     "name": "Ultimate Coldplay",
+     "id": 653504,
+     "divisions": null,
+     "links": [],
+     "has_upcoming_events": false,
+     "primary": true,
+     "stats": {
+      "event_count": 0
+     },
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "url": "https://seatgeek.com/ultimate-coldplay-tickets",
+     "score": 0,
+     "slug": "ultimate-coldplay",
+     "home_venue_id": null,
+     "short_name": "Ultimate Coldplay",
+     "num_upcoming_events": 0,
+     "colors": null,
+     "popularity": 0,
+     "hidden": false,
+     "location": null,
+     "relative_url": "/ultimate-coldplay-tickets",
+     "is_event": false,
+     "ada_dominant_image_color": null,
+     "domain_information": []
+    },
+    {
+     "type": "band",
+     "name": "Coldplay Parking",
+     "id": 1963660,
+     "divisions": null,
+     "links": [],
+     "has_upcoming_events": false,
+     "primary": true,
+     "stats": {
+      "event_count": 0
+     },
+     "taxonomies": [
+      {
+       "id": 2000000,
+       "name": "concert",
+       "parent_id": null,
+       "seo_event_type": "concert",
+       "rank": 0
+      }
+     ],
+     "url": "https://seatgeek.com/coldplay-parking-tickets",
+     "score": 0,
+     "slug": "coldplay-parking",
+     "home_venue_id": null,
+     "short_name": "Coldplay Parking",
+     "num_upcoming_events": 0,
+     "colors": null,
+     "popularity": 0,
+     "hidden": false,
+     "location": null,
+     "relative_url": "/coldplay-parking-tickets",
+     "is_event": false,
+     "ada_dominant_image_color": null,
+     "domain_information": []
+    }
+   ],
+   "meta": {
+    "geolocation": null,
+    "total": 17,
+    "took": 0,
+    "page": 1,
+    "per_page": 5
+   }
+  }
+ },
+ {
+  "url": "https://api.seatgeek.com/2/events?client_id=REDACTED&performers.id=451721&per_page=100&page=1&sort=datetime_local.asc",
+  "status": 200,
+  "body": {
+   "events": [],
+   "meta": {
+    "geolocation": null,
+    "total": 0,
+    "took": 0,
+    "page": 1,
+    "per_page": 100
+   }
+  }
+ }
+]

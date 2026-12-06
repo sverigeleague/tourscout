@@ -1,0 +1,4924 @@
+[
+ {
+  "url": "https://www.skiddle.com/api/v1/events/search/?api_key=REDACTED&keyword=Fontaines+D.C.&description=1&limit=100&offset=0",
+  "status": 200,
+  "body": {
+   "error": 0,
+   "totalcount": "442",
+   "pagecount": 100,
+   "results": [
+    {
+     "id": "42680091",
+     "listingid": "2327656",
+     "isSBT": false,
+     "uniquelistingidentifier": "2327656",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "Kasabian vs Fontaines D.C. performed LIVE in Liverpool",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 30720,
+      "name": "Camp And Furnace",
+      "address": "67 Greenland Street ",
+      "town": "Liverpool ",
+      "postcode_lookup": "Liverpool",
+      "postcode": "L1 0BY",
+      "region": "Merseyside",
+      "country": "GB",
+      "phone": "0151 708 2890",
+      "latitude": 53.39449,
+      "longitude": -2.980491,
+      "type": "bar",
+      "rating": 4,
+      "reviewCount": 16360
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/c/f/a/2327656_61018645_Kasabian-vs-Fontaines-D-C--performed-LIVE-in-Liverpool_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/c/f/a/2327656_61018645_Kasabian-vs-Fontaines-D-C--performed-LIVE-in-Liverpool.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/c/f/a/2327656_61018645_Kasabian-vs-Fontaines-D-C--performed-LIVE-in-Liverpool_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/c/f/a/2327656_61018645_Kasabian-vs-Fontaines-D-C--performed-LIVE-in-Liverpool_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/Kasabian-vs-Fontaines-DC-performed-LIVE-in-Liverpool/42680091/",
+     "date": "2027-09-04",
+     "startdate": "2027-09-04T19:00:00+00:00",
+     "enddate": "2027-09-04T23:00:00+00:00",
+     "description": "Kasabian vs Fontaines D.C. performed LIVE by the unforgetable Kazabian & Fontaines C.D. at Camp and Furnace! Back by popular demand!",
+     "openingtimes": {
+      "doorsopen": "19:00",
+      "doorsclose": "23:00",
+      "lastentry": ""
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 12.5,
+      "maxPrice": 15
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#f8e8c8",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123516326",
+       "name": "Kazabian",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/6/123516326_1_1024.jpg",
+       "spotifyartisturl": null
+      },
+      {
+       "artistid": "123617147",
+       "name": "Fontaines CD",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/7/123617147_1_1024.jpg",
+       "spotifyartisturl": null
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "5",
+       "name": "Rock"
+      },
+      {
+       "genreid": "26",
+       "name": "Indie"
+      },
+      {
+       "genreid": "86",
+       "name": "Nu Indie"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43257990",
+     "listingid": "2486025",
+     "isSBT": false,
+     "uniquelistingidentifier": "2486025",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "Fontaines C.D. @ Independent Sunderland - Fontaines D.C. Tribute",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 124730,
+      "name": "Independent Sunderland",
+      "address": "27-28 Holmeside",
+      "town": "Sunderland",
+      "postcode_lookup": "Sunderland",
+      "postcode": "SR13JE",
+      "region": "Tyne and Wear",
+      "country": "GB",
+      "phone": "",
+      "latitude": 54.9044584,
+      "longitude": -1.3828678,
+      "type": "Nightclub",
+      "rating": 4,
+      "reviewCount": 54
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/7/3/9/2486025_1384cff4_fontaines-c-d-independent-sunderland-fontaines-d-c-tribute_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/7/3/9/2486025_1384cff4_fontaines-c-d-independent-sunderland-fontaines-d-c-tribute.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/7/3/9/2486025_1384cff4_fontaines-c-d-independent-sunderland-fontaines-d-c-tribute_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/7/3/9/2486025_1384cff4_fontaines-c-d-independent-sunderland-fontaines-d-c-tribute_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Sunderland/Independent-Sunderland/Fontaines-CD--Independent-Sunderland---Fontaines-DC-Tribute/43257990/",
+     "date": "2027-02-27",
+     "startdate": "2027-02-27T19:30:00+00:00",
+     "enddate": "2027-02-27T23:30:00+00:00",
+     "description": "SUNDERLAND - IT'S ON!\nThe UKs most authentic Fontaines D.C tribute live @ Independent. Expect all your FAVOURITE songs from Dogrel to Dopamine Chamber",
+     "openingtimes": {
+      "doorsopen": "19:30",
+      "doorsclose": "23:30",
+      "lastentry": ""
+     },
+     "minage": "14",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 13.5,
+      "maxPrice": 50
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#f8f8f8",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123617147",
+       "name": "Fontaines CD",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/7/123617147_1_1024.jpg",
+       "spotifyartisturl": null
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "5",
+       "name": "Rock"
+      },
+      {
+       "genreid": "26",
+       "name": "Indie"
+      },
+      {
+       "genreid": "46",
+       "name": "Alternative"
+      },
+      {
+       "genreid": "53",
+       "name": "Punk"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43197044",
+     "listingid": "2474519",
+     "isSBT": false,
+     "uniquelistingidentifier": "2474519",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "Happy Bus Coach: Fontaines D.C. Glasgow Green 6th July 2027",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 106157,
+      "name": "Glasgow Green Glasgow",
+      "address": "90 Greendyke Street, Glasgow G1 5DB",
+      "town": "Glasgow",
+      "postcode_lookup": "Glasgow",
+      "postcode": "G1 5DB",
+      "region": "Scotland",
+      "country": "GB",
+      "phone": "",
+      "latitude": 55.8532692,
+      "longitude": -4.2394701,
+      "type": "Outdoors",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/8/b/f/2474519_32312714_Happy-Bus-Coach--Fontaines-D-C--Glasgow-Green-6th-July-2027_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/8/b/f/2474519_32312714_Happy-Bus-Coach--Fontaines-D-C--Glasgow-Green-6th-July-2027.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/8/b/f/2474519_32312714_Happy-Bus-Coach--Fontaines-D-C--Glasgow-Green-6th-July-2027_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/8/b/f/2474519_32312714_Happy-Bus-Coach--Fontaines-D-C--Glasgow-Green-6th-July-2027_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Glasgow/Glasgow-Green-Glasgow/Happy-Bus-Coach-Fontaines-DC-Glasgow-Green-6th-July-2027/43197044/",
+     "date": "2027-07-06",
+     "startdate": "2027-07-06T17:00:00+00:00",
+     "enddate": "2027-07-06T23:00:00+00:00",
+     "description": "Book your Happy Bus coach ticket now and sort your travel for the Fontaines D.C. at Glasgow Green. All coach tickets are for return travel.",
+     "openingtimes": {
+      "doorsopen": "17:00",
+      "doorsclose": "23:00",
+      "lastentry": ""
+     },
+     "minage": "16",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 26,
+      "maxPrice": 50
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#181818",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43122823",
+     "listingid": "2457105",
+     "isSBT": false,
+     "uniquelistingidentifier": "2457105",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "FEST",
+     "eventname": "We Love Green",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 95866,
+      "name": "Bois De Vincennes",
+      "address": "Bois de Vincennes, Plaine de la Belle Étoile, 75012 Paris",
+      "town": "Paris",
+      "postcode_lookup": "france",
+      "postcode": "",
+      "region": "France",
+      "country": "FR",
+      "phone": "",
+      "latitude": 48.8283,
+      "longitude": 2.433,
+      "type": "Outdoors",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/f/3/2457105_80712371_We-Love-Green_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/f/3/2457105_80712371_We-Love-Green.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/f/3/2457105_80712371_We-Love-Green_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/2/f/3/2457105_80712371_We-Love-Green_1024.webp",
+     "link": "https://www.skiddle.com/festivals/we-love-green/",
+     "date": "2027-06-04",
+     "startdate": "2027-06-04T11:00:00+00:00",
+     "enddate": "2027-06-06T23:00:00+00:00",
+     "description": "We Love Green returns to Bois de Vincennes!",
+     "openingtimes": {
+      "doorsopen": "11:00",
+      "doorsclose": "23:00",
+      "lastentry": ""
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": false,
+     "ticketpricing": null,
+     "entryprice": "0",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "festivalId": 2852,
+     "festival": {
+      "id": 2852,
+      "name": "We Love Green",
+      "earliestStartDate": null
+     },
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#080808",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123568993",
+       "name": "Fontaines D.C.",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/3/123568993_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:3SXwqSqAoBz9WCI9PDQzY6"
+      },
+      {
+       "artistid": "123577454",
+       "name": "Lola Young",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/4/123577454_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:67FB4n52MgexGQIG8s0yUH"
+      },
+      {
+       "artistid": "123617855",
+       "name": "Angine De Poitrine",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/5/123617855_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:13NmOYYfvONNZ9mn2qn8P2"
+      },
+      {
+       "artistid": "123563171",
+       "name": "BOY HARSHER",
+       "image": "https://d1plawd8huk6hh.cloudfront.net/assets/default400.png",
+       "spotifyartisturl": "spotify:artist:4iom7VVRU6AHRIu1JUXpLG"
+      },
+      {
+       "artistid": "123555918",
+       "name": "Amelie Lens",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/8/123555918_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:5Ho1vKl1Uz8bJlk4vbmvmf"
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "9",
+       "name": "Techno"
+      },
+      {
+       "genreid": "20",
+       "name": "Pop"
+      },
+      {
+       "genreid": "61",
+       "name": "Electronic"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "42658976",
+     "listingid": "2321650",
+     "isSBT": false,
+     "uniquelistingidentifier": "2321650",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "FEST",
+     "eventname": "Sziget Festival",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 91719,
+      "name": "Sziget Festival",
+      "address": "MÃ¡jus 9. park, Budapest, Hungary, 1033",
+      "town": "Budapest",
+      "postcode_lookup": "hungary",
+      "postcode": "",
+      "region": "Hungary",
+      "country": "HU",
+      "phone": "",
+      "latitude": 47.549884,
+      "longitude": 19.054756,
+      "type": "Outdoors",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/4/0/2321650_a1dea6dc_sziget-festival_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/4/0/2321650_a1dea6dc_sziget-festival.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/4/0/2321650_a1dea6dc_sziget-festival_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/2/4/0/2321650_a1dea6dc_sziget-festival_1024.webp",
+     "link": "https://www.skiddle.com/festivals/sziget-festival/",
+     "date": "2027-08-10",
+     "startdate": "2027-08-10T11:00:00+00:00",
+     "enddate": "2027-08-14T23:00:00+00:00",
+     "description": "Sziget Festival is seven days of festival on a sunny island in the Danube in the beautiful city of Budapest.",
+     "openingtimes": {
+      "doorsopen": "11:00",
+      "doorsclose": "23:00",
+      "lastentry": ""
+     },
+     "minage": "",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": false,
+     "ticketpricing": null,
+     "entryprice": "0",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "festivalId": 1107,
+     "festival": {
+      "id": 1107,
+      "name": "Sziget Festival",
+      "earliestStartDate": null
+     },
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#080808",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123568993",
+       "name": "Fontaines D.C.",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/3/123568993_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:3SXwqSqAoBz9WCI9PDQzY6"
+      },
+      {
+       "artistid": "123577454",
+       "name": "Lola Young",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/4/123577454_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:67FB4n52MgexGQIG8s0yUH"
+      },
+      {
+       "artistid": "123539405",
+       "name": "Nothing But Thieves",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/5/123539405_2_1024.jpg",
+       "spotifyartisturl": "spotify:artist:1kDGbuxWknIKx4FlgWxiSp"
+      },
+      {
+       "artistid": "123604621",
+       "name": "Florence Road",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/1/123604621_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:0zzKEeF2bAVKrWeKc9CyJV"
+      },
+      {
+       "artistid": "123504694",
+       "name": "Bicep",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/4/123504694_267.jpg",
+       "spotifyartisturl": "spotify:artist:73A3bLnfnz5BoQjb4gNCga"
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "20",
+       "name": "Pop"
+      },
+      {
+       "genreid": "26",
+       "name": "Indie"
+      },
+      {
+       "genreid": "61",
+       "name": "Electronic"
+      },
+      {
+       "genreid": "98",
+       "name": "Indie Pop"
+      },
+      {
+       "genreid": "107",
+       "name": "Pop Rock"
+      }
+     ],
+     "healthAndSafety": []
+    }
+   ],
+   "elastic": {
+    "timing": 13
+   },
+   "requestId": "api_6b1565519b0447.61704996"
+  }
+ },
+ {
+  "url": "https://www.skiddle.com/api/v1/events/search/?api_key=REDACTED&keyword=Fontaines+D.C.&description=1&limit=100&offset=100",
+  "status": 200,
+  "body": {
+   "error": 0,
+   "totalcount": "442",
+   "pagecount": 100,
+   "results": [
+    {
+     "id": "43231177",
+     "listingid": "2479054",
+     "isSBT": false,
+     "uniquelistingidentifier": "2479054",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "D:MODE - The Ultimate Depeche Mode tribute",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 143297,
+      "name": "Bank Lane Waterford",
+      "address": "3 Bank Lane",
+      "town": "Waterford",
+      "postcode_lookup": "Ireland",
+      "postcode": "",
+      "region": "Ireland",
+      "country": "IE",
+      "phone": "",
+      "latitude": 52.2593253,
+      "longitude": -7.1061741,
+      "type": "live",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/6/3/4/2479054_79497666_D-MODE---The-Ultimate-Depeche-Mode-tribute_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/6/3/4/2479054_79497666_D-MODE---The-Ultimate-Depeche-Mode-tribute.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/6/3/4/2479054_79497666_D-MODE---The-Ultimate-Depeche-Mode-tribute_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/6/3/4/2479054_79497666_D-MODE---The-Ultimate-Depeche-Mode-tribute_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Ireland/Bank-Lane-Waterford/DMODE---The-Ultimate-Depeche-Mode-tribute/43231177/",
+     "date": "2027-01-16",
+     "startdate": "2027-01-16T20:00:00+00:00",
+     "enddate": "2027-01-16T23:30:00+00:00",
+     "description": "This homage to Depeche Mode spans everything from electro-pop classics like 'New Life' right through to 'Enjoy the Silence' and beyond.",
+     "openingtimes": {
+      "doorsopen": "20:00",
+      "doorsclose": "23:30",
+      "lastentry": ""
+     },
+     "minage": "",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": false,
+     "ticketpricing": null,
+     "entryprice": "0",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#080818",
+     "currency": "EUR",
+     "artists": [],
+     "genres": [],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43180289",
+     "listingid": "2470319",
+     "isSBT": false,
+     "uniquelistingidentifier": "2470319",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "CLUB",
+     "eventname": "ACCESS: D&B & UKG Free Rave",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 1846,
+      "name": "Lakota",
+      "address": "Lakota, 6 Upper York St, Stokes Croft, ",
+      "town": "Bristol",
+      "postcode_lookup": "Bristol",
+      "postcode": "BS2 8QN",
+      "region": "Bristol",
+      "country": "GB",
+      "phone": "01179232225",
+      "latitude": 51.461795,
+      "longitude": -2.589646,
+      "type": "Nightclub",
+      "rating": 4,
+      "reviewCount": 1790
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/a/a/7/2470319_ebe2bfd8_access-d-b-ukg-free-rave_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/a/a/7/2470319_ebe2bfd8_access-d-b-ukg-free-rave.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/a/a/7/2470319_ebe2bfd8_access-d-b-ukg-free-rave_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/a/a/7/2470319_ebe2bfd8_access-d-b-ukg-free-rave_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Bristol/Lakota/ACCESS-DB--UKG-Free-Rave/43180289/",
+     "date": "2027-01-15",
+     "startdate": "2027-01-15T22:00:00+00:00",
+     "enddate": "2027-01-16T03:00:00+00:00",
+     "description": "ACCESS returns for a D&B meets UKG special.",
+     "openingtimes": {
+      "doorsopen": "22:00",
+      "doorsclose": "03:00",
+      "lastentry": "00:00"
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 0,
+      "maxPrice": 5
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#080808",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [
+      {
+       "genreid": "3",
+       "name": "UK Garage"
+      },
+      {
+       "genreid": "8",
+       "name": "Drum and Bass"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43147767",
+     "listingid": "2465971",
+     "isSBT": false,
+     "uniquelistingidentifier": "2465971",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "E.N.D Rave Buzz NYE",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 142941,
+      "name": "North Quay",
+      "address": "Lord Street",
+      "town": "North Quay",
+      "postcode_lookup": "",
+      "postcode": "",
+      "region": "",
+      "country": "IM",
+      "phone": "",
+      "latitude": 55.3781729,
+      "longitude": -3.435973,
+      "type": "Other",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/1/8/f/2465971_08b1fad3_e-n-d-rave-buzz-nye_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/1/8/f/2465971_08b1fad3_e-n-d-rave-buzz-nye.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/1/8/f/2465971_08b1fad3_e-n-d-rave-buzz-nye_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/1/8/f/2465971_08b1fad3_e-n-d-rave-buzz-nye_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Unknown/North-Quay/END-Rave-Buzz-NYE/43147767/",
+     "date": "2026-12-31",
+     "startdate": "2026-12-31T19:00:00+00:00",
+     "enddate": "2027-01-01T01:00:00+00:00",
+     "description": "E.N.D RAVE BUZZ - NEW YEAR'S EVE 2026",
+     "openingtimes": {
+      "doorsopen": "19:00",
+      "doorsclose": "01:00",
+      "lastentry": "19:00"
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 22.5,
+      "maxPrice": 22.5
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#080808",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43010548",
+     "listingid": "2446688",
+     "isSBT": false,
+     "uniquelistingidentifier": "2446688",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "CLUB",
+     "eventname": "UNLICHT PRESENTS: D|K|OXY + LRNZFRDN & MORE @ The Bakery",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 140586,
+      "name": "The Bakery Liverpool",
+      "address": "The Bakery",
+      "town": "Liverpool",
+      "postcode_lookup": "Liverpool",
+      "postcode": "L6 1NF",
+      "region": "Merseyside",
+      "country": "GB",
+      "phone": "",
+      "latitude": 53.4123857,
+      "longitude": -2.9575934,
+      "type": "Nightclub",
+      "rating": 5,
+      "reviewCount": 3
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/f/7/5/2446688_217e02f7_unlicht-presents-d-k-oxy-lrnzfrdn-more-the-bakery_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/f/7/5/2446688_217e02f7_unlicht-presents-d-k-oxy-lrnzfrdn-more-the-bakery.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/f/7/5/2446688_217e02f7_unlicht-presents-d-k-oxy-lrnzfrdn-more-the-bakery_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/f/7/5/2446688_217e02f7_unlicht-presents-d-k-oxy-lrnzfrdn-more-the-bakery_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Liverpool/The-Bakery-Liverpool/UNLICHT-PRESENTS-DKOXY--LRNZFRDN--MORE--The-Bakery/43010548/",
+     "date": "2027-02-26",
+     "startdate": "2027-02-26T21:00:00+00:00",
+     "enddate": "2027-02-27T04:00:00+00:00",
+     "description": "UNLICHT PRESENTS : D|K|OXY + LRNZFRDN (UK DEBUT) @ THE BAKERY",
+     "openingtimes": {
+      "doorsopen": "21:00",
+      "doorsclose": "04:00",
+      "lastentry": "23:30"
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 11,
+      "maxPrice": 14
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#080808",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123595668",
+       "name": "D|K|OXY",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/8/123595668_2ac3e5fe_1024.jpg",
+       "spotifyartisturl": "spotify:artist:0s9SWOzUQ1TZq9Nlqh6Zl3"
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "9",
+       "name": "Techno"
+      },
+      {
+       "genreid": "18",
+       "name": "Hardcore/Hardstyle"
+      },
+      {
+       "genreid": "81",
+       "name": "Hard Dance"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43210355",
+     "listingid": "2475871",
+     "isSBT": false,
+     "uniquelistingidentifier": "K2GRIm6zRJ",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "FOOD",
+     "eventname": "C*ntyRoadz - Night dedicated to Country Music with Live Tributes",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 103835,
+      "name": "FunnyBoyz Liverpool",
+      "address": "63 Blundell Street",
+      "town": "Liverpool",
+      "postcode_lookup": "Liverpool",
+      "postcode": "L1 0AJ",
+      "region": "Merseyside",
+      "country": "GB",
+      "phone": "",
+      "latitude": 53.396651,
+      "longitude": -2.984195,
+      "type": "bar",
+      "rating": 2,
+      "reviewCount": 8
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/9/3/3/2118322_71541799_C-ntyRoadz---A-Night-dedicated-to-Country-Music-with-Live-Tribut_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/9/3/3/2118322_71541799_C-ntyRoadz---A-Night-dedicated-to-Country-Music-with-Live-Tribut.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/9/3/3/2118322_71541799_C-ntyRoadz---A-Night-dedicated-to-Country-Music-with-Live-Tribut_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/9/3/3/2118322_71541799_C-ntyRoadz---A-Night-dedicated-to-Country-Music-with-Live-Tribut_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Liverpool/FunnyBoyz-Liverpool/CntyRoadz---Night-dedicated-to-Country-Music-with-Live-Tributes/43210355/",
+     "date": "2026-12-12",
+     "startdate": "2026-12-12T18:30:00+00:00",
+     "enddate": "2026-12-12T23:00:00+00:00",
+     "description": "Get ready to dance all night as FunnyBoyz hosts CUNTRYROADZ - featuring the iconic Dolly Parton, Taylor Swift & more country icons (Tribute)",
+     "openingtimes": {
+      "doorsopen": "18:30",
+      "doorsclose": "23:00",
+      "lastentry": "19:15"
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 3,
+      "maxPrice": 150
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [],
+     "healthAndSafety": []
+    }
+   ],
+   "elastic": {
+    "timing": 13
+   },
+   "requestId": "api_6b15655583f7a8.36670465"
+  }
+ },
+ {
+  "url": "https://www.skiddle.com/api/v1/events/search/?api_key=REDACTED&keyword=Fontaines+D.C.&description=1&limit=100&offset=200",
+  "status": 200,
+  "body": {
+   "error": 0,
+   "totalcount": "442",
+   "pagecount": 100,
+   "results": [
+    {
+     "id": "42793901",
+     "listingid": "2348771",
+     "isSBT": false,
+     "uniquelistingidentifier": "1J9ZR",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "THEATRE",
+     "eventname": "Miss Saigon",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 128871,
+      "name": "Prince Edward Theatre Old Compton St London W1D 4HS",
+      "address": "Old Compton St",
+      "town": "London",
+      "postcode_lookup": "London",
+      "postcode": "W1D 4HS",
+      "region": "London",
+      "country": "GB",
+      "phone": "344 482 5151",
+      "latitude": 51.5135117,
+      "longitude": -0.1307417,
+      "type": "Theatre",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/e/3/4/2348771_1789999092_miss-saigon_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/e/3/4/2348771_1789999092_miss-saigon.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/e/3/4/2348771_1789999092_miss-saigon_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/e/3/4/2348771_1789999092_miss-saigon_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/London/Prince-Edward-Theatre-Old-Compton-St-London-W1D-4HS/Miss-Saigon/42793901/",
+     "date": "2027-05-31",
+     "startdate": "2027-05-31T19:30:00+00:00",
+     "enddate": "2027-05-31T21:30:00+00:00",
+     "description": "Miss Saigon is reborn in a spectacular new production of Boublil and Schönberg’s legendary musical, with a soaring score and hit songs.",
+     "openingtimes": {
+      "doorsopen": "19:30",
+      "doorsclose": "00:00",
+      "lastentry": "00:00"
+     },
+     "minage": "0",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": false,
+     "ticketpricing": null,
+     "entryprice": "£24.00 - £270.00",
+     "eventvisibility": "public",
+     "ticketUrl": "https%3A%2F%2Fentertainment.skiddle.com%2Fbook%2F1J9ZR-miss-saigon%2F",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43016026",
+     "listingid": "2447358",
+     "isSBT": false,
+     "uniquelistingidentifier": "1JBGL",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "THEATRE",
+     "eventname": "Dirty Dancing - The Classic Story On Stage",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 128871,
+      "name": "Prince Edward Theatre Old Compton St London W1D 4HS",
+      "address": "Old Compton St",
+      "town": "London",
+      "postcode_lookup": "London",
+      "postcode": "W1D 4HS",
+      "region": "London",
+      "country": "GB",
+      "phone": "344 482 5151",
+      "latitude": 51.5135117,
+      "longitude": -0.1307417,
+      "type": "Theatre",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/d/2/8/2447358_1791801158_dirty-dancing--the-classic-story-on-stage_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/d/2/8/2447358_1791801158_dirty-dancing--the-classic-story-on-stage.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/d/2/8/2447358_1791801158_dirty-dancing--the-classic-story-on-stage_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/d/2/8/2447358_1791801158_dirty-dancing--the-classic-story-on-stage_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/London/Prince-Edward-Theatre-Old-Compton-St-London-W1D-4HS/Dirty-Dancing---The-Classic-Story-On-Stage/43016026/",
+     "date": "2027-03-05",
+     "startdate": "2027-03-05T17:00:00+00:00",
+     "enddate": "2027-03-05T19:00:00+00:00",
+     "description": "Dirty Dancing returns to the West End for a limited 15-week season, with hit songs, iconic scenes and sensational dancing.",
+     "openingtimes": {
+      "doorsopen": "17:00",
+      "doorsclose": "00:00",
+      "lastentry": "00:00"
+     },
+     "minage": "0",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": false,
+     "ticketpricing": null,
+     "entryprice": "£30.00 - £180.00",
+     "eventvisibility": "public",
+     "ticketUrl": "https%3A%2F%2Fentertainment.skiddle.com%2Fbook%2F1JBGL-dirty-dancing-the-classic-story-on-stage%2F",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [],
+     "healthAndSafety": []
+    },
+    {
+     "id": "42793888",
+     "listingid": "2348758",
+     "isSBT": false,
+     "uniquelistingidentifier": "1J9ZR",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "THEATRE",
+     "eventname": "Miss Saigon",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 128871,
+      "name": "Prince Edward Theatre Old Compton St London W1D 4HS",
+      "address": "Old Compton St",
+      "town": "London",
+      "postcode_lookup": "London",
+      "postcode": "W1D 4HS",
+      "region": "London",
+      "country": "GB",
+      "phone": "344 482 5151",
+      "latitude": 51.5135117,
+      "longitude": -0.1307417,
+      "type": "Theatre",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/8/a/2/2348758_1789999092_miss-saigon_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/8/a/2/2348758_1789999092_miss-saigon.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/8/a/2/2348758_1789999092_miss-saigon_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/8/a/2/2348758_1789999092_miss-saigon_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/London/Prince-Edward-Theatre-Old-Compton-St-London-W1D-4HS/Miss-Saigon/42793888/",
+     "date": "2027-07-30",
+     "startdate": "2027-07-30T19:30:00+00:00",
+     "enddate": "2027-07-30T21:30:00+00:00",
+     "description": "Miss Saigon is reborn in a spectacular new production of Boublil and Schönberg’s legendary musical, with a soaring score and hit songs.",
+     "openingtimes": {
+      "doorsopen": "19:30",
+      "doorsclose": "00:00",
+      "lastentry": "00:00"
+     },
+     "minage": "0",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": false,
+     "ticketpricing": null,
+     "entryprice": "£24.00 - £270.00",
+     "eventvisibility": "public",
+     "ticketUrl": "https%3A%2F%2Fentertainment.skiddle.com%2Fbook%2F1J9ZR-miss-saigon%2F",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43159419",
+     "listingid": "2466671",
+     "isSBT": false,
+     "uniquelistingidentifier": "1JBGL",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "THEATRE",
+     "eventname": "Dirty Dancing - The Classic Story On Stage",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 128871,
+      "name": "Prince Edward Theatre Old Compton St London W1D 4HS",
+      "address": "Old Compton St",
+      "town": "London",
+      "postcode_lookup": "London",
+      "postcode": "W1D 4HS",
+      "region": "London",
+      "country": "GB",
+      "phone": "344 482 5151",
+      "latitude": 51.5135117,
+      "longitude": -0.1307417,
+      "type": "Theatre",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/a/f/8/2466671_1793857611_dirty-dancing--the-classic-story-on-stage_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/a/f/8/2466671_1793857611_dirty-dancing--the-classic-story-on-stage.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/a/f/8/2466671_1793857611_dirty-dancing--the-classic-story-on-stage_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/a/f/8/2466671_1793857611_dirty-dancing--the-classic-story-on-stage_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/London/Prince-Edward-Theatre-Old-Compton-St-London-W1D-4HS/Dirty-Dancing---The-Classic-Story-On-Stage/43159419/",
+     "date": "2027-02-14",
+     "startdate": "2027-02-14T14:30:00+00:00",
+     "enddate": "2027-02-14T16:30:00+00:00",
+     "description": "Dirty Dancing returns to the West End for a limited 15-week season, with hit songs, iconic scenes and sensational dancing.",
+     "openingtimes": {
+      "doorsopen": "14:30",
+      "doorsclose": "00:00",
+      "lastentry": "00:00"
+     },
+     "minage": "0",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": false,
+     "ticketpricing": null,
+     "entryprice": "£30.00 - £180.00",
+     "eventvisibility": "public",
+     "ticketUrl": "https%3A%2F%2Fentertainment.skiddle.com%2Fbook%2F1JBGL-dirty-dancing-the-classic-story-on-stage%2F",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43016073",
+     "listingid": "2447405",
+     "isSBT": false,
+     "uniquelistingidentifier": "1JBGL",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "THEATRE",
+     "eventname": "Dirty Dancing - The Classic Story On Stage",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 128871,
+      "name": "Prince Edward Theatre Old Compton St London W1D 4HS",
+      "address": "Old Compton St",
+      "town": "London",
+      "postcode_lookup": "London",
+      "postcode": "W1D 4HS",
+      "region": "London",
+      "country": "GB",
+      "phone": "344 482 5151",
+      "latitude": 51.5135117,
+      "longitude": -0.1307417,
+      "type": "Theatre",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/8/a/7/2447405_1791801159_dirty-dancing--the-classic-story-on-stage_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/8/a/7/2447405_1791801159_dirty-dancing--the-classic-story-on-stage.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/8/a/7/2447405_1791801159_dirty-dancing--the-classic-story-on-stage_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/8/a/7/2447405_1791801159_dirty-dancing--the-classic-story-on-stage_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/London/Prince-Edward-Theatre-Old-Compton-St-London-W1D-4HS/Dirty-Dancing---The-Classic-Story-On-Stage/43016073/",
+     "date": "2027-02-20",
+     "startdate": "2027-02-20T14:30:00+00:00",
+     "enddate": "2027-02-20T16:30:00+00:00",
+     "description": "Dirty Dancing returns to the West End for a limited 15-week season, with hit songs, iconic scenes and sensational dancing.",
+     "openingtimes": {
+      "doorsopen": "14:30",
+      "doorsclose": "00:00",
+      "lastentry": "00:00"
+     },
+     "minage": "0",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": false,
+     "ticketpricing": null,
+     "entryprice": "£30.00 - £180.00",
+     "eventvisibility": "public",
+     "ticketUrl": "https%3A%2F%2Fentertainment.skiddle.com%2Fbook%2F1JBGL-dirty-dancing-the-classic-story-on-stage%2F",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [],
+     "healthAndSafety": []
+    }
+   ],
+   "elastic": {
+    "timing": 12
+   },
+   "requestId": "api_6b15655988f744.50557629"
+  }
+ },
+ {
+  "url": "https://www.skiddle.com/api/v1/events/search/?api_key=REDACTED&keyword=Arctic+Monkeys&description=1&limit=100&offset=0",
+  "status": 200,
+  "body": {
+   "error": 0,
+   "totalcount": "47",
+   "pagecount": 47,
+   "results": [
+    {
+     "id": "43163512",
+     "listingid": "2468273",
+     "isSBT": false,
+     "uniquelistingidentifier": "2468273",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "The Arctic Monkeys by The Mardy Bums",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 100301,
+      "name": "Canvas Mansfield",
+      "address": "62 leeming street mansfield",
+      "town": "Mansfield",
+      "postcode_lookup": "Nottingham",
+      "postcode": "NG18 1NG",
+      "region": "Nottingham",
+      "country": "GB",
+      "phone": "01623 633330",
+      "latitude": 53.146304,
+      "longitude": -1.194336,
+      "type": "live",
+      "rating": 4,
+      "reviewCount": 442
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/c/d/1/2468273_7d461b21_the-arctic-monkeys-by-the-mardy-bums_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/c/d/1/2468273_7d461b21_the-arctic-monkeys-by-the-mardy-bums.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/c/d/1/2468273_7d461b21_the-arctic-monkeys-by-the-mardy-bums_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/c/d/1/2468273_7d461b21_the-arctic-monkeys-by-the-mardy-bums_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Nottingham/Canvas-Mansfield/The-Arctic-Monkeys-by-The-Mardy-Bums/43163512/",
+     "date": "2027-02-12",
+     "startdate": "2027-02-12T18:30:00+00:00",
+     "enddate": "2027-02-12T23:45:00+00:00",
+     "description": "Fuelled by a shared passion for one of Sheffield's finest bands The Arctic Monkeys, Mardy Bums have taken the UK by storm.",
+     "openingtimes": {
+      "doorsopen": "18:30",
+      "doorsclose": "23:45",
+      "lastentry": "20:00"
+     },
+     "minage": "14",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 15,
+      "maxPrice": 15
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#080808",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43124411",
+     "listingid": "2457614",
+     "isSBT": false,
+     "uniquelistingidentifier": "2457614",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "Arctic Monkeys performed LIVE in Liverpool",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 141727,
+      "name": "Camp And Furnace",
+      "address": "Kerson Works",
+      "town": "Liverpool",
+      "postcode_lookup": "Liverpool",
+      "postcode": "L1 0BY",
+      "region": "Merseyside",
+      "country": "GB",
+      "phone": "",
+      "latitude": 53.3944929,
+      "longitude": -2.9804904,
+      "type": "live",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/e/2/2457614_74bc8aca_arctic-monkeys-performed-live-in-liverpool_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/e/2/2457614_74bc8aca_arctic-monkeys-performed-live-in-liverpool.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/e/2/2457614_74bc8aca_arctic-monkeys-performed-live-in-liverpool_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/2/e/2/2457614_74bc8aca_arctic-monkeys-performed-live-in-liverpool_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/Arctic-Monkeys-performed-LIVE-in-Liverpool/43124411/",
+     "date": "2027-01-23",
+     "startdate": "2027-01-23T19:00:00+00:00",
+     "enddate": "2027-01-23T23:00:00+00:00",
+     "description": "The next best thing to seeing Arctic Monkeys live! Experience all the iconic hits, unmistakable sound and energy with Arctic Monkeyz at Camp & Furnace",
+     "openingtimes": {
+      "doorsopen": "19:00",
+      "doorsclose": "23:00",
+      "lastentry": ""
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 12.5,
+      "maxPrice": 15
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#181818",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123590424",
+       "name": "Arctic Monkeyz",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/4/123590424_1_1024.jpg",
+       "spotifyartisturl": null
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "5",
+       "name": "Rock"
+      },
+      {
+       "genreid": "20",
+       "name": "Pop"
+      },
+      {
+       "genreid": "26",
+       "name": "Indie"
+      },
+      {
+       "genreid": "86",
+       "name": "Nu Indie"
+      },
+      {
+       "genreid": "98",
+       "name": "Indie Pop"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43249335",
+     "listingid": "2483289",
+     "isSBT": false,
+     "uniquelistingidentifier": "2483289",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "CLUB",
+     "eventname": "Mardy Bums - An Arctic Monkeys tribute",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 133926,
+      "name": "The Venue, Bucks",
+      "address": "Bucks Students Union",
+      "town": "High Wycombe",
+      "postcode_lookup": "High-Wycombe",
+      "postcode": "HP11 2JZ",
+      "region": "Buckinghamshire",
+      "country": "GB",
+      "phone": "01494601600",
+      "latitude": 51.6284444,
+      "longitude": -0.7529402,
+      "type": "Nightclub",
+      "rating": 4,
+      "reviewCount": 79
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/1/5/6/2483289_a30bdcc3_mardy-bums-an-arctic-monkeys-tribute_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/1/5/6/2483289_a30bdcc3_mardy-bums-an-arctic-monkeys-tribute.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/1/5/6/2483289_a30bdcc3_mardy-bums-an-arctic-monkeys-tribute_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/1/5/6/2483289_a30bdcc3_mardy-bums-an-arctic-monkeys-tribute_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/High-Wycombe/The-Venue%2C-Bucks/Mardy-Bums---An-Arctic-Monkeys-tribute/43249335/",
+     "date": "2027-01-14",
+     "startdate": "2027-01-14T19:00:00+00:00",
+     "enddate": "2027-01-14T23:30:00+00:00",
+     "description": "Get ready for Mardy Bums, an Arctic Monkeys tribute band bringing iconic indie anthems, electrifying live energy and all your favourite hits!",
+     "openingtimes": {
+      "doorsopen": "19:00",
+      "doorsclose": "23:30",
+      "lastentry": "23:00"
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 0,
+      "maxPrice": 5
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#080808",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [
+      {
+       "genreid": "26",
+       "name": "Indie"
+      },
+      {
+       "genreid": "98",
+       "name": "Indie Pop"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43191358",
+     "listingid": "2472854",
+     "isSBT": false,
+     "uniquelistingidentifier": "2472854",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "Antarctic Monkeys",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 1287,
+      "name": "The Flowerpot",
+      "address": "19-25 King Street",
+      "town": "Derby",
+      "postcode_lookup": "Derby",
+      "postcode": "DE1 3DZ",
+      "region": "Derbyshire",
+      "country": "GB",
+      "phone": "01332 204955",
+      "latitude": 52.926283,
+      "longitude": -1.479621,
+      "type": "live",
+      "rating": 4,
+      "reviewCount": 969
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/6/9/2472854_f748f921_antarctic-monkeys_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/6/9/2472854_f748f921_antarctic-monkeys.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/6/9/2472854_f748f921_antarctic-monkeys_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/2/6/9/2472854_f748f921_antarctic-monkeys_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Derby/The-Flowerpot/Antarctic-Monkeys/43191358/",
+     "date": "2027-03-12",
+     "startdate": "2027-03-12T20:00:00+00:00",
+     "enddate": "2027-03-12T23:00:00+00:00",
+     "description": "The UK's No.1 Tribute To The Arctic Monkeys",
+     "openingtimes": {
+      "doorsopen": "20:00",
+      "doorsclose": "23:00",
+      "lastentry": "21:00"
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 20,
+      "maxPrice": 20
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#080808",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123499850",
+       "name": "Antarctic Monkeys",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/0/123499850_1_1024.jpg",
+       "spotifyartisturl": null
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "5",
+       "name": "Rock"
+      },
+      {
+       "genreid": "26",
+       "name": "Indie"
+      },
+      {
+       "genreid": "46",
+       "name": "Alternative"
+      },
+      {
+       "genreid": "98",
+       "name": "Indie Pop"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "42171164",
+     "listingid": "2221387",
+     "isSBT": false,
+     "uniquelistingidentifier": "2221387",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "Arctic Numpties",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 58053,
+      "name": "EngineRooms",
+      "address": " West Quay Road, Southampton, SO15 1GZ",
+      "town": "Southampton",
+      "postcode_lookup": "Southampton",
+      "postcode": "SO15 1GZ",
+      "region": "Hants",
+      "country": "GB",
+      "phone": "07774 788553",
+      "latitude": 50.901299,
+      "longitude": -1.411675,
+      "type": "Nightclub",
+      "rating": 4,
+      "reviewCount": 5403
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/1/4/0/2221387_04dffe26_arctic-numpties_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/1/4/0/2221387_04dffe26_arctic-numpties.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/1/4/0/2221387_04dffe26_arctic-numpties_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/1/4/0/2221387_04dffe26_arctic-numpties_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Southampton/EngineRooms/Arctic-Numpties/42171164/",
+     "date": "2026-12-12",
+     "startdate": "2026-12-12T19:00:00+00:00",
+     "enddate": "2026-12-12T23:00:00+00:00",
+     "description": "Arctic Numpties bring the ultimate Arctic Monkeys tribute to EngineRooms, serving up all the indie anthems, sharp riffs, and singalong classics.",
+     "openingtimes": {
+      "doorsopen": "19:00",
+      "doorsclose": "23:00",
+      "lastentry": ""
+     },
+     "minage": "14",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 18.5,
+      "maxPrice": 18.5
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#081818",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [
+      {
+       "genreid": "26",
+       "name": "Indie"
+      },
+      {
+       "genreid": "98",
+       "name": "Indie Pop"
+      }
+     ],
+     "healthAndSafety": []
+    }
+   ],
+   "elastic": {
+    "timing": 8
+   },
+   "requestId": "api_6b15655a0ca359.32186856"
+  }
+ },
+ {
+  "url": "https://www.skiddle.com/api/v1/events/search/?api_key=REDACTED&keyword=Sam+Fender&description=1&limit=100&offset=0",
+  "status": 200,
+  "body": {
+   "error": 0,
+   "totalcount": "128",
+   "pagecount": 100,
+   "results": [
+    {
+     "id": "43167681",
+     "listingid": "2468817",
+     "isSBT": false,
+     "uniquelistingidentifier": "2468817",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "Sam Fender by Same Fender",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 100301,
+      "name": "Canvas Mansfield",
+      "address": "62 leeming street mansfield",
+      "town": "Mansfield",
+      "postcode_lookup": "Nottingham",
+      "postcode": "NG18 1NG",
+      "region": "Nottingham",
+      "country": "GB",
+      "phone": "01623 633330",
+      "latitude": 53.146304,
+      "longitude": -1.194336,
+      "type": "live",
+      "rating": 4,
+      "reviewCount": 442
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/d/9/d/2468817_1cef442e_sam-fender-by-same-fender_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/d/9/d/2468817_1cef442e_sam-fender-by-same-fender.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/d/9/d/2468817_1cef442e_sam-fender-by-same-fender_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/d/9/d/2468817_1cef442e_sam-fender-by-same-fender_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Nottingham/Canvas-Mansfield/Sam-Fender-by-Same-Fender/43167681/",
+     "date": "2027-03-19",
+     "startdate": "2027-03-19T18:30:00+00:00",
+     "enddate": "2027-03-19T23:45:00+00:00",
+     "description": "NEW TO CANVAS FOR 2027 \nThe Geordie Springsteen comes to Mansfield...",
+     "openingtimes": {
+      "doorsopen": "18:30",
+      "doorsclose": "23:45",
+      "lastentry": "20:00"
+     },
+     "minage": "14",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 9,
+      "maxPrice": 9
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#080808",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [],
+     "healthAndSafety": []
+    },
+    {
+     "id": "42832829",
+     "listingid": "2358945",
+     "isSBT": false,
+     "uniquelistingidentifier": "2358945",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "Sam Offender (The UK's Premier Sam Fender Tribute)",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 690,
+      "name": "The Brickyard",
+      "address": "Richmond Hall, 14 Fisher Street",
+      "town": "Carlisle",
+      "postcode_lookup": "Carlisle",
+      "postcode": "CA3 8RN",
+      "region": "Cumbria",
+      "country": "GB",
+      "phone": "01228 512220",
+      "latitude": 54.896321,
+      "longitude": -2.938858,
+      "type": "live",
+      "rating": 4,
+      "reviewCount": 499
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/3/7/6/2358945_f0438c41_sam-offender-the-uk-s-premier-sam-fender-tribute-_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/3/7/6/2358945_f0438c41_sam-offender-the-uk-s-premier-sam-fender-tribute-.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/3/7/6/2358945_f0438c41_sam-offender-the-uk-s-premier-sam-fender-tribute-_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/3/7/6/2358945_f0438c41_sam-offender-the-uk-s-premier-sam-fender-tribute-_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Carlisle/The-Brickyard/Sam-Offender-The-UKs-Premier-Sam-Fender-Tribute/42832829/",
+     "date": "2027-02-13",
+     "startdate": "2027-02-13T19:30:00+00:00",
+     "enddate": "2027-02-13T23:00:00+00:00",
+     "description": "Sam Offender; The UK's Premier Sam Fender Tribute is coming to The Brickyard in Carlisle for the first time ever!",
+     "openingtimes": {
+      "doorsopen": "19:30",
+      "doorsclose": "23:00",
+      "lastentry": ""
+     },
+     "minage": "14",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 15,
+      "maxPrice": 15
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#181808",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123596384",
+       "name": "Sam Offender",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/4/123596384_1_1024.jpg",
+       "spotifyartisturl": null
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "5",
+       "name": "Rock"
+      },
+      {
+       "genreid": "26",
+       "name": "Indie"
+      },
+      {
+       "genreid": "46",
+       "name": "Alternative"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43126350",
+     "listingid": "2458209",
+     "isSBT": false,
+     "uniquelistingidentifier": "2458209",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "Happy Bus Coach: Sam Fender at Murrayfield 8th July 2027",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 127562,
+      "name": "Scottish Gas Murrayfield Stadium",
+      "address": "Roseburn Street",
+      "town": "Edinburgh",
+      "postcode_lookup": "Edinburgh",
+      "postcode": "EH12 5PJ",
+      "region": "Scotland",
+      "country": "GB",
+      "phone": "",
+      "latitude": 55.942195,
+      "longitude": -3.2409127,
+      "type": "Sports",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/6/f/4/2458209_51371745_Happy-Bus-Coach--Sam-Fender-at-Murrayfield-8th-July-2027_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/6/f/4/2458209_51371745_Happy-Bus-Coach--Sam-Fender-at-Murrayfield-8th-July-2027.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/6/f/4/2458209_51371745_Happy-Bus-Coach--Sam-Fender-at-Murrayfield-8th-July-2027_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/6/f/4/2458209_51371745_Happy-Bus-Coach--Sam-Fender-at-Murrayfield-8th-July-2027_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Edinburgh/Scottish-Gas-Murrayfield-Stadium/Happy-Bus-Coach-Sam-Fender-at-Murrayfield-8th-July-2027/43126350/",
+     "date": "2027-07-08",
+     "startdate": "2027-07-08T17:00:00+00:00",
+     "enddate": "2027-07-08T23:00:00+00:00",
+     "description": "Book your Happy Bus coach ticket now and sort your travel for Sam Fender at Murray Stadium in Edinburgh. All coach tickets are for return travel.",
+     "openingtimes": {
+      "doorsopen": "17:00",
+      "doorsclose": "23:00",
+      "lastentry": ""
+     },
+     "minage": "16",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 20,
+      "maxPrice": 50
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#c8c8d8",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43142079",
+     "listingid": "2464348",
+     "isSBT": false,
+     "uniquelistingidentifier": "2464348",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "Happy Bus Coach: Sam Fender at Murrayfield 10th July 2027",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 127562,
+      "name": "Scottish Gas Murrayfield Stadium",
+      "address": "Roseburn Street",
+      "town": "Edinburgh",
+      "postcode_lookup": "Edinburgh",
+      "postcode": "EH12 5PJ",
+      "region": "Scotland",
+      "country": "GB",
+      "phone": "",
+      "latitude": 55.942195,
+      "longitude": -3.2409127,
+      "type": "Sports",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/0/6/9/2464348_76724189_Happy-Bus-Coach--Sam-Fender-at-Murrayfield-10th-July-2027_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/0/6/9/2464348_76724189_Happy-Bus-Coach--Sam-Fender-at-Murrayfield-10th-July-2027.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/0/6/9/2464348_76724189_Happy-Bus-Coach--Sam-Fender-at-Murrayfield-10th-July-2027_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/0/6/9/2464348_76724189_Happy-Bus-Coach--Sam-Fender-at-Murrayfield-10th-July-2027_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Edinburgh/Scottish-Gas-Murrayfield-Stadium/Happy-Bus-Coach-Sam-Fender-at-Murrayfield-10th-July-2027/43142079/",
+     "date": "2027-07-10",
+     "startdate": "2027-07-10T17:00:00+00:00",
+     "enddate": "2027-07-10T23:00:00+00:00",
+     "description": "Book your Happy Bus coach ticket now and sort your travel for Sam Fender at Murray Stadium in Edinburgh. All coach tickets are for return travel.",
+     "openingtimes": {
+      "doorsopen": "17:00",
+      "doorsclose": "23:00",
+      "lastentry": ""
+     },
+     "minage": "16",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 20,
+      "maxPrice": 50
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#c8c8d8",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [],
+     "healthAndSafety": []
+    },
+    {
+     "id": "42577941",
+     "listingid": "2300605",
+     "isSBT": false,
+     "uniquelistingidentifier": "2300605",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "FEST",
+     "eventname": "Rock Werchter",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 123411,
+      "name": "Festivalpark Werchter",
+      "address": "Festivalpark Werchter",
+      "town": "Werchter",
+      "postcode_lookup": "belgium",
+      "postcode": "",
+      "region": "Belgium",
+      "country": "BE",
+      "phone": "",
+      "latitude": 50.96819259,
+      "longitude": 4.68467369,
+      "type": "live",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/c/c/8/2300605_72987488_Rock-Werchter_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/c/c/8/2300605_72987488_Rock-Werchter.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/c/c/8/2300605_72987488_Rock-Werchter_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/c/c/8/2300605_72987488_Rock-Werchter_1024.webp",
+     "link": "https://www.skiddle.com/festivals/rock-werchter/",
+     "date": "2027-07-01",
+     "startdate": "2027-07-01T11:00:00+00:00",
+     "enddate": "2027-07-04T23:00:00+00:00",
+     "description": "There's no doubting Rock Werchters commitment to every musical genre.",
+     "openingtimes": {
+      "doorsopen": "11:00",
+      "doorsclose": "23:00",
+      "lastentry": ""
+     },
+     "minage": "",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": false,
+     "ticketpricing": null,
+     "entryprice": "0",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "festivalId": 1213,
+     "festival": {
+      "id": 1213,
+      "name": "Rock Werchter ",
+      "earliestStartDate": null
+     },
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#f89898",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123543865",
+       "name": "5 Seconds of Summer",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/5/123543865_1024.jpg",
+       "spotifyartisturl": "spotify:artist:5Rl15oVamLq7FbSb0NNBNy"
+      },
+      {
+       "artistid": "123510632",
+       "name": "Tame Impala",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/2/123510632_267.jpg",
+       "spotifyartisturl": "spotify:artist:5INjqkS1o8h1imAzPqGZBb"
+      },
+      {
+       "artistid": "123611539",
+       "name": "Sombr",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/9/123611539_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:4G9NDjRyZFDlJKMRL8hx3S"
+      },
+      {
+       "artistid": "123613682",
+       "name": "Adela",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/2/123613682_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:2qanRMyA5bNuTvz1dK45OP"
+      },
+      {
+       "artistid": "123460268",
+       "name": "Muse",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/8/123460268_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:12Chz98pHFMPJEknJQMWvI"
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "5",
+       "name": "Rock"
+      },
+      {
+       "genreid": "26",
+       "name": "Indie"
+      },
+      {
+       "genreid": "36",
+       "name": "Rap"
+      },
+      {
+       "genreid": "46",
+       "name": "Alternative"
+      }
+     ],
+     "healthAndSafety": []
+    }
+   ],
+   "elastic": {
+    "timing": 6
+   },
+   "requestId": "api_6b15655a78e1d8.79804975"
+  }
+ },
+ {
+  "url": "https://www.skiddle.com/api/v1/events/search/?api_key=REDACTED&keyword=Sam+Fender&description=1&limit=100&offset=100",
+  "status": 200,
+  "body": {
+   "error": 0,
+   "totalcount": "128",
+   "pagecount": 28,
+   "results": [
+    {
+     "id": "42626991",
+     "listingid": "2314741",
+     "isSBT": false,
+     "uniquelistingidentifier": "2314741",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "FEST",
+     "eventname": "Beardy Folk Festival",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 22710,
+      "name": "Hopton Court",
+      "address": "Hopton Court, Hopton Wafers, Nr Ludlow",
+      "town": "Nr Ludlow",
+      "postcode_lookup": "Dudley",
+      "postcode": "DY14 0EF",
+      "region": "West Midlands",
+      "country": "GB",
+      "phone": "01299 270734",
+      "latitude": 52.385539,
+      "longitude": -2.528524,
+      "type": "Outdoors",
+      "rating": 4,
+      "reviewCount": 70
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/b/f/2314741_26594336_Beardy-Folk-Festival_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/b/f/2314741_26594336_Beardy-Folk-Festival.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/b/f/2314741_26594336_Beardy-Folk-Festival_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/2/b/f/2314741_26594336_Beardy-Folk-Festival_1024.webp",
+     "link": "https://www.skiddle.com/festivals/beardy-folk-festival/",
+     "date": "2027-06-17",
+     "startdate": "2027-06-17T11:00:00+00:00",
+     "enddate": "2027-06-20T23:00:00+00:00",
+     "description": "Midsummer folk festival.",
+     "openingtimes": {
+      "doorsopen": "11:00",
+      "doorsclose": "23:00",
+      "lastentry": ""
+     },
+     "minage": "",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": false,
+     "ticketpricing": null,
+     "entryprice": "0",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "festivalId": 2795,
+     "festival": {
+      "id": 2795,
+      "name": "Beardy Folk Festival",
+      "earliestStartDate": null
+     },
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#f8f8f8",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123546614",
+       "name": "Elephant Sessions",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/4/123546614_2_1024.jpg",
+       "spotifyartisturl": "spotify:artist:1C4qzAoWeKRKYqm26fKvWq"
+      },
+      {
+       "artistid": "123609109",
+       "name": "Shanghai Treason",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/9/123609109_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:0oNFQCF0F1BPO4UKPgO7Zt"
+      },
+      {
+       "artistid": "123505822",
+       "name": "Martha Tilston",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/2/123505822_267.jpg",
+       "spotifyartisturl": "spotify:artist:7qYuquYwhkc9HEa9tV3QXM"
+      },
+      {
+       "artistid": "123530552",
+       "name": "The Bar-Steward Sons of Val Doonican",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/2/123530552_267.jpg",
+       "spotifyartisturl": "spotify:artist:784raV75AJ0QjwVLzpvKkJ"
+      },
+      {
+       "artistid": "123551649",
+       "name": "William The Conqueror",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/9/123551649_3_1024.jpg",
+       "spotifyartisturl": "spotify:artist:1r3usFuloWo113ldctoDnX"
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "44",
+       "name": "Folk"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "42702529",
+     "listingid": "2331184",
+     "isSBT": false,
+     "uniquelistingidentifier": "2331184",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "FEST",
+     "eventname": "Shrewsbury Folk Festival",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 129220,
+      "name": "West Midlands Showground, Shrewsbury",
+      "address": "Ravenhill",
+      "town": "Shrewsbury",
+      "postcode_lookup": "Shrewsbury",
+      "postcode": "SY2 6JY",
+      "region": "Shropshire",
+      "country": "GB",
+      "phone": "",
+      "latitude": 52.715459,
+      "longitude": -2.764031,
+      "type": "Outdoors",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/c/2/e/2331184_28774951_Shrewsbury-Folk-Festival_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/c/2/e/2331184_28774951_Shrewsbury-Folk-Festival.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/c/2/e/2331184_28774951_Shrewsbury-Folk-Festival_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/c/2/e/2331184_28774951_Shrewsbury-Folk-Festival_1024.webp",
+     "link": "https://www.skiddle.com/festivals/shrewsbury-folk-festival/",
+     "date": "2027-08-27",
+     "startdate": "2027-08-27T11:00:00+00:00",
+     "enddate": "2027-08-30T23:00:00+00:00",
+     "description": "Shrewsbury Folk Festival. You can't imagine how much you will discover!",
+     "openingtimes": {
+      "doorsopen": "11:00",
+      "doorsclose": "23:00",
+      "lastentry": ""
+     },
+     "minage": "",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": false,
+     "ticketpricing": null,
+     "entryprice": "0",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "festivalId": 460,
+     "festival": {
+      "id": 460,
+      "name": "Shrewsbury Folk Festival",
+      "earliestStartDate": null
+     },
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#f8f8f8",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123556070",
+       "name": "Orchestra Baobab",
+       "image": "https://d1plawd8huk6hh.cloudfront.net/assets/default400.png",
+       "spotifyartisturl": "spotify:artist:7xT0arvCDupDU1YYy0BNv9"
+      },
+      {
+       "artistid": "123571608",
+       "name": "Richard Thompson",
+       "image": "https://d1plawd8huk6hh.cloudfront.net/assets/default400.png",
+       "spotifyartisturl": "spotify:artist:5w75MoT8FfcGOMgjgrj1cz"
+      },
+      {
+       "artistid": "123514720",
+       "name": "Grainne Duffy",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/0/123514720_267.jpg",
+       "spotifyartisturl": "spotify:artist:5k3e73Wt8kxc6NbdW52lSs"
+      },
+      {
+       "artistid": "123525086",
+       "name": "Grace Petrie",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/6/123525086_267.jpg",
+       "spotifyartisturl": "spotify:artist:4bFdVUzXSr2unwjEoOe5dY"
+      },
+      {
+       "artistid": "123547361",
+       "name": "Edward II",
+       "image": "https://d1plawd8huk6hh.cloudfront.net/assets/default400.png",
+       "spotifyartisturl": "spotify:artist:1ruCdOWK71kPWMChOrNFuC"
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "44",
+       "name": "Folk"
+      },
+      {
+       "genreid": "46",
+       "name": "Alternative"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43145503",
+     "listingid": "2465310",
+     "isSBT": false,
+     "uniquelistingidentifier": "2465310",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "FEST",
+     "eventname": "Run Away Festival - New Year's Eve 2026",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 134851,
+      "name": "Chelmsford Racecourse",
+      "address": "City Racecourse",
+      "town": "Chelmsford",
+      "postcode_lookup": "Chelmsford",
+      "postcode": "CM3 1QP",
+      "region": "Essex",
+      "country": "GB",
+      "phone": "",
+      "latitude": 51.8420471,
+      "longitude": 0.5128143,
+      "type": "Nightclub",
+      "rating": 3,
+      "reviewCount": 165
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/7/5/f/2465310_5cf06876_run-away-festival-new-year-s-eve_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/7/5/f/2465310_5cf06876_run-away-festival-new-year-s-eve.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/7/5/f/2465310_5cf06876_run-away-festival-new-year-s-eve_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/7/5/f/2465310_5cf06876_run-away-festival-new-year-s-eve_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Chelmsford/Chelmsford-Racecourse/Run-Away-Festival---New-Years-Eve-2026/43145503/",
+     "date": "2026-12-31",
+     "startdate": "2026-12-31T15:00:00+00:00",
+     "enddate": "2027-01-01T01:00:00+00:00",
+     "description": "TICKETS ARE LIVE. PLEASE PURCHASE QUICKLY, WE EXPECT THIS TO SELL OUT QUICKLY. IF YOU DO NOT PURCHASE TODAY YOU WILL MISS OUT",
+     "openingtimes": {
+      "doorsopen": "15:00",
+      "doorsclose": "01:00",
+      "lastentry": ""
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 61,
+      "maxPrice": 91.5
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": true,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#d8d8e8",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123589897",
+       "name": "Beave",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/7/123589897_841df646_1024.jpg",
+       "spotifyartisturl": "spotify:artist:4hdzhylhAgcDNgyyMTNQaS"
+      },
+      {
+       "artistid": "123514070",
+       "name": "Sidney Charles",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/0/123514070_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:0J6ZEXmLQfZMeHBoa4JZTH"
+      },
+      {
+       "artistid": "123584872",
+       "name": "Kolter",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/2/123584872_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:2Invsp3HSrAeJy4u7Retry"
+      },
+      {
+       "artistid": "123585865",
+       "name": "Kepler",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/5/123585865_3_1024.jpg",
+       "spotifyartisturl": "spotify:artist:4yGWhPE8bcrYShFXg6iCxV"
+      },
+      {
+       "artistid": "123547758",
+       "name": "Prunk",
+       "image": "https://d1plawd8huk6hh.cloudfront.net/assets/default400.png",
+       "spotifyartisturl": "spotify:artist:6FJfLfGO9X2AVNz0sFscrG"
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "1",
+       "name": "House"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43160288",
+     "listingid": "2467122",
+     "isSBT": false,
+     "uniquelistingidentifier": "2467122",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "CLUB",
+     "eventname": "Critical Music XXV",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 85934,
+      "name": "The Cause London",
+      "address": "Silver Building, 60 Dock Road",
+      "town": "London",
+      "postcode_lookup": "London",
+      "postcode": "E16 1YZ",
+      "region": "London",
+      "country": "GB",
+      "phone": "",
+      "latitude": 51.5045406,
+      "longitude": 0.0173463,
+      "type": "Nightclub",
+      "rating": 4,
+      "reviewCount": 864
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/c/3/7/2467122_daa44962_critical-music-xxv_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/c/3/7/2467122_daa44962_critical-music-xxv.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/c/3/7/2467122_daa44962_critical-music-xxv_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/c/3/7/2467122_daa44962_critical-music-xxv_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/London/The-Cause-London/Critical-Music-XXV/43160288/",
+     "date": "2027-02-06",
+     "startdate": "2027-02-06T14:00:00+00:00",
+     "enddate": "2027-02-06T22:00:00+00:00",
+     "description": "Critical returns to London with one of the biggest Underground Sonics lineups to date to celebrate 25 years of Critical. Remaining tickets live.",
+     "openingtimes": {
+      "doorsopen": "14:00",
+      "doorsclose": "22:00",
+      "lastentry": "18:00"
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 25,
+      "maxPrice": 32
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": true,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#080808",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123501862",
+       "name": "Bladerunner",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/2/123501862_267.jpg",
+       "spotifyartisturl": "spotify:artist:4yvREhViCsrwclRdBAdlOl"
+      },
+      {
+       "artistid": "123484874",
+       "name": "S.P.Y",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/4/123484874_267.jpg",
+       "spotifyartisturl": "spotify:artist:6aJAd8zM1s3Slw64KfsmaF"
+      },
+      {
+       "artistid": "123483296",
+       "name": "Machinedrum",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/6/123483296_267.jpg",
+       "spotifyartisturl": "spotify:artist:06xa1OLBsMQJFXcl2tQkH4"
+      },
+      {
+       "artistid": "123510316",
+       "name": "Mefjus",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/6/123510316_267.jpg",
+       "spotifyartisturl": "spotify:artist:54qqaSH6byJIb8eFWxe3Pj"
+      },
+      {
+       "artistid": "123577965",
+       "name": "IMANU",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/5/123577965_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:5Y7rFm0tiJTVDzGLMzz0W1"
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "8",
+       "name": "Drum and Bass"
+      },
+      {
+       "genreid": "78",
+       "name": "Bass Music"
+      },
+      {
+       "genreid": "80",
+       "name": "Jungle"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43019780",
+     "listingid": "2448550",
+     "isSBT": false,
+     "uniquelistingidentifier": "2448550",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "FEST",
+     "eventname": "Park Rock Richmond 2027",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 132750,
+      "name": "Old Deer Park, Richmond",
+      "address": "Old Deer Park",
+      "town": "Richmond",
+      "postcode_lookup": "Twickenham",
+      "postcode": "TW9 2SL",
+      "region": "Surrey",
+      "country": "GB",
+      "phone": "",
+      "latitude": 51.46540039,
+      "longitude": -0.30953698,
+      "type": "Outdoors",
+      "rating": 4,
+      "reviewCount": 165
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/9/1/1/2448550_5ac65880_park-rock-richmond-2027_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/9/1/1/2448550_5ac65880_park-rock-richmond-2027.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/9/1/1/2448550_5ac65880_park-rock-richmond-2027_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/9/1/1/2448550_5ac65880_park-rock-richmond-2027_1024.webp",
+     "link": "https://www.skiddle.com/festivals/park-rock-richmond/",
+     "date": "2027-06-12",
+     "startdate": "2027-06-12T12:00:00+00:00",
+     "enddate": "2027-06-13T22:30:00+00:00",
+     "description": "Two days, three stages and the UK's finest live tribute acts. Incredible music, street food, bars and family fun at Park Rock Richmond 2027!",
+     "openingtimes": {
+      "doorsopen": "12:00",
+      "doorsclose": "22:30",
+      "lastentry": ""
+     },
+     "minage": "",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 0,
+      "maxPrice": 80
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "festivalId": 3354,
+     "festival": {
+      "id": 3354,
+      "name": "Park Rock Richmond 2027",
+      "earliestStartDate": null
+     },
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#080808",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123509244",
+       "name": "LET THERE B/DC",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/4/123509244_1_1024.jpg",
+       "spotifyartisturl": null
+      },
+      {
+       "artistid": "123548113",
+       "name": "Guns 2 Roses",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/3/123548113_1_1024.jpg",
+       "spotifyartisturl": null
+      },
+      {
+       "artistid": "123551874",
+       "name": "Spice Forever",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/4/123551874_1_1024.jpg",
+       "spotifyartisturl": null
+      },
+      {
+       "artistid": "123556164",
+       "name": "Ultimate Coldplay",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/4/123556164_1_1024.jpg",
+       "spotifyartisturl": null
+      },
+      {
+       "artistid": "123559450",
+       "name": "Royal Monster",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/0/123559450_1_1024.jpg",
+       "spotifyartisturl": null
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "5",
+       "name": "Rock"
+      },
+      {
+       "genreid": "20",
+       "name": "Pop"
+      },
+      {
+       "genreid": "27",
+       "name": "Metal"
+      },
+      {
+       "genreid": "71",
+       "name": "Country/Americana"
+      },
+      {
+       "genreid": "113",
+       "name": "Pop Punk"
+      }
+     ],
+     "healthAndSafety": []
+    }
+   ],
+   "elastic": {
+    "timing": 7
+   },
+   "requestId": "api_6b15655d21eca6.90111331"
+  }
+ },
+ {
+  "url": "https://www.skiddle.com/api/v1/events/search/?api_key=REDACTED&keyword=Dua+Lipa&description=1&limit=100&offset=0",
+  "status": 200,
+  "body": {
+   "error": 0,
+   "totalcount": "8",
+   "pagecount": 8,
+   "results": [
+    {
+     "id": "43181416",
+     "listingid": "2470744",
+     "isSBT": false,
+     "uniquelistingidentifier": "2470744",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "FEST",
+     "eventname": "Could Be Real Tribute Festival 2027 at Coombe Abbey",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 94945,
+      "name": "Coombe Abbey ",
+      "address": "Coombe Country Park, Brinklow Road, Binley",
+      "town": "Coventry",
+      "postcode_lookup": "Coventry",
+      "postcode": "CV3 2AB",
+      "region": "West Midlands",
+      "country": "GB",
+      "phone": "",
+      "latitude": 52.411457,
+      "longitude": -1.406912,
+      "type": "Nightclub",
+      "rating": 4,
+      "reviewCount": 987
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/5/5/a/2470744_b9b9ec74_could-be-real-tribute-festival-2027-at-coombe-abbey_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/5/5/a/2470744_b9b9ec74_could-be-real-tribute-festival-2027-at-coombe-abbey.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/5/5/a/2470744_b9b9ec74_could-be-real-tribute-festival-2027-at-coombe-abbey_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/5/5/a/2470744_b9b9ec74_could-be-real-tribute-festival-2027-at-coombe-abbey_1024.webp",
+     "link": "https://www.skiddle.com/festivals/could-be-real-tribute-festival-coventry/",
+     "date": "2027-05-21",
+     "startdate": "2027-05-21T15:00:00+00:00",
+     "enddate": "2027-05-21T23:00:00+00:00",
+     "description": "We will be bringing the very best Tribute acts to Coombe Abbey for a huge Friday evening open air concert!",
+     "openingtimes": {
+      "doorsopen": "15:00",
+      "doorsclose": "23:00",
+      "lastentry": "19:00"
+     },
+     "minage": "12",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 14,
+      "maxPrice": 47.5
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": true,
+     "festivalId": 2826,
+     "festival": {
+      "id": 2826,
+      "name": "Could Be Real Tribute Festival at Coombe Abbey",
+      "earliestStartDate": null
+     },
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#080808",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123500420",
+       "name": "Noasis",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/0/123500420_3_1024.jpg",
+       "spotifyartisturl": null
+      },
+      {
+       "artistid": "123509342",
+       "name": "Flash - A Queen Tribute",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/2/123509342_1_1024.jpg",
+       "spotifyartisturl": null
+      },
+      {
+       "artistid": "123562755",
+       "name": "The Specials Ltd",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/5/123562755_1_1024.jpg",
+       "spotifyartisturl": null
+      },
+      {
+       "artistid": "123585716",
+       "name": "Katy Ellis as Taylor Swift",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/6/123585716_16430d4b_1024.jpg",
+       "spotifyartisturl": null
+      },
+      {
+       "artistid": "123600527",
+       "name": "ultimate dua lipa tribute act",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/7/123600527_cf9ab044_1024.jpg",
+       "spotifyartisturl": null
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "20",
+       "name": "Pop"
+      },
+      {
+       "genreid": "48",
+       "name": "Covers Band/Tribute Act"
+      },
+      {
+       "genreid": "68",
+       "name": "Reggae"
+      },
+      {
+       "genreid": "98",
+       "name": "Indie Pop"
+      },
+      {
+       "genreid": "107",
+       "name": "Pop Rock"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "42366250",
+     "listingid": "2252940",
+     "isSBT": false,
+     "uniquelistingidentifier": "2252940",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "FEST",
+     "eventname": "Coachella",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 68452,
+      "name": "Empire Polo Fields",
+      "address": "81-800 Avenue 5",
+      "town": "California",
+      "postcode_lookup": "united-states",
+      "postcode": "",
+      "region": "United States",
+      "country": "US",
+      "phone": "",
+      "latitude": 33.6781523,
+      "longitude": -116.1793257,
+      "type": "Nightclub",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/a/d/4/2252940_53723271_Coachella_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/a/d/4/2252940_53723271_Coachella.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/a/d/4/2252940_53723271_Coachella_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/a/d/4/2252940_53723271_Coachella_1024.webp",
+     "link": "https://www.skiddle.com/festivals/coachella/",
+     "date": "2027-04-09",
+     "startdate": "2027-04-09T11:00:00+00:00",
+     "enddate": "2027-04-18T23:00:00+00:00",
+     "description": "Famous, huge music festival held in the USA.",
+     "openingtimes": {
+      "doorsopen": "11:00",
+      "doorsclose": "23:00",
+      "lastentry": ""
+     },
+     "minage": "",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": false,
+     "ticketpricing": null,
+     "entryprice": "0",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "festivalId": 1111,
+     "festival": {
+      "id": 1111,
+      "name": "Coachella Festival",
+      "earliestStartDate": null
+     },
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#48a8a8",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123532954",
+       "name": "The Neighbourhood",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/4/123532954_2b830f01_1024.jpg",
+       "spotifyartisturl": null
+      },
+      {
+       "artistid": "123469106",
+       "name": "daddy yankee",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/6/123469106_267.jpg",
+       "spotifyartisturl": "spotify:artist:4VMYDCV2IEDYJArk749S6m"
+      },
+      {
+       "artistid": "123510632",
+       "name": "Tame Impala",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/2/123510632_267.jpg",
+       "spotifyartisturl": "spotify:artist:5INjqkS1o8h1imAzPqGZBb"
+      },
+      {
+       "artistid": "123548653",
+       "name": "Dua Lipa",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/3/123548653_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:6M2wZ9GZgrQXHCFfjv46we"
+      },
+      {
+       "artistid": "123555678",
+       "name": "SZA",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/8/123555678_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:7tYKF4w9nC0nq9CsPZTHyP"
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "20",
+       "name": "Pop"
+      },
+      {
+       "genreid": "36",
+       "name": "Rap"
+      },
+      {
+       "genreid": "39",
+       "name": "Hip Hop"
+      },
+      {
+       "genreid": "107",
+       "name": "Pop Rock"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43190711",
+     "listingid": "2472538",
+     "isSBT": false,
+     "uniquelistingidentifier": "2472538",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "LIPA Live @ The Cavern",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 39282,
+      "name": "Cavern Club",
+      "address": "10 Mathew St",
+      "town": "Liverpool",
+      "postcode_lookup": "Liverpool",
+      "postcode": "L2 6RE",
+      "region": "Merseyside",
+      "country": "GB",
+      "phone": "01512361965",
+      "latitude": 53.406057,
+      "longitude": -2.9875802,
+      "type": "bar",
+      "rating": 4,
+      "reviewCount": 3527
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/c/5/2/2472538_8a326212_lipa-live-the-cavern_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/c/5/2/2472538_8a326212_lipa-live-the-cavern.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/c/5/2/2472538_8a326212_lipa-live-the-cavern_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/c/5/2/2472538_8a326212_lipa-live-the-cavern_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Liverpool/Cavern-Club/LIPA-Live--The-Cavern/43190711/",
+     "date": "2026-12-09",
+     "startdate": "2026-12-09T19:30:00+00:00",
+     "enddate": "2026-12-09T23:00:00+00:00",
+     "description": "A night of live music showcasing LIPA's very own talent.",
+     "openingtimes": {
+      "doorsopen": "19:30",
+      "doorsclose": "23:00",
+      "lastentry": ""
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 0,
+      "maxPrice": 0
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#783838",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [],
+     "healthAndSafety": []
+    },
+    {
+     "id": "42463252",
+     "listingid": "2273579",
+     "isSBT": false,
+     "uniquelistingidentifier": "2273579",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "FEST",
+     "eventname": "The Extrema Outdoor Belgium Festival",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 124810,
+      "name": "Klein Hoevestraatje",
+      "address": "Klein Hoevestraatje",
+      "town": "Houthalen-Helchteren",
+      "postcode_lookup": "belgium",
+      "postcode": "",
+      "region": "Belgium",
+      "country": "BE",
+      "phone": "",
+      "latitude": 51.0357059,
+      "longitude": 5.4211872,
+      "type": "Outdoors",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/b/5/5/2273579_ec79d075_the-extrema-outdoor-belgium-festival_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/b/5/5/2273579_ec79d075_the-extrema-outdoor-belgium-festival.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/b/5/5/2273579_ec79d075_the-extrema-outdoor-belgium-festival_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/b/5/5/2273579_ec79d075_the-extrema-outdoor-belgium-festival_1024.webp",
+     "link": "https://www.skiddle.com/festivals/the-extrema-outdoor-belgium-festival/",
+     "date": "2027-05-14",
+     "startdate": "2027-05-14T11:00:00+00:00",
+     "enddate": "2027-05-16T23:00:00+00:00",
+     "description": "The Extrema Outdoor Belgium Festival",
+     "openingtimes": {
+      "doorsopen": "11:00",
+      "doorsclose": "23:00",
+      "lastentry": ""
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": false,
+     "ticketpricing": null,
+     "entryprice": "0",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "festivalId": 2652,
+     "festival": {
+      "id": 2652,
+      "name": "The Extrema Outdoor Belgium Festival",
+      "earliestStartDate": null
+     },
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#f86858",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123548145",
+       "name": "Lost Frequencies",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/5/123548145_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:7f5Zgnp2spUuuzKplmRkt7"
+      },
+      {
+       "artistid": "123612420",
+       "name": "Ely Oaks",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/0/123612420_a622a070_1024.jpg",
+       "spotifyartisturl": "spotify:artist:2MdFJmUQf3ckA99IhFF9my"
+      },
+      {
+       "artistid": "123590752",
+       "name": "Funk Tribu",
+       "image": "https://d1plawd8huk6hh.cloudfront.net/assets/default400.png",
+       "spotifyartisturl": "spotify:artist:1vK8NnrPlBlF34LaiFX1SK"
+      },
+      {
+       "artistid": "123546832",
+       "name": "Deborah De Luca",
+       "image": "https://d1plawd8huk6hh.cloudfront.net/assets/default400.png",
+       "spotifyartisturl": "spotify:artist:144HzhpLjcR9k37w5Ico9B"
+      },
+      {
+       "artistid": "123497628",
+       "name": "Maceo Plex",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/8/123497628_2_1024.jpg",
+       "spotifyartisturl": "spotify:artist:3TXQ1ddouwQAI78hV4hXDj"
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "1",
+       "name": "House"
+      },
+      {
+       "genreid": "9",
+       "name": "Techno"
+      },
+      {
+       "genreid": "61",
+       "name": "Electronic"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43213557",
+     "listingid": "2475936",
+     "isSBT": false,
+     "uniquelistingidentifier": "2475936",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "FEST",
+     "eventname": "Thump Festival",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 143191,
+      "name": "Old Covert Woods",
+      "address": "Old Covert Woods",
+      "town": "Salisbury",
+      "postcode_lookup": "Bath",
+      "postcode": "ba120qf",
+      "region": "Avon",
+      "country": "GB",
+      "phone": "",
+      "latitude": 51.1401306,
+      "longitude": -1.9700469,
+      "type": "live",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/f/a/9/2475936_c43f040a_thump-festival_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/f/a/9/2475936_c43f040a_thump-festival.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/f/a/9/2475936_c43f040a_thump-festival_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/f/a/9/2475936_c43f040a_thump-festival_1024.webp",
+     "link": "https://www.skiddle.com/festivals/thump-festival/",
+     "date": "2027-08-06",
+     "startdate": "2027-08-06T11:00:00+00:00",
+     "enddate": "2027-08-09T23:00:00+00:00",
+     "description": "A brand new UK full spectrum electronic music festival, in the heart of Wiltshire.",
+     "openingtimes": {
+      "doorsopen": "11:00",
+      "doorsclose": "23:00",
+      "lastentry": ""
+     },
+     "minage": "",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": false,
+     "ticketpricing": null,
+     "entryprice": "0",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "festivalId": 3323,
+     "festival": {
+      "id": 3323,
+      "name": "Thump Festival",
+      "earliestStartDate": null
+     },
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#280838",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123506446",
+       "name": "HARRISON",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/6/123506446_267.jpg",
+       "spotifyartisturl": "spotify:artist:58O8UPrTdl4u2buM0skj94"
+      },
+      {
+       "artistid": "123497694",
+       "name": "John 00 Fleming",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/4/123497694_3_267.jpg",
+       "spotifyartisturl": "spotify:artist:03d3gEeUbbpEOOoRVfX1zZ"
+      },
+      {
+       "artistid": "123505308",
+       "name": "SCORB",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/8/123505308_1_267.jpg",
+       "spotifyartisturl": "spotify:artist:6LFZa0FrldSD5S7Ka49rrK"
+      },
+      {
+       "artistid": "123528282",
+       "name": "Lucid",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/2/123528282_1_267.jpg",
+       "spotifyartisturl": "spotify:artist:6gGndgwWABEGiSaN1wnr9P"
+      },
+      {
+       "artistid": "123534248",
+       "name": "Skeptic",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/8/123534248_267.jpg",
+       "spotifyartisturl": "spotify:artist:599K7rZrFVmY5fb4MfVk4w"
+      }
+     ],
+     "genres": [],
+     "healthAndSafety": []
+    }
+   ],
+   "elastic": {
+    "timing": 4
+   },
+   "requestId": "api_6b15655d684e25.46271600"
+  }
+ },
+ {
+  "url": "https://www.skiddle.com/api/v1/events/search/?api_key=REDACTED&keyword=Fred+again..&description=1&limit=100&offset=0",
+  "status": 200,
+  "body": {
+   "error": 0,
+   "totalcount": "136",
+   "pagecount": 100,
+   "results": [
+    {
+     "id": "43256496",
+     "listingid": "2485642",
+     "isSBT": false,
+     "uniquelistingidentifier": "2485642",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "CLUB",
+     "eventname": "Fred Again.. vs Daft Punk",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 11337,
+      "name": "Brixton Jamm",
+      "address": "261 Brixton Road",
+      "town": "London",
+      "postcode_lookup": "London",
+      "postcode": "SW9 6LH",
+      "region": "London",
+      "country": "GB",
+      "phone": "020 7274 5537",
+      "latitude": 51.470606,
+      "longitude": -0.112222,
+      "type": "Nightclub",
+      "rating": 4,
+      "reviewCount": 576
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/5/9/3/2485642_91203611_fred-again-vs-daft-punk_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/5/9/3/2485642_91203611_fred-again-vs-daft-punk.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/5/9/3/2485642_91203611_fred-again-vs-daft-punk_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/5/9/3/2485642_91203611_fred-again-vs-daft-punk_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/London/Brixton-Jamm/Fred-Again-vs-Daft-Punk/43256496/",
+     "date": "2027-01-02",
+     "startdate": "2027-01-02T22:00:00+00:00",
+     "enddate": "2027-01-03T04:00:00+00:00",
+     "description": "'Lose yourself to Dance' as the speakers 'Rumble'.\n\nWe're bringing you a night inspired by the iconic sounds of Daft Punk and Fred again..",
+     "openingtimes": {
+      "doorsopen": "22:00",
+      "doorsclose": "04:00",
+      "lastentry": "03:00"
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 6,
+      "maxPrice": 8
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#a83888",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [
+      {
+       "genreid": "1",
+       "name": "House"
+      },
+      {
+       "genreid": "21",
+       "name": "Club Classics"
+      },
+      {
+       "genreid": "48",
+       "name": "Covers Band/Tribute Act"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43181449",
+     "listingid": "2470777",
+     "isSBT": false,
+     "uniquelistingidentifier": "2470777",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "Fred Zeppelin",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 1287,
+      "name": "The Flowerpot",
+      "address": "19-25 King Street",
+      "town": "Derby",
+      "postcode_lookup": "Derby",
+      "postcode": "DE1 3DZ",
+      "region": "Derbyshire",
+      "country": "GB",
+      "phone": "01332 204955",
+      "latitude": 52.926283,
+      "longitude": -1.479621,
+      "type": "live",
+      "rating": 4,
+      "reviewCount": 969
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/8/4/3/2470777_e59e62e0_fred-zeppelin_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/8/4/3/2470777_e59e62e0_fred-zeppelin.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/8/4/3/2470777_e59e62e0_fred-zeppelin_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/8/4/3/2470777_e59e62e0_fred-zeppelin_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Derby/The-Flowerpot/Fred-Zeppelin/43181449/",
+     "date": "2027-03-19",
+     "startdate": "2027-03-19T20:00:00+00:00",
+     "enddate": "2027-03-19T23:00:00+00:00",
+     "description": "The UK's Leading LED ZEPPELIN Tribute Band",
+     "openingtimes": {
+      "doorsopen": "20:00",
+      "doorsclose": "23:00",
+      "lastentry": "21:00"
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 15,
+      "maxPrice": 15
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#180808",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [
+      {
+       "genreid": "5",
+       "name": "Rock"
+      },
+      {
+       "genreid": "40",
+       "name": "Blues"
+      },
+      {
+       "genreid": "107",
+       "name": "Pop Rock"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43196616",
+     "listingid": "2474396",
+     "isSBT": false,
+     "uniquelistingidentifier": "2474396",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "ELO Again",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 142876,
+      "name": "Yr Aelwyd",
+      "address": "Civic Centre",
+      "town": "Port Talbot",
+      "postcode_lookup": "Swansea",
+      "postcode": "SA13 1PJ",
+      "region": "West Glamorgan",
+      "country": "GB",
+      "phone": "01639 763214",
+      "latitude": 51.5975474,
+      "longitude": -3.7837768,
+      "type": "Theatre",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/c/b/1/2474396_337a44a9_elo-again_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/c/b/1/2474396_337a44a9_elo-again.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/c/b/1/2474396_337a44a9_elo-again_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/c/b/1/2474396_337a44a9_elo-again_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Swansea/Yr-Aelwyd/ELO-Again/43196616/",
+     "date": "2027-09-18",
+     "startdate": "2027-09-18T19:30:00+00:00",
+     "enddate": "2027-09-18T21:30:00+00:00",
+     "description": "ELO Again are back with their stunning 'BACK to the BLUE' Tour celebrating the truly universal music of Jeff Lynne and the Electric Light Orchestra.",
+     "openingtimes": {
+      "doorsopen": "19:30",
+      "doorsclose": "21:30",
+      "lastentry": ""
+     },
+     "minage": "",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": false,
+     "ticketpricing": null,
+     "entryprice": "30.25",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#080828",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43126967",
+     "listingid": "2458379",
+     "isSBT": false,
+     "uniquelistingidentifier": "2458379",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "Fred Wesley and the New JB's",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 140006,
+      "name": "Metronome",
+      "address": "Huntingdon St",
+      "town": "Nottingham",
+      "postcode_lookup": "Nottingham",
+      "postcode": "NG1 1AP",
+      "region": "Nottingham",
+      "country": "GB",
+      "phone": "",
+      "latitude": 52.9557228,
+      "longitude": -1.1422102,
+      "type": "live",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/1/5/2/2458379_9c31579a_fred-wesley-and-the-new-jb-s_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/1/5/2/2458379_9c31579a_fred-wesley-and-the-new-jb-s.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/1/5/2/2458379_9c31579a_fred-wesley-and-the-new-jb-s_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/1/5/2/2458379_9c31579a_fred-wesley-and-the-new-jb-s_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Nottingham/Metronome/Fred-Wesley-and-the-New-JBs/43126967/",
+     "date": "2027-05-06",
+     "startdate": "2027-05-06T19:00:00+00:00",
+     "enddate": "2027-05-06T23:00:00+00:00",
+     "description": "Fred Wesley & The New J.B.'s are back to celebrate the 50th anniversary of the leegendary 'A Blow For Me, A Toot To You'",
+     "openingtimes": {
+      "doorsopen": "19:00",
+      "doorsclose": "23:00",
+      "lastentry": ""
+     },
+     "minage": "14",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 32.5,
+      "maxPrice": 32.5
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#383878",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123521794",
+       "name": "Fred Wesley",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/4/123521794_267.jpg",
+       "spotifyartisturl": "spotify:artist:2uE66NiUti6Wpz90SD4eam"
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "4",
+       "name": "R&B"
+      },
+      {
+       "genreid": "25",
+       "name": "Jazz"
+      },
+      {
+       "genreid": "40",
+       "name": "Blues"
+      },
+      {
+       "genreid": "43",
+       "name": "Soul"
+      },
+      {
+       "genreid": "45",
+       "name": "Funk"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43126966",
+     "listingid": "2458378",
+     "isSBT": false,
+     "uniquelistingidentifier": "2458378",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "Fred Wesley and the New JB's",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 3242,
+      "name": "The Trinity Centre",
+      "address": "The Trinity Centre, Trinity Road",
+      "town": "Bristol",
+      "postcode_lookup": "Bristol",
+      "postcode": "BS2 0NW",
+      "region": "Bristol",
+      "country": "GB",
+      "phone": "0117 935 1200",
+      "latitude": 51.458081,
+      "longitude": -2.576,
+      "type": "live",
+      "rating": 4,
+      "reviewCount": 446
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/5/0/4/2458378_691bd64a_fred-wesley-and-the-new-jb-s_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/5/0/4/2458378_691bd64a_fred-wesley-and-the-new-jb-s.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/5/0/4/2458378_691bd64a_fred-wesley-and-the-new-jb-s_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/5/0/4/2458378_691bd64a_fred-wesley-and-the-new-jb-s_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Bristol/The-Trinity-Centre/Fred-Wesley-and-the-New-JBs/43126966/",
+     "date": "2027-05-04",
+     "startdate": "2027-05-04T19:00:00+00:00",
+     "enddate": "2027-05-04T23:00:00+00:00",
+     "description": "Fred Wesley & The New J.B.'s are back to celebrate the 50th anniversary of the leegendary 'A Blow For Me, A Toot To You'",
+     "openingtimes": {
+      "doorsopen": "19:00",
+      "doorsclose": "23:00",
+      "lastentry": ""
+     },
+     "minage": "",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 33.5,
+      "maxPrice": 33.5
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#383878",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123521794",
+       "name": "Fred Wesley",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/4/123521794_267.jpg",
+       "spotifyartisturl": "spotify:artist:2uE66NiUti6Wpz90SD4eam"
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "4",
+       "name": "R&B"
+      },
+      {
+       "genreid": "25",
+       "name": "Jazz"
+      },
+      {
+       "genreid": "40",
+       "name": "Blues"
+      },
+      {
+       "genreid": "43",
+       "name": "Soul"
+      },
+      {
+       "genreid": "45",
+       "name": "Funk"
+      }
+     ],
+     "healthAndSafety": []
+    }
+   ],
+   "elastic": {
+    "timing": 8
+   },
+   "requestId": "api_6b15655d96d2b8.76451310"
+  }
+ },
+ {
+  "url": "https://www.skiddle.com/api/v1/events/search/?api_key=REDACTED&keyword=Fred+again..&description=1&limit=100&offset=100",
+  "status": 200,
+  "body": {
+   "error": 0,
+   "totalcount": "136",
+   "pagecount": 36,
+   "results": [
+    {
+     "id": "42837263",
+     "listingid": "2360515",
+     "isSBT": false,
+     "uniquelistingidentifier": "nwHjsmMYY0",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "CLUB",
+     "eventname": "Pukka Up Malta Boat Party | Malta 2027",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 140231,
+      "name": "Sliema Ferries",
+      "address": "Sliema",
+      "town": "Siliema",
+      "postcode_lookup": "malta",
+      "postcode": "",
+      "region": "Malta",
+      "country": "MT",
+      "phone": "",
+      "latitude": 35.9083125,
+      "longitude": 14.5056875,
+      "type": "Outdoors",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/b/2/a/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/b/2/a/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/b/2/a/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/b/2/a/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/malta/Sliema-Ferries/Pukka-Up-Malta-Boat-Party--Malta-2027/42837263/",
+     "date": "2027-06-12",
+     "startdate": "2027-06-12T18:30:00+00:00",
+     "enddate": "2027-06-12T23:00:00+00:00",
+     "description": "Pukka Up is BACK in Malta for Summer 2027! Lock in for absolute scenes as the world's biggest boat party takes over the Mediterranean once again.",
+     "openingtimes": {
+      "doorsopen": "18:30",
+      "doorsclose": "23:00",
+      "lastentry": "18:45"
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 50,
+      "maxPrice": 50
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [
+      {
+       "genreid": "1",
+       "name": "House"
+      },
+      {
+       "genreid": "3",
+       "name": "UK Garage"
+      },
+      {
+       "genreid": "14",
+       "name": "Tech House"
+      },
+      {
+       "genreid": "79",
+       "name": "EDM"
+      },
+      {
+       "genreid": "102",
+       "name": "Disco House"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "42837272",
+     "listingid": "2360524",
+     "isSBT": false,
+     "uniquelistingidentifier": "nwHjsmMYY0",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "CLUB",
+     "eventname": "Pukka Up Malta Boat Party | Malta 2027",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 140231,
+      "name": "Sliema Ferries",
+      "address": "Sliema",
+      "town": "Siliema",
+      "postcode_lookup": "malta",
+      "postcode": "",
+      "region": "Malta",
+      "country": "MT",
+      "phone": "",
+      "latitude": 35.9083125,
+      "longitude": 14.5056875,
+      "type": "Outdoors",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/3/5/d/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/3/5/d/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/3/5/d/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/3/5/d/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/malta/Sliema-Ferries/Pukka-Up-Malta-Boat-Party--Malta-2027/42837272/",
+     "date": "2027-08-14",
+     "startdate": "2027-08-14T18:30:00+00:00",
+     "enddate": "2027-08-14T23:00:00+00:00",
+     "description": "Pukka Up is BACK in Malta for Summer 2027! Lock in for absolute scenes as the world's biggest boat party takes over the Mediterranean once again.",
+     "openingtimes": {
+      "doorsopen": "18:30",
+      "doorsclose": "23:00",
+      "lastentry": "18:45"
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 50,
+      "maxPrice": 50
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [
+      {
+       "genreid": "1",
+       "name": "House"
+      },
+      {
+       "genreid": "3",
+       "name": "UK Garage"
+      },
+      {
+       "genreid": "14",
+       "name": "Tech House"
+      },
+      {
+       "genreid": "79",
+       "name": "EDM"
+      },
+      {
+       "genreid": "102",
+       "name": "Disco House"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43217290",
+     "listingid": "2476307",
+     "isSBT": false,
+     "uniquelistingidentifier": "2476307",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "CLUB",
+     "eventname": "Bollywood Underground",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 102468,
+      "name": "SWG3 Poetry Club",
+      "address": "",
+      "town": "Glasgow",
+      "postcode_lookup": "Glasgow",
+      "postcode": "G3 8QG",
+      "region": "Scotland",
+      "country": "GB",
+      "phone": "0141 337 1731",
+      "latitude": 55.8645845,
+      "longitude": -4.2996824,
+      "type": "other",
+      "rating": 4,
+      "reviewCount": 163
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/f/3/2/2476307_cff99693_bollywood-underground_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/f/3/2/2476307_cff99693_bollywood-underground.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/f/3/2/2476307_cff99693_bollywood-underground_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/f/3/2/2476307_cff99693_bollywood-underground_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Glasgow/SWG3-Poetry-Club/Bollywood-Underground/43217290/",
+     "date": "2026-12-18",
+     "startdate": "2026-12-18T23:00:00+00:00",
+     "enddate": "2026-12-19T03:00:00+00:00",
+     "description": "Desi Warehouse Vol. 16 was in the queue for a while, but, we are here again and the cult is being summoned to the legendary venue, SWG3. See you 18th.",
+     "openingtimes": {
+      "doorsopen": "23:00",
+      "doorsclose": "03:00",
+      "lastentry": "00:15"
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 5,
+      "maxPrice": 9
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": true,
+      "eligible": true,
+      "minCommission": 1.5,
+      "maxCommission": 3
+     },
+     "headerHex": "#180818",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123612054",
+       "name": "DJ Avyakt",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/4/123612054_7982369c_1024.jpg",
+       "spotifyartisturl": null
+      },
+      {
+       "artistid": "123634124",
+       "name": "PSYNC.WAV",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/4/123634124_1_1024.jpg",
+       "spotifyartisturl": null
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "9",
+       "name": "Techno"
+      },
+      {
+       "genreid": "92",
+       "name": "Bollywood"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "42837268",
+     "listingid": "2360520",
+     "isSBT": false,
+     "uniquelistingidentifier": "nwHjsmMYY0",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "CLUB",
+     "eventname": "Pukka Up Malta Boat Party | Malta 2027",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 140231,
+      "name": "Sliema Ferries",
+      "address": "Sliema",
+      "town": "Siliema",
+      "postcode_lookup": "malta",
+      "postcode": "",
+      "region": "Malta",
+      "country": "MT",
+      "phone": "",
+      "latitude": 35.9083125,
+      "longitude": 14.5056875,
+      "type": "Outdoors",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/a/2/9/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/a/2/9/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/a/2/9/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/a/2/9/2360513_99259515_Pukka-Up-Malta-Boat-Party---Party-Hard-Travel_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/malta/Sliema-Ferries/Pukka-Up-Malta-Boat-Party--Malta-2027/42837268/",
+     "date": "2027-07-17",
+     "startdate": "2027-07-17T18:30:00+00:00",
+     "enddate": "2027-07-17T23:00:00+00:00",
+     "description": "Pukka Up is BACK in Malta for Summer 2027! Lock in for absolute scenes as the world's biggest boat party takes over the Mediterranean once again.",
+     "openingtimes": {
+      "doorsopen": "18:30",
+      "doorsclose": "23:00",
+      "lastentry": "18:45"
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 50,
+      "maxPrice": 50
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [
+      {
+       "genreid": "1",
+       "name": "House"
+      },
+      {
+       "genreid": "3",
+       "name": "UK Garage"
+      },
+      {
+       "genreid": "14",
+       "name": "Tech House"
+      },
+      {
+       "genreid": "79",
+       "name": "EDM"
+      },
+      {
+       "genreid": "102",
+       "name": "Disco House"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43020502",
+     "listingid": "2448917",
+     "isSBT": false,
+     "uniquelistingidentifier": "2448917",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "CLUB",
+     "eventname": "For All Of Us: Technimatic",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 1181,
+      "name": "KOKO",
+      "address": "1A Camden High St, London",
+      "town": "London",
+      "postcode_lookup": "London",
+      "postcode": "NW1 7JE",
+      "region": "London",
+      "country": "GB",
+      "phone": "020 7388 3222",
+      "latitude": 51.534745,
+      "longitude": -0.138255,
+      "type": "live",
+      "rating": 4,
+      "reviewCount": 2238
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/b/d/6/2448917_8db61702_for-all-of-us-technimatic_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/b/d/6/2448917_8db61702_for-all-of-us-technimatic.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/b/d/6/2448917_8db61702_for-all-of-us-technimatic_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/b/d/6/2448917_8db61702_for-all-of-us-technimatic_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/London/KOKO/For-All-Of-Us-Technimatic/43020502/",
+     "date": "2027-02-06",
+     "startdate": "2027-02-06T15:00:00+00:00",
+     "enddate": "2027-02-06T21:00:00+00:00",
+     "description": "Liquid drum and bass duo Technimatic return to KOKO in February 2027 once again, following an incredible six consecutive sold out headline shows!",
+     "openingtimes": {
+      "doorsopen": "15:00",
+      "doorsclose": "21:00",
+      "lastentry": "19:00"
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 32,
+      "maxPrice": 32
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#080808",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123508652",
+       "name": "Technimatic",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/2/123508652_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:1LhB1j0Zq3tjBeG3k8gq7V"
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "8",
+       "name": "Drum and Bass"
+      }
+     ],
+     "healthAndSafety": []
+    }
+   ],
+   "elastic": {
+    "timing": 23
+   },
+   "requestId": "api_6b15655e273890.00015640"
+  }
+ },
+ {
+  "url": "https://www.skiddle.com/api/v1/events/search/?api_key=REDACTED&keyword=Ella+Langley&description=1&limit=100&offset=0",
+  "status": 200,
+  "body": {
+   "error": 0,
+   "totalcount": "19",
+   "pagecount": 19,
+   "results": [
+    {
+     "id": "42626970",
+     "listingid": "2314723",
+     "isSBT": false,
+     "uniquelistingidentifier": "2314723",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "Ella Langley performed LIVE in Liverpool",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 30720,
+      "name": "Camp And Furnace",
+      "address": "67 Greenland Street ",
+      "town": "Liverpool ",
+      "postcode_lookup": "Liverpool",
+      "postcode": "L1 0BY",
+      "region": "Merseyside",
+      "country": "GB",
+      "phone": "0151 708 2890",
+      "latitude": 53.39449,
+      "longitude": -2.980491,
+      "type": "bar",
+      "rating": 4,
+      "reviewCount": 16360
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/7/a/e/2314723_73a75974_ella-langley-performed-live-in-liverpool_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/7/a/e/2314723_73a75974_ella-langley-performed-live-in-liverpool.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/7/a/e/2314723_73a75974_ella-langley-performed-live-in-liverpool_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/7/a/e/2314723_73a75974_ella-langley-performed-live-in-liverpool_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/Ella-Langley-performed-LIVE-in-Liverpool/42626970/",
+     "date": "2027-02-06",
+     "startdate": "2027-02-06T19:00:00+00:00",
+     "enddate": "2027-02-06T23:00:00+00:00",
+     "description": "The Ella Langley Experience UK brings Nashville's hottest rising star to life with an unforgettable night of modern country music at Camp and Furnace",
+     "openingtimes": {
+      "doorsopen": "19:00",
+      "doorsclose": "23:00",
+      "lastentry": ""
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 15,
+      "maxPrice": 17.5
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#080808",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [
+      {
+       "genreid": "20",
+       "name": "Pop"
+      },
+      {
+       "genreid": "48",
+       "name": "Covers Band/Tribute Act"
+      },
+      {
+       "genreid": "71",
+       "name": "Country/Americana"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43161912",
+     "listingid": "2467670",
+     "isSBT": false,
+     "uniquelistingidentifier": "2467670",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "Simply Ella - THE ELLA LANGLEY TRIBUTE",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 62089,
+      "name": "Ludlow Brewing Co Ltd",
+      "address": "The Railway Shed, Station Drive",
+      "town": "Ludlow",
+      "postcode_lookup": "Shrewsbury",
+      "postcode": "SY8 2PQ",
+      "region": "Shropshire",
+      "country": "GB",
+      "phone": "",
+      "latitude": 52.3714907,
+      "longitude": -2.7179828,
+      "type": "bar",
+      "rating": 4,
+      "reviewCount": 32
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/0/c/2467670_f00b09ee_simply-ella-the-ella-langley-tribute_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/0/c/2467670_f00b09ee_simply-ella-the-ella-langley-tribute.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/0/c/2467670_f00b09ee_simply-ella-the-ella-langley-tribute_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/2/0/c/2467670_f00b09ee_simply-ella-the-ella-langley-tribute_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Shrewsbury/Ludlow-Brewing-Co-Ltd/Simply-Ella---THE-ELLA-LANGLEY-TRIBUTE/43161912/",
+     "date": "2027-06-04",
+     "startdate": "2027-06-04T20:00:00+00:00",
+     "enddate": "2027-06-04T23:00:00+00:00",
+     "description": "SIMPLY ELLA - THE ELLA LANGLEY TRIBUTE\n\nOne Night. Pure Country Attitude. Unforgettable Music.\n\n LUDLOW, GET READY FOR A LITTLE COUNTRY TROUBLE!",
+     "openingtimes": {
+      "doorsopen": "20:00",
+      "doorsclose": "23:00",
+      "lastentry": "20:30"
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 20,
+      "maxPrice": 20
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#080808",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [
+      {
+       "genreid": "71",
+       "name": "Country/Americana"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "41373542",
+     "listingid": "2110541",
+     "isSBT": false,
+     "uniquelistingidentifier": "2110541",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "FEST",
+     "eventname": "The Ho Ho Hoedown 2026 - Country Christmas Festival",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 7646,
+      "name": "Norbreck Castle Hotel",
+      "address": "Queens Promenade",
+      "town": " Blackpool",
+      "postcode_lookup": "Blackpool",
+      "postcode": "FY2 9AA",
+      "region": "Lancashire",
+      "country": "GB",
+      "phone": "0871 222 0031",
+      "latitude": 53.85839699,
+      "longitude": -3.048388,
+      "type": "live",
+      "rating": 4,
+      "reviewCount": 223
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/f/a/d/2110541_da7827e2_the-ho-ho-hoedown-2026-country-christmas-festival_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/f/a/d/2110541_da7827e2_the-ho-ho-hoedown-2026-country-christmas-festival.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/f/a/d/2110541_da7827e2_the-ho-ho-hoedown-2026-country-christmas-festival_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/f/a/d/2110541_da7827e2_the-ho-ho-hoedown-2026-country-christmas-festival_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Blackpool/Norbreck-Castle-Hotel/The-Ho-Ho-Hoedown-2026---Country-Christmas-Festival/41373542/",
+     "date": "2026-12-11",
+     "startdate": "2026-12-11T14:45:00+00:00",
+     "enddate": "2026-12-13T04:00:00+00:00",
+     "description": "FINAL RELEASE TICKETS ON SALE NOW\nSaddle Up For A Wild, Root-Tootin' Christmas Hoedown Packed With Damn Good Country Fun And Outrageous Festive Chaos!",
+     "openingtimes": {
+      "doorsopen": "14:45",
+      "doorsclose": "04:00",
+      "lastentry": ""
+     },
+     "minage": "",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 10,
+      "maxPrice": 45
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#080808",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123599941",
+       "name": "blame it all on my roots",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/1/123599941_95de55b1_1024.jpg",
+       "spotifyartisturl": null
+      },
+      {
+       "artistid": "123600822",
+       "name": "Miranda lambert uk tribute",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/2/123600822_72f46241_1024.jpg",
+       "spotifyartisturl": null
+      },
+      {
+       "artistid": "123610459",
+       "name": "The Far North",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/9/123610459_7006814f_1024.jpg",
+       "spotifyartisturl": "spotify:artist:1TNoNoeJXLrmZH5zaq6USL"
+      },
+      {
+       "artistid": "123612156",
+       "name": "The Sean Jackson Band",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/6/123612156_44d2740e_1024.jpg",
+       "spotifyartisturl": "spotify:artist:6kj4yI8tHDI7knB4FQ0z7x"
+      },
+      {
+       "artistid": "123612157",
+       "name": "Nearly Combs - The Luke Combs Tribute",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/7/123612157_397ccd43_1024.jpg",
+       "spotifyartisturl": null
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "71",
+       "name": "Country/Americana"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "42811181",
+     "listingid": "2352992",
+     "isSBT": false,
+     "uniquelistingidentifier": "2352992",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "FEST",
+     "eventname": "Two Step Inn",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 142028,
+      "name": "San Gabriel Park",
+      "address": "445 E Morrow Street",
+      "town": "Georgetown",
+      "postcode_lookup": "united-states",
+      "postcode": "",
+      "region": "United States",
+      "country": "US",
+      "phone": "",
+      "latitude": 30.6506554,
+      "longitude": -97.6696268,
+      "type": "live",
+      "rating": 0,
+      "reviewCount": 0
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/b/4/4/2352992_306abe26_two-step-inn_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/b/4/4/2352992_306abe26_two-step-inn.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/b/4/4/2352992_306abe26_two-step-inn_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/b/4/4/2352992_306abe26_two-step-inn_1024.webp",
+     "link": "https://www.skiddle.com/festivals/two-step-inn/",
+     "date": "2027-04-17",
+     "startdate": "2027-04-17T11:00:00+00:00",
+     "enddate": "2027-04-18T23:00:00+00:00",
+     "description": "The world's largest outdoor honkeytonk held at the beautiful San Gabriel Park in Georgetown, Texas.",
+     "openingtimes": {
+      "doorsopen": "11:00",
+      "doorsclose": "23:00",
+      "lastentry": ""
+     },
+     "minage": "",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": false,
+     "ticketpricing": null,
+     "entryprice": "0",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "festivalId": 3247,
+     "festival": {
+      "id": 3247,
+      "name": "Two Step Inn",
+      "earliestStartDate": null
+     },
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#78b8b8",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123591919",
+       "name": "Ella Langley",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/9/123591919_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:6BRxQ8cD3eqnrVj6WKDok8"
+      },
+      {
+       "artistid": "123611766",
+       "name": "Brooks & Dunn",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/6/123611766_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:0XKOBt59crntr7HQXXO8Yz"
+      },
+      {
+       "artistid": "123558643",
+       "name": "Whiskey Myers",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/3/123558643_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:26opZSJcXshCmCwxgZQmBc"
+      },
+      {
+       "artistid": "123511818",
+       "name": "Sheryl Crow",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/8/123511818_267.jpg",
+       "spotifyartisturl": "spotify:artist:4TKTii6gnOnUXQHyuo9JaD"
+      },
+      {
+       "artistid": "123617407",
+       "name": "Stella Lefty",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/7/123617407_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:6hp2uD84OrQ3u3ukmTjLz2"
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "20",
+       "name": "Pop"
+      },
+      {
+       "genreid": "42",
+       "name": "Acoustic"
+      },
+      {
+       "genreid": "44",
+       "name": "Folk"
+      },
+      {
+       "genreid": "71",
+       "name": "Country/Americana"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "43248189",
+     "listingid": "2482835",
+     "isSBT": false,
+     "uniquelistingidentifier": "2482835",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "FEST",
+     "eventname": "Electric Bay 2027: Rudimental, Ella Eyre, Sigma & More",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 73455,
+      "name": "Torre Abbey",
+      "address": "The Lodge, Torre Abbey, The Kings Drive",
+      "town": "Torquay",
+      "postcode_lookup": "Torquay",
+      "postcode": "TQ2 5JE",
+      "region": "Devon",
+      "country": "GB",
+      "phone": "",
+      "latitude": 50.463842,
+      "longitude": -3.540912,
+      "type": "Other",
+      "rating": 4,
+      "reviewCount": 969
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/d/b/8/2482835_f8dc84bd_electric-bay-2027-rudimental-ella-eyre-sigma-more_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/d/b/8/2482835_f8dc84bd_electric-bay-2027-rudimental-ella-eyre-sigma-more.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/d/b/8/2482835_f8dc84bd_electric-bay-2027-rudimental-ella-eyre-sigma-more_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/d/b/8/2482835_f8dc84bd_electric-bay-2027-rudimental-ella-eyre-sigma-more_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Torquay/Torre-Abbey/Electric-Bay-2027-Rudimental-Ella-Eyre-Sigma--More/43248189/",
+     "date": "2027-07-11",
+     "startdate": "2027-07-11T14:00:00+00:00",
+     "enddate": "2027-07-11T22:30:00+00:00",
+     "description": "Rudimental, Ella Eyre, Sigma, David Rodigan, A Little Sound & more headline the Electric Bay 2027 Closing Party.",
+     "openingtimes": {
+      "doorsopen": "14:00",
+      "doorsclose": "22:30",
+      "lastentry": "18:30"
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 39,
+      "maxPrice": 39
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#080808",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123501432",
+       "name": "Rudimental",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/2/123501432_2_1024.jpg",
+       "spotifyartisturl": "spotify:artist:4WN5naL3ofxrVBgFpguzKo"
+      },
+      {
+       "artistid": "123532348",
+       "name": "Ella Eyre",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/8/123532348_2_1024.jpg",
+       "spotifyartisturl": "spotify:artist:66TrUkUZ3RM29dqeDQRgyA"
+      },
+      {
+       "artistid": "123482676",
+       "name": "SIGMA",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/6/123482676_267.jpg",
+       "spotifyartisturl": "spotify:artist:01pKrlgPJhm5dB4lneYAqS"
+      },
+      {
+       "artistid": "123578800",
+       "name": "A Little Sound",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/0/123578800_1_1024.jpg",
+       "spotifyartisturl": "spotify:artist:1Jv2F8VFJsSr2XKte0vpbQ"
+      },
+      {
+       "artistid": "123468652",
+       "name": "David Rodigan",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/2/123468652_2_1024.jpg",
+       "spotifyartisturl": "spotify:artist:3Ecj5Hl1oHo9V7XKXdursh"
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "8",
+       "name": "Drum and Bass"
+      },
+      {
+       "genreid": "20",
+       "name": "Pop"
+      },
+      {
+       "genreid": "61",
+       "name": "Electronic"
+      },
+      {
+       "genreid": "68",
+       "name": "Reggae"
+      },
+      {
+       "genreid": "103",
+       "name": "Dub"
+      }
+     ],
+     "healthAndSafety": []
+    }
+   ],
+   "elastic": {
+    "timing": 5
+   },
+   "requestId": "api_6b15655e763d41.46385307"
+  }
+ },
+ {
+  "url": "https://www.skiddle.com/api/v1/events/search/?api_key=REDACTED&keyword=Coldplay&description=1&limit=100&offset=0",
+  "status": 200,
+  "body": {
+   "error": 0,
+   "totalcount": "19",
+   "pagecount": 19,
+   "results": [
+    {
+     "id": "42491703",
+     "listingid": "2282308",
+     "isSBT": false,
+     "uniquelistingidentifier": "2282308",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "Coldplay performed LIVE by Ultimate Coldplay",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 30720,
+      "name": "Camp And Furnace",
+      "address": "67 Greenland Street ",
+      "town": "Liverpool ",
+      "postcode_lookup": "Liverpool",
+      "postcode": "L1 0BY",
+      "region": "Merseyside",
+      "country": "GB",
+      "phone": "0151 708 2890",
+      "latitude": 53.39449,
+      "longitude": -2.980491,
+      "type": "bar",
+      "rating": 4,
+      "reviewCount": 16360
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/6/c/e/2282308_3d7e2263_coldplay-performed-live-by-ultimate-coldplay_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/6/c/e/2282308_3d7e2263_coldplay-performed-live-by-ultimate-coldplay.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/6/c/e/2282308_3d7e2263_coldplay-performed-live-by-ultimate-coldplay_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/6/c/e/2282308_3d7e2263_coldplay-performed-live-by-ultimate-coldplay_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/Coldplay-performed-LIVE-by-Ultimate-Coldplay/42491703/",
+     "date": "2027-01-30",
+     "startdate": "2027-01-30T19:00:00+00:00",
+     "enddate": "2027-01-30T23:00:00+00:00",
+     "description": "They look, sound and feel like the real thing. Ultimate Coldplay return to Camp and Furnace with an incredible full-band Coldplay concert experience.",
+     "openingtimes": {
+      "doorsopen": "19:00",
+      "doorsclose": "23:00",
+      "lastentry": ""
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 15,
+      "maxPrice": 20
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#080808",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123556164",
+       "name": "Ultimate Coldplay",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/4/123556164_1_1024.jpg",
+       "spotifyartisturl": null
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "20",
+       "name": "Pop"
+      },
+      {
+       "genreid": "98",
+       "name": "Indie Pop"
+      },
+      {
+       "genreid": "107",
+       "name": "Pop Rock"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "42530243",
+     "listingid": "2292397",
+     "isSBT": false,
+     "uniquelistingidentifier": "2292397",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "Ultimate Coldplay",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 1287,
+      "name": "The Flowerpot",
+      "address": "19-25 King Street",
+      "town": "Derby",
+      "postcode_lookup": "Derby",
+      "postcode": "DE1 3DZ",
+      "region": "Derbyshire",
+      "country": "GB",
+      "phone": "01332 204955",
+      "latitude": 52.926283,
+      "longitude": -1.479621,
+      "type": "live",
+      "rating": 4,
+      "reviewCount": 969
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/f/6/2292397_7a21993c_ultimate-coldplay_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/f/6/2292397_7a21993c_ultimate-coldplay.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/2/f/6/2292397_7a21993c_ultimate-coldplay_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/2/f/6/2292397_7a21993c_ultimate-coldplay_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Derby/The-Flowerpot/Ultimate-Coldplay/42530243/",
+     "date": "2026-12-12",
+     "startdate": "2026-12-12T20:00:00+00:00",
+     "enddate": "2026-12-12T23:00:00+00:00",
+     "description": "the UK's premier live tribute to Coldplay",
+     "openingtimes": {
+      "doorsopen": "20:00",
+      "doorsclose": "23:00",
+      "lastentry": "21:00"
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 18,
+      "maxPrice": 18
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#7898c8",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123556164",
+       "name": "Ultimate Coldplay",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/4/123556164_1_1024.jpg",
+       "spotifyartisturl": null
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "20",
+       "name": "Pop"
+      },
+      {
+       "genreid": "46",
+       "name": "Alternative"
+      },
+      {
+       "genreid": "107",
+       "name": "Pop Rock"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "42366046",
+     "listingid": "2252783",
+     "isSBT": false,
+     "uniquelistingidentifier": "2252783",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "Ultimate Coldplay",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 57563,
+      "name": "Old Fire Station",
+      "address": "Peter Street",
+      "town": "Carlisle",
+      "postcode_lookup": "Carlisle",
+      "postcode": "CA3 8QP",
+      "region": "Cumbria",
+      "country": "GB",
+      "phone": "01228 938110",
+      "latitude": 54.897057,
+      "longitude": -2.936532,
+      "type": "live",
+      "rating": 4,
+      "reviewCount": 11546
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/1/0/c/2252783_35848687_Ultimate-Coldplay_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/1/0/c/2252783_35848687_Ultimate-Coldplay.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/1/0/c/2252783_35848687_Ultimate-Coldplay_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/1/0/c/2252783_35848687_Ultimate-Coldplay_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Carlisle/Old-Fire-Station/Ultimate-Coldplay/42366046/",
+     "date": "2027-03-06",
+     "startdate": "2027-03-06T19:30:00+00:00",
+     "enddate": "2027-03-06T22:00:00+00:00",
+     "description": "The world's most accurate Coldplay tribute featuring Bouncing Beamz laser display.",
+     "openingtimes": {
+      "doorsopen": "19:30",
+      "doorsclose": "22:00",
+      "lastentry": "20:00"
+     },
+     "minage": "14",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 24,
+      "maxPrice": 24
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#181818",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123556164",
+       "name": "Ultimate Coldplay",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/4/123556164_1_1024.jpg",
+       "spotifyartisturl": null
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "107",
+       "name": "Pop Rock"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "42366042",
+     "listingid": "2252779",
+     "isSBT": false,
+     "uniquelistingidentifier": "2252779",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "Ultimate Coldplay",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 57563,
+      "name": "Old Fire Station",
+      "address": "Peter Street",
+      "town": "Carlisle",
+      "postcode_lookup": "Carlisle",
+      "postcode": "CA3 8QP",
+      "region": "Cumbria",
+      "country": "GB",
+      "phone": "01228 938110",
+      "latitude": 54.897057,
+      "longitude": -2.936532,
+      "type": "live",
+      "rating": 4,
+      "reviewCount": 11546
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/f/f/4/2252779_be136f47_ultimate-coldplay_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/f/f/4/2252779_be136f47_ultimate-coldplay.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/f/f/4/2252779_be136f47_ultimate-coldplay_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/f/f/4/2252779_be136f47_ultimate-coldplay_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Carlisle/Old-Fire-Station/Ultimate-Coldplay/42366042/",
+     "date": "2027-03-05",
+     "startdate": "2027-03-05T19:30:00+00:00",
+     "enddate": "2027-03-05T22:00:00+00:00",
+     "description": "The world's most accurate Coldplay tribute featuring Bouncing Beamz laser display.",
+     "openingtimes": {
+      "doorsopen": "19:30",
+      "doorsclose": "22:00",
+      "lastentry": "20:00"
+     },
+     "minage": "14",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 24,
+      "maxPrice": 24
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#f8f8f8",
+     "currency": "GBP",
+     "artists": [
+      {
+       "artistid": "123556164",
+       "name": "Ultimate Coldplay",
+       "image": "https://d1mdxzfl9p8pzo.cloudfront.net/4/123556164_1_1024.jpg",
+       "spotifyartisturl": null
+      }
+     ],
+     "genres": [
+      {
+       "genreid": "107",
+       "name": "Pop Rock"
+      }
+     ],
+     "healthAndSafety": []
+    },
+    {
+     "id": "42820209",
+     "listingid": "2354716",
+     "isSBT": false,
+     "uniquelistingidentifier": "2354716",
+     "hascollapsedresults": false,
+     "countcollapsedresults": 0,
+     "EventCode": "LIVE",
+     "eventname": "The Coldplay Tribute",
+     "cancelled": "0",
+     "cancellationDate": "",
+     "cancellationType": "",
+     "cancellationReason": "",
+     "rescheduledDate": "",
+     "venue": {
+      "id": 51840,
+      "name": "The Cutlers Arms",
+      "address": "29 Westgate",
+      "town": "Rotherham ",
+      "postcode_lookup": "Rotherham",
+      "postcode": "S60 1BQ",
+      "region": "South Yorkshire",
+      "country": "GB",
+      "phone": "01709 382581",
+      "latitude": 53.4281488,
+      "longitude": -1.3580128,
+      "type": "live",
+      "rating": 4,
+      "reviewCount": 40
+     },
+     "imageurl": "https://d31fr2pwly4c4s.cloudfront.net/c/e/5/2354716_64556969_the-coldplay-tribute-cutlers_th.jpg",
+     "largeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/c/e/5/2354716_64556969_the-coldplay-tribute-cutlers.jpg",
+     "xlargeimageurl": "https://d31fr2pwly4c4s.cloudfront.net/c/e/5/2354716_64556969_the-coldplay-tribute-cutlers_1024.jpg",
+     "xlargeimageurlWebP": "https://d31fr2pwly4c4s.cloudfront.net/c/e/5/2354716_64556969_the-coldplay-tribute-cutlers_1024.webp",
+     "link": "https://www.skiddle.com/whats-on/Rotherham/The-Cutlers-Arms/The-Coldplay-Tribute/42820209/",
+     "date": "2027-04-03",
+     "startdate": "2027-04-03T19:00:00+00:00",
+     "enddate": "2027-04-03T22:00:00+00:00",
+     "description": "We love Coldplay....you love Coldplay...let us give you the closest experience possible to seeing Coldplay live!",
+     "openingtimes": {
+      "doorsopen": "19:00",
+      "doorsclose": "22:00",
+      "lastentry": "20:00"
+     },
+     "minage": "18",
+     "imgoing": null,
+     "goingtos": 0,
+     "goingtocount": "0",
+     "tickets": true,
+     "ticketpricing": {
+      "minPrice": 12,
+      "maxPrice": 17
+     },
+     "entryprice": "",
+     "eventvisibility": "public",
+     "ticketUrl": "",
+     "hotSeller": false,
+     "rep": {
+      "enabled": false
+     },
+     "headerHex": "#080818",
+     "currency": "GBP",
+     "artists": [],
+     "genres": [
+      {
+       "genreid": "20",
+       "name": "Pop"
+      },
+      {
+       "genreid": "46",
+       "name": "Alternative"
+      },
+      {
+       "genreid": "107",
+       "name": "Pop Rock"
+      }
+     ],
+     "healthAndSafety": []
+    }
+   ],
+   "elastic": {
+    "timing": 5
+   },
+   "requestId": "api_6b15655eb45f08.05435787"
+  }
+ }
+]
