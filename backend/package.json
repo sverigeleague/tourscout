@@ -10,7 +10,8 @@
   "scripts": {
     "start": "node --env-file-if-exists=.env src/server.js",
     "dev": "node --watch --env-file-if-exists=.env src/server.js",
-    "test": "node --test \"test/*.test.js\""
+    "test": "node --test \"test/*.test.js\"",
+    "scan": "node --env-file-if-exists=.env scripts/scan.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.17.0"

@@ -5,9 +5,9 @@
 // Pages that only render dates with JavaScript have no such data and yield nothing.
 // MusicBrainz asks for a User-Agent with contact details: set MUSICBRAINZ_CONTACT.
 import { normText, splitLocalDateTime } from '../normalize.js';
+import { artistLinks, userAgent, resetForTests as resetMb } from '../musicbrainz.js';
 import { isAllowed } from '../robots.js';
 
-const MB = 'https://musicbrainz.org/ws/2';
 const MAX_HTML = 2_000_000;
 const MAX_TOUR_PAGES = 3;
 const TOUR_WORDS = /\b(tour|tours|live|dates|shows|concerts?|events|gigs|konzerte|termine|tournee|giras?|turn[eé]|keikat|spelningar|konserter|optredens)\b/i;
@@ -20,12 +20,9 @@ export function isEnabled(env) {
   return env.WEBSITE_TOUR_PAGES === '1' && Boolean(env.MUSICBRAINZ_CONTACT);
 }
 
-const homepageCache = new Map(); // key -> { at, url }
-const HOMEPAGE_TTL = 24 * 3600 * 1000;
-
 export async function fetchEvents(artist, env, { fetchImpl = fetch, spotifyId } = {}) {
-  const ua = `Tourscout/0.1 ( ${env.MUSICBRAINZ_CONTACT} )`;
-  const homepage = await findHomepage(artist, spotifyId, { fetchImpl, ua });
+  const ua = userAgent(env);
+  const homepage = (await artistLinks(artist, spotifyId, { fetchImpl, ua }))?.homepage;
   if (!homepage) return [];
 
   const robots = await fetchRobots(homepage, { fetchImpl, ua });
@@ -51,51 +48,8 @@ export async function fetchEvents(artist, env, { fetchImpl = fetch, spotifyId } 
 
 // ---------- homepage lookup ----------
 
-async function findHomepage(artist, spotifyId, ctx) {
-  const key = spotifyId ? `sp:${spotifyId}` : `n:${normText(artist)}`;
-  const hit = homepageCache.get(key);
-  if (hit && Date.now() - hit.at < HOMEPAGE_TTL) return hit.url;
-  const mbid = spotifyId ? await mbidFromSpotify(spotifyId, ctx) : await mbidFromName(artist, ctx);
-  const url = mbid ? await officialHomepage(mbid, ctx) : null;
-  homepageCache.set(key, { at: Date.now(), url });
-  return url;
-}
-
-async function mbidFromSpotify(spotifyId, ctx) {
-  const resource = `https://open.spotify.com/artist/${spotifyId}`;
-  const data = await mbJson(`${MB}/url?${new URLSearchParams({ resource, inc: 'artist-rels', fmt: 'json' })}`, ctx);
-  return data?.relations?.find((r) => r.artist?.id)?.artist.id ?? null;
-}
-
-async function mbidFromName(artist, ctx) {
-  const query = `artist:"${artist.replace(/"/g, '')}"`;
-  const data = await mbJson(`${MB}/artist?${new URLSearchParams({ query, limit: '5', fmt: 'json' })}`, ctx);
-  // Name-only matching is risky for common names: require an exact name and a top score.
-  const hit = (data?.artists ?? []).find((a) => normText(a.name) === normText(artist) && Number(a.score) >= 95);
-  return hit?.id ?? null;
-}
-
-async function officialHomepage(mbid, ctx) {
-  const data = await mbJson(`${MB}/artist/${mbid}?${new URLSearchParams({ inc: 'url-rels', fmt: 'json' })}`, ctx);
-  const rel = (data?.relations ?? []).find((r) => r.type === 'official homepage' && !r.ended && r.url?.resource);
-  return rel ? rel.url.resource : null;
-}
-
-// MusicBrainz allows about one request per second per client.
-let lastMb = 0;
-async function mbJson(url, { fetchImpl, ua }) {
-  const wait = lastMb + 1100 - Date.now();
-  if (wait > 0) await new Promise((r) => setTimeout(r, wait));
-  lastMb = Date.now();
-  const res = await fetchImpl(url, { headers: { 'User-Agent': ua, Accept: 'application/json' } });
-  if (res.status === 404) return null;
-  if (!res.ok) throw new Error(`musicbrainz ${res.status}`);
-  return res.json();
-}
-
 export function resetForTests() {
-  homepageCache.clear();
-  lastMb = 0;
+  resetMb();
 }
 
 // ---------- pages ----------

@@ -12,6 +12,9 @@ A consumer app (web + iOS + Android) that shows every upcoming tour date for an 
   - `src/spotify.js`: artist search (identity only; Spotify has no concert data). `spotifyId` is passed to every provider as `opts.spotifyId`.
   - `src/announcements.js`: Claude reads dates from a pasted post or screenshot; stored (memory or `ANNOUNCEMENTS_FILE`) and served by `providers/announcement.js`.
   - `src/providers/website.js` + `src/robots.js`: official homepage via MusicBrainz, robots.txt check, schema.org JSON-LD events.
+  - `src/musicbrainz.js`: artist ID, homepage and social handles (shared by the website adapter and the social scan).
+  - `src/social/`: the scheduled social scan (`npm run scan`, `scripts/scan.js`): Instagram Business Discovery, X, Bluesky through official APIs. Found dates go into the same store as shared posts, with their platform as the source.
+  - `src/claudeBatch.js`: background Claude reads through the Message Batches API (queue, send, collect next run).
 - `app/`: Expo, plain JS. `App.js` (search + list), `src/ArtistSearch.js` (autocomplete), `src/AnnouncementPanel.js` (share a post), `src/EventCard.js`, `src/api.js`, `src/theme.js`.
 
 ## Commands
@@ -19,7 +22,7 @@ A consumer app (web + iOS + Android) that shows every upcoming tour date for an 
 - App: `cd app && npm install && npx expo install --fix && npm run web`
 
 ## Status
-- Backend: tested with mocked HTTP responses. **Not yet tested against the live provider APIs.** The Songkick and Skiddle adapters were written without official response docs (field names come from other projects' code), so check them first. The same goes for the Spotify, MusicBrainz and Claude calls (artist search, website lookup, post reading), which were tested only against fake responses. First job with real keys: check each adapter's field mapping against real responses, and add a recorded response for each to `test/` as a fixture.
+- Backend: tested with mocked HTTP responses. **Not yet tested against the live provider APIs.** The Songkick and Skiddle adapters were written without official response docs (field names come from other projects' code), so check them first. The same goes for the Spotify, MusicBrainz, Claude, Instagram, X and Bluesky calls (artist search, website lookup, post reading), which were tested only against fake responses. First job with real keys: check each adapter's field mapping against real responses, and add a recorded response for each to `test/` as a fixture.
 - App: installs cleanly, bundles, and runs on **web** against the mock backend (`USE_MOCK=1`): artist autocomplete, search, list, light/dark, buy links, sharing a post (text + screenshot), and the error state when the backend is down. **Not yet run on iOS or Android.**
 - Shared posts are user-submitted and go live with no review. **Before launch:** add moderation (review queue or trust rules), rate limiting on `POST /api/announcements`, and a way to remove bad dates.
 
@@ -30,10 +33,17 @@ A consumer app (web + iOS + Android) that shows every upcoming tour date for an 
 4. Accounts + "follow artist" + push alerts for new dates (Expo Notifications). Import artists from Spotify or Apple Music.
 5. Background job that refreshes followed artists and stores events in Postgres instead of fetching live per request.
 6. Artist-website tour pages: JSON-LD reader is in. Next: pages that render dates with JavaScript (widgets), and checking each site's terms, not just robots.txt.
-7. "Paste an announcement": in, for pasted text and screenshots. Next: the iOS/Android share sheet (share straight from Instagram to Tourscout) and moderation. **Do not scrape Instagram or Facebook.** Meta's terms forbid it and the Graph API only reads accounts you manage.
+7. "Paste an announcement": in, for pasted text and screenshots. Next: the iOS/Android share sheet (share straight from Instagram to Tourscout) and moderation. **Do not scrape Instagram, Facebook or X.** Use only official APIs: Instagram Business Discovery (Business/Creator accounts only), X API v2, Bluesky's public API. Facebook Pages need Meta's Page Public Content Access approval; Threads search needs `threads_keyword_search` approval.
 8. Monetisation: affiliate links (Ticketmaster, SeatGeek, Eventim and others have programmes). Keep the "buy" button neutral, sorted by availability and price, not commission.
 9. Location filter ("near me" / "in my country") and calendar export.
 10. Deploy: backend to Fly.io, Railway or Render; app via EAS Build to the App Store and Play Store; web via `expo export --platform web`.
+
+## Cost rules for Claude calls (from the tventy registry; keep them)
+- Free word/date check before any call; skip posts that can't be announcements.
+- Text: Haiku 5.5 first (low effort, thinking off), free checks on the answer (`checkRead`), Opus 5.5 only when a check fails. Images go straight to Opus.
+- Background work goes through the Batches API; requests sent there carry no `fallbacks`.
+- Never read the same input twice (hash cache; seen-post list in the scan). Ask platforms only for new posts.
+- Schedule: each watched artist weekly on a fixed day, daily for 30 days after it last announced.
 
 ## Conventions
 - A provider adapter must be pure mapping + HTTP; no merging logic inside adapters.

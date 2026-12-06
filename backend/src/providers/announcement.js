@@ -1,7 +1,8 @@
-// Dates users shared from social posts (see src/announcements.js). Unverified:
-// they show as single-source until a ticket seller lists the same show.
+// Dates read from social posts (see src/announcements.js): shared by users, or found by the
+// social scan on the artist's own accounts. Each keeps its origin as its source
+// ('announcement', 'instagram', 'x', 'bluesky'), and shows as single-source until a ticket seller lists it.
 export const name = 'announcement';
-export const label = 'Shared post';
+export const label = 'Social posts';
 
 let store = null;
 export function useStore(s) {
@@ -18,7 +19,7 @@ export async function fetchEvents(artist) {
 
 export function toRaw(r) {
   return {
-    source: name,
+    source: r.origin ?? name,
     artist: r.artist,
     title: r.title ?? null,
     date: r.date,

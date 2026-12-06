@@ -29,6 +29,8 @@ To try it on your phone, install **Expo Go**, scan the QR code from `npx expo st
 
 ## Get real data
 
+**Every sign-up link, and what each key costs, is in [docs/API_KEYS.md](docs/API_KEYS.md).**
+
 Add keys to `backend/.env`. Any provider without a key is skipped.
 
 | Provider | Covers | Get access |
@@ -75,7 +77,8 @@ Status: **live** = adapter written and switched on with a key · **adapter** = w
 | Eventbrite | Europe-wide, smaller events | Public event search was removed | gap |
 | Regional sellers (Tickster, TicketCo, Billetto, Gigantic and others) | Single countries | Contact each for a partner feed | indirect |
 | Artist websites | Everywhere | Official tour pages with schema.org event data | adapter |
-| Instagram, Facebook, X posts | Everywhere | Users share posts; Claude reads the dates (no scraping) | adapter |
+| Instagram, X, Bluesky posts | Everywhere | Users share posts, and a daily scan reads artists' own public accounts through official APIs (no scraping) | adapter |
+| Facebook posts | Everywhere | Users share posts; reading Pages directly needs Meta approval | indirect |
 | Venue and festival box offices | Everywhere | Usually none | indirect |
 
 Next to apply for, by European reach: Eventim, See Tickets, DICE.

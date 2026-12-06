@@ -46,7 +46,13 @@ export const SOURCE_LABELS = {
   axs: 'AXS',
   website: 'Artist website',
   announcement: 'Shared post',
+  instagram: 'Instagram',
+  x: 'X',
+  bluesky: 'Bluesky',
 };
+
+// Sources that are posts, not places to buy tickets.
+export const POST_SOURCES = new Set(['announcement', 'instagram', 'x', 'bluesky']);
 
 export function sourceLabel(s) {
   return SOURCE_LABELS[s] ?? s.charAt(0).toUpperCase() + s.slice(1);
