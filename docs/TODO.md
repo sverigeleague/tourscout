@@ -10,13 +10,14 @@ Things only you can do. Sign-up links and what each unlocks are in [API_KEYS.md]
 - [ ] **Meta (Instagram)**: professional Instagram account linked to a Facebook Page, a Meta app at https://developers.facebook.com/apps, App Review for Business Discovery, business verification. Then set `META_IG_USER_ID` and `META_ACCESS_TOKEN`. Slowest; start early.
 
 ## Waiting on
-- [ ] Bandsintown `app_id` (applied)
+- [ ] Ticketmaster API key (not yet received). Add it as a GitHub secret named `TICKETMASTER_API_KEY`
+- [ ] Bandsintown `app_id` (applied). GitHub secret name: `BANDSINTOWN_APP_ID`
 - [ ] Any other keys you've applied for
 
 ## After keys arrive
 - [ ] Add them as environment variables (cloud environment menu → Edit → Environment variables) and start a new session.
 - [ ] Ask Claude to verify every adapter against live responses and save fixtures.
-- [ ] Run `npm run refresh -- --discover` once to pre-fill the site, then schedule `npm run refresh` hourly.
+- [ ] Merge the branch into `main` so the hourly "Refresh tour dates" workflow starts running on its own.
 
 ## Before launch
 - [ ] Read each affiliate programme's terms (Awin can restrict price comparison).
